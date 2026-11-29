@@ -21639,8 +21639,8 @@
   },
   {
     "slug": "dominos-pizza-canaveral",
-    "name": "Domino's Pizza El Cañaveral",
-    "description": "Nueva apertura (noviembre 2026) de Domino's Pizza en la calle de Francisco Grande Covián, en El Cañaveral. Pizzería de la cadena con pedidos para recoger en tienda y a domicilio.",
+    "name": "Domino's Pizza",
+    "description": "Domino's Pizza abre en noviembre de 2026 en la calle de Francisco Grande Covián, 94, en El Cañaveral. Pizzería de la cadena Domino's con recogida en tienda y reparto a domicilio. A 29 de noviembre de 2026 la tienda todavía no admite pedidos online en el sistema de Domino's.",
     "category": "restaurantes",
     "categoryName": "Restaurantes",
     "zona": "el-canaveral",
@@ -21657,22 +21657,17 @@
     "delivery": true,
     "featured": false,
     "servicios": [
-      "Pizzas para recoger en tienda",
-      "Pedidos a domicilio"
+      "Recogida en tienda",
+      "Reparto a domicilio"
     ],
     "destacados": [
-      "Nueva apertura en noviembre de 2026",
-      "Recogida en tienda y reparto a domicilio"
+      "Nueva apertura (noviembre 2026)",
+      "A 29 de noviembre de 2026 todavía no admite pedidos online"
     ],
     "fuentes": [
       {
         "nombre": "Domino's Pizza España: ficha de la tienda 35160 en su sistema de pedidos (dirección, teléfono y servicios)",
         "url": "https://order.golo03.dominos.com/power/store/35160/profile",
-        "tipo": "web"
-      },
-      {
-        "nombre": "Domino's Pizza España (web oficial)",
-        "url": "https://www.dominospizza.es/",
         "tipo": "web"
       }
     ],
