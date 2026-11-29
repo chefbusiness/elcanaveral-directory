@@ -19,6 +19,8 @@ export interface Negocio {
   website?: string;
   image?: string;
   images?: string[];
+  imagesAlt?: string;
+  imagesCredit?: string;
   horario?: string;
   googleMapsUrl?: string;
   // Horario estructurado por día tal como lo publica Google (enriquecimiento con Apify):

@@ -91,7 +91,12 @@ const otrosEnZona = getNegociosByZona(negocio.zona)
 
           <!-- Galería de fotos -->
           {fotos.length > 0 && (
-            <Galeria images={fotos} alt={`${negocio.name} en ${negocio.zonaName}`} />
+            <Fragment>
+              <Galeria images={fotos} alt={typeof negocio.imagesAlt === "string" && negocio.imagesAlt.trim() !== "" ? negocio.imagesAlt : `${negocio.name} en ${negocio.zonaName}`} />
+              {typeof negocio.imagesCredit === "string" && negocio.imagesCredit.trim() !== "" && (
+                <p class="text-xs text-gray-500 mt-1">{negocio.imagesCredit}</p>
+              )}
+            </Fragment>
           )}
 
           <!-- Titulo + meta -->
