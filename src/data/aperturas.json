@@ -1,5 +1,5 @@
 {
-  "lastReview": "2026-11-02",
+  "lastReview": "2026-11-29",
   "items": [
     {
       "id": "bunbun-canaveral",
@@ -75,6 +75,23 @@
         }
       ],
       "verificadoEn": "2026-11-02"
+    },
+    {
+      "id": "dominos-pizza-canaveral",
+      "nombre": "Domino's Pizza El Cañaveral",
+      "estado": "abierto",
+      "categoria": "restaurantes",
+      "zona": "el-canaveral",
+      "direccion": "C. de Francisco Grande Covián, 94, Vicálvaro, 28052 Madrid",
+      "fichaSlug": "dominos-pizza-canaveral",
+      "fechaPrevista": null,
+      "fechaApertura": null,
+      "resumen": "Nueva apertura (noviembre 2026): Domino's Pizza ya está abierto en la calle de Francisco Grande Covián, 94, en El Cañaveral. Lo visitamos el 29 de noviembre de 2026. La tienda figura en el sistema de pedidos de Domino's con recogida y reparto a domicilio. No hay fecha de apertura publicada.",
+      "fuentes": [
+        {"nombre": "Domino's Pizza España: ficha de la tienda 35160 en su sistema de pedidos", "url": "https://order.golo03.dominos.com/power/store/35160/profile", "tipo": "web"},
+        {"nombre": "Domino's Pizza España (web oficial)", "url": "https://www.dominospizza.es/", "tipo": "web"}
+      ],
+      "verificadoEn": "2026-11-29"
     }
   ]
 }
