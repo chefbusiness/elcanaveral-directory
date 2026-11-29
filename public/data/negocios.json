@@ -21669,8 +21669,18 @@
         "nombre": "Domino's Pizza España: ficha de la tienda 35160 en su sistema de pedidos (dirección, teléfono y servicios)",
         "url": "https://order.golo03.dominos.com/power/store/35160/profile",
         "tipo": "web"
+      },
+      {
+        "nombre": "Fotos propias de elcanaveral.info de la fachada (29-nov-2026)",
+        "url": "https://www.elcanaveral.info/images/negocios/dominos-pizza-canaveral.webp",
+        "tipo": "web"
       }
     ],
-    "verificadoEn": "2026-11-29"
+    "verificadoEn": "2026-11-29",
+    "image": "/images/negocios/dominos-pizza-canaveral.webp",
+    "images": [
+      "/images/negocios/dominos-pizza-canaveral.webp",
+      "/images/negocios/dominos-pizza-canaveral-2.webp"
+    ]
   }
 ]
