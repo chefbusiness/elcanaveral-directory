@@ -21616,6 +21616,12 @@
       "Abre los festivos (según el cartel de la puerta)"
     ],
     "horario": "L Cerrado, M-V 09:00-14:00,16:00-21:00, S-D 10:00-14:00,16:00-21:00",
+    "images": [
+      "/images/negocios/playlandia-cafe-canaveral.webp",
+      "/images/negocios/playlandia-cafe-canaveral-2.webp"
+    ],
+    "imagesAlt": "Fachada de Playlandia Café, cafetería con zona infantil en la calle de Francisco Grande Covián, El Cañaveral",
+    "imagesCredit": "Foto: elcanaveral.info",
     "fuentes": [
       {
         "nombre": "Perfil de Google Maps (Cafetería Playlandia)",
