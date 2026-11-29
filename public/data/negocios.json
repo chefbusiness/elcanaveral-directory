@@ -21522,7 +21522,7 @@
       "Zona de juegos infantil dentro de la cafetería",
       "Packs de cumpleaños con animador, pintacaras y mini disco",
       "Aforo máximo de 55 personas en los packs",
-      "Abre los festivos (según el cartel de la puerta)"
+      "Abre los festivos (según el cartel de la puerta, que no indica horario para esos días)"
     ],
     "horario": "L Cerrado, M-V 09:00-14:00,16:00-21:00, S-D 10:00-14:00,16:00-21:00",
     "images": [
@@ -21553,7 +21553,7 @@
         "tipo": "web"
       }
     ],
-    "verificadoEn": "2026-11-29"
+    "verificadoEn": "2026-11-02"
   },
   {
     "slug": "guppy-canaveral",
