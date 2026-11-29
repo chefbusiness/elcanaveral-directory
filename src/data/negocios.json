@@ -21612,8 +21612,10 @@
     "destacados": [
       "Zona de juegos infantil dentro de la cafetería",
       "Packs de cumpleaños con animador, pintacaras y mini disco",
-      "Aforo máximo de 55 personas en los packs"
+      "Aforo máximo de 55 personas en los packs",
+      "Abre los festivos (según el cartel de la puerta)"
     ],
+    "horario": "L Cerrado, M-V 09:00-14:00,16:00-21:00, S-D 10:00-14:00,16:00-21:00",
     "fuentes": [
       {
         "nombre": "Perfil de Google Maps (Cafetería Playlandia)",
@@ -21629,9 +21631,14 @@
         "nombre": "Registro Mercantil: Playlandia Family Group SL (datoscif)",
         "url": "https://www.datoscif.es/empresa/playlandia-family-group-sl",
         "tipo": "web"
+      },
+      {
+        "nombre": "Cartel de horario en la puerta del local (foto de elcanaveral.info, 29 de noviembre de 2026)",
+        "url": "https://www.elcanaveral.info/images/negocios/playlandia-cafe-canaveral-horario.webp",
+        "tipo": "web"
       }
     ],
-    "verificadoEn": "2026-11-02"
+    "verificadoEn": "2026-11-29"
   },
   {
     "slug": "guppy-canaveral",
