@@ -64,6 +64,7 @@ export interface Negocio {
   tipoGestion?: string;     // educacion: "publica" | "privada" | "concertada"
   especialidades?: string[];// salud: ["ortodoncia", "implantes"]
   tiposCocina?: string[];   // restaurantes: ["asturiano", "venezolano"]
+  marca?: string;           // cadena o franquicia: "Burger King" (schema brand)
   menuDelDia?: boolean;     // restaurantes
   terraza?: boolean;        // restaurantes, cafeterias
   delivery?: boolean;       // restaurantes
@@ -579,6 +580,7 @@ const SCHEMA_TYPE_MAP: Record<string, string> = {
 export function generateLocalBusinessSchema(negocio: Negocio) {
   const schemaType = SCHEMA_TYPE_MAP[negocio.category] || "LocalBusiness";
   const servicios = (negocio.servicios as string[] | undefined) || [];
+  const tiposCocina = negocio.tiposCocina || [];
   const zona = getZonasRaw().find((z) => z.slug === negocio.zona);
 
   const fichaUrl = `${SITE_URL}/${negocio.category}/${negocio.slug}/`;
@@ -672,6 +674,8 @@ export function generateLocalBusinessSchema(negocio: Negocio) {
       return spec && spec.length > 0 ? { openingHoursSpecification: spec } : {};
     })(),
     ...(negocio.precioRango && { priceRange: negocio.precioRango }),
+    ...(negocio.marca && { brand: { "@type": "Brand", name: negocio.marca } }),
+    ...(schemaType === "Restaurant" && tiposCocina.length > 0 && { servesCuisine: tiposCocina }),
     ...(servicios.length > 0 && {
       hasOfferCatalog: {
         "@type": "OfferCatalog",

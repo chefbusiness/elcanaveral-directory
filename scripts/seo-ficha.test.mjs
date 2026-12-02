@@ -89,6 +89,28 @@ test("un override útil se conserva y uno con la calle restringida no", () => {
   assert.equal(callePublica(mediadores.address), "");
 });
 
+test("la ficha de Burger King encaja con «burger king cañaveral madrid» y la URL vieja de McDonald's redirige a ella", () => {
+  const bk = negocios.find((n) => n.slug === "burger-king-canaveral");
+  const seo = overrides[bk.slug];
+  const title = tituloDeFicha(bk, seo.title);
+  const meta = metaDeFicha(bk, seo.description);
+  for (const texto of [title, seo.h1, meta]) {
+    assert.match(texto, /Burger King/);
+    assert.match(texto, /Cañaveral/);
+    assert.match(texto, /Madrid/);
+    assert.doesNotMatch(texto, /mcdonald/i);
+  }
+  assert.equal(bk.marca, "Burger King");
+  assert.equal(negocios.some((n) => /mcdonald/i.test(`${n.slug} ${n.name}`)), false);
+
+  const redirects = readFileSync(path.join(root, "public/_redirects"), "utf8");
+  for (const origen of ["/restaurantes/mcdonalds-canaveral/", "/restaurantes/mcdonalds-canaveral"]) {
+    const linea = redirects.split("\n").find((l) => l.trim().split(/\s+/)[0] === origen);
+    assert.ok(linea, origen);
+    assert.deepEqual(linea.trim().split(/\s+/).slice(1), ["/restaurantes/burger-king-canaveral/", "301"]);
+  }
+});
+
 test("la meta de Mediadores pierde la dirección y se corta por frase", () => {
   const mediadores = negocios.find((n) => n.slug === "mediadores-inmobiliarios-canaveral");
   const meta = metaDeFicha(mediadores);

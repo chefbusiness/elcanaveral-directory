@@ -32,7 +32,7 @@
       "description": "45 restaurantes en El Cañaveral, Vicálvaro, Coslada y San Fernando: 21 con terraza, 15 con reparto a domicilio y 32 que abren los domingos. Horarios, teléfonos y notas reales de Google.",
       "h1": "Restaurantes en El Cañaveral y alrededores",
       "intro": [
-        "El Cañaveral tiene <strong>23 restaurantes dentro del barrio</strong> y otros 22 a pocos minutos (Vicálvaro, Coslada y San Fernando de Henares). Los mejor valorados, con la nota ponderada por el volumen de reseñas, son <a href=\"/restaurantes/con-sazon-el-canaveral/\">Con Sazón</a> ({{nota:con-sazon-el-canaveral}} con {{reseñas:con-sazon-el-canaveral}} reseñas), <a href=\"/restaurantes/chinawok-express-canaveral/\">ChinaWok Express</a> ({{nota:chinawok-express-canaveral}} con {{reseñas:chinawok-express-canaveral}}), <a href=\"/restaurantes/guasacaca-madrid-canaveral/\">Guasacaca</a> ({{nota:guasacaca-madrid-canaveral}} con {{reseñas:guasacaca-madrid-canaveral}}) y <a href=\"/restaurantes/tsinghe-cocina-fusion/\">TSINGHE Cocina Fusión</a> ({{nota:tsinghe-cocina-fusion}} con {{reseñas:tsinghe-cocina-fusion}}). En cocina hay de todo: casera, mediterránea, española, latina y venezolana, brasa y china.",
+        "El Cañaveral tiene <strong>23 restaurantes dentro del barrio</strong> y otros 22 a pocos minutos (Vicálvaro, Coslada y San Fernando de Henares). Los mejor valorados, con la nota ponderada por el volumen de reseñas, son <a href=\"/restaurantes/con-sazon-el-canaveral/\">Con Sazón</a> ({{nota:con-sazon-el-canaveral}} con {{reseñas:con-sazon-el-canaveral}} reseñas), <a href=\"/restaurantes/chinawok-express-canaveral/\">ChinaWok Express</a> ({{nota:chinawok-express-canaveral}} con {{reseñas:chinawok-express-canaveral}}), <a href=\"/restaurantes/guasacaca-madrid-canaveral/\">Guasacaca</a> ({{nota:guasacaca-madrid-canaveral}} con {{reseñas:guasacaca-madrid-canaveral}}) y <a href=\"/restaurantes/tsinghe-cocina-fusion/\">TSINGHE Cocina Fusión</a> ({{nota:tsinghe-cocina-fusion}} con {{reseñas:tsinghe-cocina-fusion}}). En cocina hay de todo: casera, mediterránea, española, latina y venezolana, brasa y china. Para comida rápida, <a href=\"/restaurantes/burger-king-canaveral/\">Burger King El Cañaveral</a> está en la avenida de Miguel Delibes, 55, con Auto-King.",
         "Para elegir rápido: <strong>21 tienen terraza</strong>, <strong>15 reparten a domicilio</strong> y <strong>32 abren los domingos</strong> (los tienes con su hora exacta en el <a href=\"/abiertos-los-domingos/\">listado de lo que abre el domingo</a>). Abajo están los 45. Horario y valoración de Google se muestran en las fichas que los publican. Y si lo que te apetece es tapear, mira los <a href=\"/bares-y-tapas/\">bares y tabernas de tapas de El Cañaveral</a> y su entorno."
       ],
       "faq": [
@@ -421,6 +421,11 @@
     "ds7-training-center-vicalvaro": {
       "title": "DS7 Training Center Vicálvaro — Entrenamiento personal y funcional",
       "description": "Entrenamiento personalizado en Vicálvaro (Marmolina con Aurora Boreal): grupos reducidos, sesiones individuales, oposiciones y readaptación de lesiones."
+    },
+    "burger-king-canaveral": {
+      "title": "Burger King El Cañaveral (Madrid) — Miguel Delibes, 55",
+      "h1": "Burger King El Cañaveral (Madrid)",
+      "description": "Burger King en El Cañaveral (Madrid), Miguel Delibes, 55. Abre {{horario:burger-king-canaveral}}, con Whopper, Auto-King y entrega a domicilio."
     }
   }
 }
