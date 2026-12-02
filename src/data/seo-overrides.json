@@ -138,12 +138,12 @@
       ]
     },
     "deporte": {
-      "title": "Gimnasios y centros deportivos en El Cañaveral (20 centros)",
-      "description": "20 gimnasios, centros de entrenamiento y pádel en El Cañaveral y alrededores: los mejor valorados de Google (Kora Balance, Silva Training Center, Pádel El Cañaveral), servicios y horarios.",
+      "title": "Gimnasios y centros deportivos en El Cañaveral (21 centros)",
+      "description": "21 gimnasios, centros de entrenamiento y pádel en El Cañaveral y alrededores: los mejor valorados de Google (Kora Balance, Silva Training Center, Pádel El Cañaveral), servicios y horarios.",
       "h1": "Gimnasios y centros deportivos en El Cañaveral",
       "intro": [
-        "El Cañaveral tiene <strong>11 centros deportivos dentro del barrio</strong> y 9 más en Vicálvaro, Coslada y San Fernando. Los mejor valorados son <a href=\"/deporte/kora-balance/\">Kora Balance</a> (5 con 136 reseñas), <a href=\"/deporte/silva-training-center/\">Silva Training Center</a> (5 con 114) y <a href=\"/deporte/winfit-canaveral/\">Winfit Gimnasio Cañaveral</a> (5 con 78); para pádel, <a href=\"/deporte/padel-el-canaveral/\">Pádel El Cañaveral</a> (4,9 con 143).",
-        "Los servicios que más se repiten en el barrio: vestuarios y duchas, sala de musculación y peso libre, clases colectivas dirigidas, entrenamiento personal y asesoramiento nutricional. Hay <strong>tres centros con horario de domingo</strong> (Pádel El Cañaveral, Energie Fitness y Dreamfit Valdebernardo)."
+        "El Cañaveral tiene <strong>11 centros deportivos dentro del barrio</strong> y 10 más en Vicálvaro, Coslada y San Fernando. Los mejor valorados son <a href=\"/deporte/kora-balance/\">Kora Balance</a> (5 con 136 reseñas), <a href=\"/deporte/silva-training-center/\">Silva Training Center</a> (5 con 114) y <a href=\"/deporte/winfit-canaveral/\">Winfit Gimnasio Cañaveral</a> (5 con 78); para pádel, <a href=\"/deporte/padel-el-canaveral/\">Pádel El Cañaveral</a> (4,9 con 143).",
+        "Los servicios que más se repiten en el barrio: vestuarios y duchas, sala de musculación y peso libre, clases colectivas dirigidas, entrenamiento personal y asesoramiento nutricional. Hay <strong>tres centros con horario de domingo</strong> (Pádel El Cañaveral, Energie Fitness y Dreamfit Valdebernardo). En Vicálvaro, <a href=\"/deporte/ds7-training-center-vicalvaro/\">DS7 Training Center</a> trabaja con entrenamiento personalizado en grupos reducidos y sesiones individuales."
       ],
       "faq": [
         {
@@ -417,6 +417,10 @@
     "carrefour-express-blas-de-lezo": {
       "title": "Carrefour Express Blas de Lezo, 39 — Supermercado en El Cañaveral",
       "description": "Carrefour Express en la avenida de Blas de Lezo, 39 (El Cañaveral, Madrid): súper de proximidad con frescos y congelados, abierto {{horario:carrefour-express-blas-de-lezo}}."
+    },
+    "ds7-training-center-vicalvaro": {
+      "title": "DS7 Training Center Vicálvaro — Entrenamiento personal y funcional",
+      "description": "Entrenamiento personalizado en Vicálvaro (Marmolina con Aurora Boreal): grupos reducidos, sesiones individuales, oposiciones y readaptación de lesiones."
     }
   }
 }

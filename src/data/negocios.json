@@ -21870,5 +21870,86 @@
       }
     ],
     "verificadoEn": "2026-12-02"
+  },
+  {
+    "slug": "ds7-training-center-vicalvaro",
+    "name": "DS7 Training Center Vicálvaro",
+    "description": "DS7 Training Center es un centro de entrenamiento personalizado en Vicálvaro, en la esquina de la calle Marmolina con la avenida de la Aurora Boreal. Según su web, cada persona empieza con una valoración inicial y sigue un plan individualizado, en grupos reducidos o en sesiones individuales.",
+    "category": "deporte",
+    "categoryName": "Deporte y Fitness",
+    "zona": "vicalvaro",
+    "zonaName": "Vicálvaro",
+    "address": "C. Marmolina esquina Av. de la Aurora Boreal, planta baja, local 3, 28032 Madrid",
+    "phone": "+34 641 55 60 96",
+    "website": "https://ds7trainingcenter.com/",
+    "rating": 5,
+    "numReviews": 11,
+    "lat": 40.3993856,
+    "lng": -3.6052984,
+    "googleMapsUrl": "https://maps.google.com/?cid=18365299494602082349",
+    "tags": [
+      "entrenamiento-personal",
+      "grupos-reducidos",
+      "funcional"
+    ],
+    "featured": false,
+    "servicios": [
+      "Entrenamiento personalizado en grupos reducidos",
+      "Entrenamiento personal individual",
+      "Entrenamiento funcional",
+      "Rendimiento deportivo",
+      "Preparación de las pruebas físicas de oposiciones",
+      "Readaptación de lesiones",
+      "Asesoramiento online"
+    ],
+    "destacados": [
+      "Valoración física inicial antes de empezar (según su web)",
+      "Entrenadores graduados en Ciencias de la Actividad Física y del Deporte (según su web)",
+      "Uno de los tres centros de DS7: dos en Moratalaz y este en Vicálvaro"
+    ],
+    "horario": "L-J 07:00-22:00, V 07:00-21:00, S 09:00-14:00, D Cerrado",
+    "horarioSemanal": [
+      {
+        "dia": "lunes",
+        "horas": "7 AM to 10 PM"
+      },
+      {
+        "dia": "martes",
+        "horas": "7 AM to 10 PM"
+      },
+      {
+        "dia": "miércoles",
+        "horas": "7 AM to 10 PM"
+      },
+      {
+        "dia": "jueves",
+        "horas": "7 AM to 10 PM"
+      },
+      {
+        "dia": "viernes",
+        "horas": "7 AM to 9 PM"
+      },
+      {
+        "dia": "sábado",
+        "horas": "9 AM to 2 PM"
+      },
+      {
+        "dia": "domingo",
+        "horas": "Cerrado"
+      }
+    ],
+    "fuentes": [
+      {
+        "nombre": "Web de DS7 Training Center (servicios y centros)",
+        "url": "https://ds7trainingcenter.com/",
+        "tipo": "web"
+      },
+      {
+        "nombre": "Perfil de Google Maps (dirección, teléfono, horario y reseñas a 2 de diciembre de 2026)",
+        "url": "https://maps.google.com/?cid=18365299494602082349",
+        "tipo": "web"
+      }
+    ],
+    "verificadoEn": "2026-12-02"
   }
 ]
