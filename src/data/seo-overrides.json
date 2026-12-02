@@ -56,21 +56,26 @@
     },
     "educacion": {
       "title": "Guarderías, escuelas infantiles y academias en El Cañaveral",
-      "description": "Educación en El Cañaveral: escuelas infantiles y guarderías 0-3 años (públicas y privadas), academias de inglés y autoescuela. Plazas, edades, horarios y reseñas de las familias.",
+      "description": "Educación en El Cañaveral: escuelas infantiles y guarderías 0-3 años (públicas, privadas y con inglés), academias de inglés y autoescuela. Plazas, edades, horarios y reseñas.",
       "h1": "Educación en El Cañaveral: guarderías, escuelas y academias",
       "intro": [
-        "El Cañaveral ya tiene una oferta educativa completa para los primeros años: siete escuelas infantiles de 0 a 3 años en el barrio —<a href=\"/educacion/escuela-infantil-los-minons/\">Los Minons</a> (la mejor valorada, 5 sobre 5), <a href=\"/educacion/escuela-infantil-aupa/\">AUPA</a>, <a href=\"/educacion/nemomarlin-canaveral/\">Nemomarlin</a>, Barcos de Papel, Topochitos, la municipal Muñeco de Nieve y la autonómica Conde Niño—, además de academias de idiomas y una autoescuela.",
+        "El Cañaveral ya tiene una oferta educativa completa para los primeros años: siete escuelas infantiles de 0 a 3 años en el barrio —<a href=\"/educacion/escuela-infantil-los-minons/\">Los Miñons</a> (la mejor valorada, {{nota:escuela-infantil-los-minons}} sobre 5), <a href=\"/educacion/escuela-infantil-aupa/\">AUPA</a>, <a href=\"/educacion/nemomarlin-canaveral/\">Nemomarlin</a>, <a href=\"/educacion/barcos-de-papel/\">Barcos de Papel</a>, Topochitos, la municipal Muñeco de Nieve y la autonómica Conde Niño—, además de academias de idiomas y una autoescuela.",
+        "Si buscan guardería con inglés, la guía tiene una sección de <a href=\"/guias/guarderias-y-escuelas-infantiles-el-canaveral/#con-ingles\">guarderías y escuelas infantiles con inglés en El Cañaveral</a>. Solo entran las que lo dicen en su propia web: Barcos de Papel, Los Miñons y Nemomarlin.",
         "Para quien busca inglés, el barrio tiene cuatro academias con notas muy altas: <a href=\"/educacion/english-connection-canaveral/\">English Connection</a> (4,9 con 74 reseñas), Larry and Andy (5), Kids &amp; Us (4,8) y Ms&amp;Mr Language (4,8). Tienes el detalle en la <a href=\"/blog/mejores-academias-ingles-el-canaveral/\">guía de academias de inglés</a> y el ranking de guarderías en la <a href=\"/blog/mejores-guarderias-el-canaveral/\">guía de guarderías</a>.",
         "La <a href=\"/guias/guarderias-y-escuelas-infantiles-el-canaveral/\">guía de guarderías y escuelas infantiles</a> reúne solo las fichas de educación infantil que ya están en el directorio, con la fuente de cada una."
       ],
       "faq": [
         {
           "q": "¿Cuántas escuelas infantiles hay en El Cañaveral?",
-          "a": "Siete escuelas infantiles (0 a 3 años) en el barrio: Los Minons, AUPA, Nemomarlin, Barcos de Papel, Topochitos, la Escuela Infantil Municipal Muñeco de Nieve y la Escuela Infantil Autonómica Conde Niño. Todas con horarios de mañana temprano (desde las 7:30 en varias) para conciliar."
+          "a": "Siete escuelas infantiles (0 a 3 años) en el barrio: Los Miñons, AUPA, Nemomarlin, Barcos de Papel, Topochitos, la Escuela Infantil Municipal Muñeco de Nieve y la Escuela Infantil Autonómica Conde Niño. Todas con horarios de mañana temprano (desde las 7:30 en varias) para conciliar."
         },
         {
           "q": "¿Cuál es la guardería mejor valorada de El Cañaveral?",
-          "a": "Por valoraciones de Google, Los Minons encabeza con 5 sobre 5 (36 reseñas), seguida de AUPA (4,7), Nemomarlin (4,6), Barcos de Papel (4,6), Topochitos (4,5) y la Municipal Muñeco de Nieve (4,4). La guía de guarderías las ordena combinando nota y volumen de reseñas."
+          "a": "Por valoraciones de Google, Los Miñons encabeza con {{nota:escuela-infantil-los-minons}} sobre 5 ({{reseñas:escuela-infantil-los-minons}} reseñas), seguida de AUPA ({{nota:escuela-infantil-aupa}}), Barcos de Papel ({{nota:barcos-de-papel}}), Nemomarlin ({{nota:nemomarlin-canaveral}}), Topochitos ({{nota:topochitos}}) y la Municipal Muñeco de Nieve ({{nota:escuela-infantil-municipal-muneco-de-nieve}}). La guía de guarderías las ordena combinando nota y volumen de reseñas."
+        },
+        {
+          "q": "¿Hay guarderías con inglés en El Cañaveral?",
+          "a": "Sí. Según sus propias webs, revisadas el 2 de diciembre de 2026, Barcos de Papel y Los Miñons tienen iniciación al inglés a diario con una profesora cualificada, y Nemomarlin Cañaveral trabaja el inglés cada día con un proyecto bilingüe y personal nativo. Están en la <a href=\"/guias/guarderias-y-escuelas-infantiles-el-canaveral/#con-ingles\">sección de guarderías con inglés</a> de la guía."
         },
         {
           "q": "¿Hay academias de inglés en El Cañaveral para niños?",

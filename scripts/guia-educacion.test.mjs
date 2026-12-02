@@ -3,7 +3,7 @@ import { readFileSync } from "node:fs";
 import path from "node:path";
 import test from "node:test";
 import { fileURLToPath } from "node:url";
-import { esEducacionInfantil, guiaEducacionInfantil } from "../src/lib/guia-educacion.mjs";
+import { esEducacionInfantil, guiaEducacionInfantil, webPropiaDe } from "../src/lib/guia-educacion.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const negocios = JSON.parse(readFileSync(path.join(root, "src/data/negocios.json"), "utf8"));
@@ -58,6 +58,56 @@ test("un centro de la calle restringida sale sin dirección, sin mapa y sin esa 
     assert.equal(/enrique\s+urquijo/i.test(JSON.stringify(item)), false);
   }
   assert.equal(/urquijo/i.test(JSON.stringify(guia)), false);
+});
+
+test("el ranking de guarderías y /con-ninos/ no pintan la dirección de la calle restringida", () => {
+  for (const pagina of ["src/pages/blog/[slug].astro", "src/pages/con-ninos.astro"]) {
+    const fuente = readFileSync(path.join(root, pagina), "utf8");
+    assert.match(fuente, /n\.address && !mencionaCalleRestringida\(n\.address\)/, pagina);
+  }
+});
+
+test("la sección de inglés solo lista guarderías con la prueba en su propia web", () => {
+  const { conIngles, faq, title, description } = guiaEducacionInfantil(root);
+  assert.equal(conIngles.id, "con-ingles");
+  assert.deepEqual(
+    conIngles.items.map((item) => item.fichaSlug).sort(),
+    ["barcos-de-papel", "escuela-infantil-los-minons", "nemomarlin-canaveral"],
+  );
+  for (const slug of ["escuela-infantil-aupa", "topochitos", "kids-us-el-canaveral"]) {
+    assert.equal(conIngles.items.some((item) => item.fichaSlug === slug), false, slug);
+  }
+  for (const item of conIngles.items) {
+    const ficha = negocios.find((n) => n.slug === item.fichaSlug);
+    assert.ok(esEducacionInfantil(ficha), item.fichaSlug);
+    assert.equal(item.fuentes.length, 1, item.fichaSlug);
+    assert.ok(webPropiaDe(ficha, item.fuentes[0].url), `${item.fichaSlug} ${item.fuentes[0].url}`);
+    assert.match(item.verificadoEn, /^\d{4}-\d{2}-\d{2}$/);
+    assert.match(item.resumen, /ingl[eé]s/i);
+  }
+  assert.equal(conIngles.academia.fichaSlug, "kids-us-el-canaveral");
+  assert.equal(esEducacionInfantil(negocios.find((n) => n.slug === "kids-us-el-canaveral")), false);
+  assert.match(title, /guarder[ií]as/i);
+  assert.match(title, /ingl[eé]s/i);
+  assert.match(description, /ingl[eé]s/i);
+  assert.ok(faq.some((f) => /ingl[eé]s/i.test(f.q)));
+  assert.equal(/urquijo/i.test(JSON.stringify(conIngles)), false);
+});
+
+test("una prueba de inglés de otro dominio no cuenta como web propia", () => {
+  const ficha = { website: "http://www.escuelainfantilbarcosdepapel.com/" };
+  assert.equal(webPropiaDe(ficha, "https://escuelainfantilbarcosdepapel.com/servicios"), true);
+  assert.equal(webPropiaDe(ficha, "https://www.directorio-cualquiera.com/barcos-de-papel"), false);
+  assert.equal(webPropiaDe({}, "https://escuelainfantilbarcosdepapel.com/servicios"), false);
+});
+
+test("/educacion/ enlaza la sección de inglés con un ancla descriptiva", () => {
+  const seo = JSON.parse(readFileSync(path.join(root, "src/data/seo-overrides.json"), "utf8"));
+  const intro = seo.categorias.educacion.intro.join(" ");
+  assert.match(
+    intro,
+    /<a href="\/guias\/guarderias-y-escuelas-infantiles-el-canaveral\/#con-ingles">guarderías y escuelas infantiles con inglés en El Cañaveral<\/a>/,
+  );
 });
 
 test("la guía se publica en /guias/ y /educacion/ la enlaza", () => {

@@ -5,6 +5,7 @@ export function esEducacionInfantil(negocio: {
   tags?: string[];
   edades?: string;
 } | null | undefined): boolean;
+export function webPropiaDe(negocio: { website?: unknown } | null | undefined, url: string): boolean;
 
 export interface ItemGuiaEducacion {
   id: string;
@@ -17,6 +18,23 @@ export interface ItemGuiaEducacion {
   fichaCategoria: string;
   fichaSlug: string;
   fuentes: { nombre: string; url: string; tipo: string }[];
+  verificadoEn?: string;
+}
+
+export interface SeccionConIngles {
+  id: string;
+  titulo: string;
+  intro: string;
+  items: ItemGuiaEducacion[];
+  academia: {
+    titulo: string;
+    nombre: string;
+    fichaCategoria: string;
+    fichaSlug: string;
+    resumen: string;
+    fuentes: { nombre: string; url: string; tipo: string }[];
+    verificadoEn: string;
+  } | null;
 }
 
 export function guiaEducacionInfantil(root?: string): {
@@ -25,6 +43,7 @@ export function guiaEducacionInfantil(root?: string): {
   description: string;
   h1: string;
   intro: string;
+  conIngles: SeccionConIngles;
   grupos: Record<string, string>;
   enlaces: { href: string; label: string }[];
   items: ItemGuiaEducacion[];

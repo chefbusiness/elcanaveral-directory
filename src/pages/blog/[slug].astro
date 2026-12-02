@@ -6,6 +6,7 @@ import { generateListiclePaths, getRankedNegocios } from "@/lib/listicles";
 import type { Listicle } from "@/lib/listicles";
 import { abreDomingo } from "@/lib/directory";
 import { UBICACION_POR_DEFECTO, enlaceCtaLocalseoads } from "@/lib/localseoads";
+import { mencionaCalleRestringida } from "@/lib/seo-ficha.mjs";
 
 export function getStaticPaths() {
   return generateListiclePaths();
@@ -201,7 +202,7 @@ const faqSchema = listicle.faq && listicle.faq.length > 0
                 <div class="flex items-center gap-4 mt-4 text-sm">
                   <a href={`/${n.category}/${n.slug}/`} class="font-medium text-brand-600 hover:text-brand-700">Ver ficha &rarr;</a>
                   {n.phone && <a href={`tel:${n.phone}`} class="text-gray-500 hover:text-brand-600">Llamar</a>}
-                  {n.address && (
+                  {n.address && !mencionaCalleRestringida(n.address) && (
                     <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(n.address)}`} target="_blank" rel="noopener" class="text-gray-500 hover:text-brand-600">Cómo llegar</a>
                   )}
                 </div>
