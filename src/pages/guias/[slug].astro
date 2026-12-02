@@ -40,6 +40,13 @@ interface Guia {
   faq: { q: string; a: string }[];
   grupos?: Record<string, string>;
   enlaces?: { href: string; label: string }[];
+  conIngles?: {
+    id: string;
+    titulo: string;
+    intro: string;
+    items: ItemGuia[];
+    academia: (Omit<ItemGuia, "id" | "grupo"> & { titulo: string }) | null;
+  };
 }
 
 export function getStaticPaths() {
@@ -66,7 +73,9 @@ const TITULOS: Record<string, string> = {
   ...(guia.grupos || {}),
 };
 
-function fichaDe(item: ItemGuia): Negocio | undefined {
+const conIngles = guia.conIngles && guia.conIngles.items.length > 0 ? guia.conIngles : null;
+
+function fichaDe(item: Pick<ItemGuia, "fichaSlug" | "fichaCategoria">): Negocio | undefined {
   if (!item.fichaSlug) return undefined;
   const negocio = getNegocioBySlug(item.fichaSlug);
   if (!negocio) return undefined;
@@ -172,6 +181,65 @@ const faqSchema = {
           </p>
         )}
       </header>
+
+      {conIngles && (
+        <section id={conIngles.id} class="mb-12 scroll-mt-24">
+          <h2 class="text-2xl font-bold text-brand-900">{conIngles.titulo}</h2>
+          <p class="text-sm text-gray-600 mt-2 leading-relaxed">{conIngles.intro}</p>
+          <div class="space-y-4 mt-5">
+            {conIngles.items.map((item) => {
+              const negocio = fichaDe(item);
+              const href = negocio ? `/${negocio.category}/${negocio.slug}/` : null;
+              const verificado = textoFechaLarga(item.verificadoEn);
+              return (
+                <article id={item.id} class="bg-white rounded-xl border border-warm-200 p-5">
+                  <h3 class="font-bold text-lg text-brand-900">
+                    {href ? <a href={href} class="hover:text-brand-600">{item.nombre}</a> : item.nombre}
+                  </h3>
+                  {item.direccion && <p class="text-sm text-gray-500 mt-1">{item.direccion}</p>}
+                  <p class="text-gray-700 text-sm mt-3 leading-relaxed">{item.resumen}</p>
+                  <div class="flex flex-wrap gap-x-4 gap-y-2 mt-3 text-sm">
+                    {href && <a href={href} class="font-medium text-brand-600 hover:text-brand-700">Ver ficha</a>}
+                    {item.telefono && <a href={`tel:${item.telefono}`} class="text-gray-600 hover:text-brand-600">{item.telefono}</a>}
+                  </div>
+                  <ul class="mt-3 space-y-1">
+                    {item.fuentes.map((fuente) => (
+                      <li class="text-xs text-gray-500">
+                        Fuente: <a href={fuente.url} target="_blank" rel="noopener" class="text-brand-600 hover:text-brand-700">{fuente.nombre}</a>
+                        {verificado && <span> · verificado el {verificado}</span>}
+                      </li>
+                    ))}
+                  </ul>
+                </article>
+              );
+            })}
+          </div>
+          {conIngles.academia && (() => {
+            const academia = conIngles.academia;
+            const negocio = fichaDe(academia);
+            const href = negocio ? `/${negocio.category}/${negocio.slug}/` : null;
+            const verificado = textoFechaLarga(academia.verificadoEn);
+            return (
+              <div class="mt-6">
+                <h3 class="text-lg font-bold text-brand-900">{academia.titulo}</h3>
+                <p class="text-sm text-gray-700 mt-2 leading-relaxed">
+                  {href ? <a href={href} class="font-medium text-brand-600 hover:text-brand-700">{academia.nombre}</a> : academia.nombre}: {academia.resumen}
+                </p>
+                <ul class="mt-2 space-y-1">
+                  {academia.fuentes.map((fuente) => (
+                    <li class="text-xs text-gray-500">
+                      Fuente: <a href={fuente.url} target="_blank" rel="noopener" class="text-brand-600 hover:text-brand-700">{fuente.nombre}</a>
+                      {verificado && <span> · verificado el {verificado}</span>}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            );
+          })()}
+        </section>
+      )}
+
+      {conIngles && <h2 class="text-2xl font-bold text-brand-900 mb-2">Todas las guarderías y escuelas infantiles del directorio</h2>}
 
       <ol class="space-y-4 list-none">
         {renderizados.map((item, i) => {

@@ -7,6 +7,7 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
 import { loadNegocios, type Negocio } from "@/lib/directory";
+import { mencionaCalleRestringida } from "@/lib/seo-ficha.mjs";
 import espaciosData from "@/data/espacios.json";
 
 const negocios = loadNegocios();
@@ -227,7 +228,7 @@ const lista = (l: Negocio[], tope = 8) => rank(l, tope);
                 <a href={`/${n.category}/${n.slug}/`} class="hover:text-brand-600">{n.name}</a>
               </h3>
               <p class="text-xs text-gray-500 mt-1">{(n.googleCategory as string) || "Educación infantil"} · {n.zonaName}{n.numReviews ? ` · ${n.numReviews} reseñas` : ""}</p>
-              {n.address && <p class="text-xs text-gray-500 mt-1">📍 {n.address}</p>}
+              {n.address && !mencionaCalleRestringida(n.address) && <p class="text-xs text-gray-500 mt-1">📍 {n.address}</p>}
               <a href={`/${n.category}/${n.slug}/`} class="mt-3 inline-block text-sm font-medium text-brand-600 hover:text-brand-700">Ver ficha &rarr;</a>
             </div>
           ))}
