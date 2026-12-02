@@ -21787,5 +21787,88 @@
       "/images/negocios/dominos-pizza-canaveral.webp",
       "/images/negocios/dominos-pizza-canaveral-2.webp"
     ]
+  },
+  {
+    "slug": "carrefour-express-blas-de-lezo",
+    "name": "Carrefour Express Blas de Lezo",
+    "description": "Carrefour Express es un supermercado de proximidad de la cadena Carrefour en la avenida de Blas de Lezo, 39, en El Cañaveral. Según la web de Carrefour, la tienda tiene alimentos frescos y congelados, bebidas y artículos para el hogar.",
+    "category": "supermercados",
+    "categoryName": "Supermercados",
+    "zona": "el-canaveral",
+    "zonaName": "El Cañaveral",
+    "address": "Av. de Blas de Lezo, 39, 28052 Madrid",
+    "phone": "+34 919 55 52 46",
+    "website": "https://www.carrefour.es/tiendas-carrefour/supermercados/carrefour-express/avenida-blas-de-lezo-39-madrid-s.aspx",
+    "rating": 4.3,
+    "numReviews": 32,
+    "googleCategory": "Supermercado",
+    "lat": 40.4077641,
+    "lng": -3.5530954,
+    "googleMapsUrl": "https://maps.google.com/?cid=17914530389499282549",
+    "tags": [
+      "cadena",
+      "proximidad",
+      "nueva-apertura"
+    ],
+    "featured": false,
+    "servicios": [
+      "Alimentos frescos",
+      "Congelados",
+      "Bebidas",
+      "Artículos para el hogar"
+    ],
+    "destacados": [
+      "Supermercado nuevo en la avenida de Blas de Lezo, 39",
+      "Horario en Google Maps (2 de diciembre de 2026): todos los días de 9:00 a 22:00. La web de Carrefour indica de lunes a sábado de 9:00 a 22:00 y algunos festivos"
+    ],
+    "horario": "L-D 09:00-22:00",
+    "horarioSemanal": [
+      {
+        "dia": "lunes",
+        "horas": "9 AM to 10 PM"
+      },
+      {
+        "dia": "martes",
+        "horas": "9 AM to 10 PM"
+      },
+      {
+        "dia": "miércoles",
+        "horas": "9 AM to 10 PM"
+      },
+      {
+        "dia": "jueves",
+        "horas": "9 AM to 10 PM"
+      },
+      {
+        "dia": "viernes",
+        "horas": "9 AM to 10 PM"
+      },
+      {
+        "dia": "sábado",
+        "horas": "9 AM to 10 PM"
+      },
+      {
+        "dia": "domingo",
+        "horas": "9 AM to 10 PM"
+      }
+    ],
+    "fuentes": [
+      {
+        "nombre": "Carrefour: ficha de la tienda Carrefour Express Avenida de Blas de Lezo 39 (dirección y horario)",
+        "url": "https://www.carrefour.es/tiendas-carrefour/supermercados/carrefour-express/avenida-blas-de-lezo-39-madrid-s.aspx",
+        "tipo": "web"
+      },
+      {
+        "nombre": "Perfil de Google Maps (teléfono, horario y reseñas a 2 de diciembre de 2026)",
+        "url": "https://maps.google.com/?cid=17914530389499282549",
+        "tipo": "web"
+      },
+      {
+        "nombre": "Reel de Instagram: «Nuevo Carrefour Express Avenida de Blas de Lezo, 39 El Cañaveral»",
+        "url": "https://www.instagram.com/reel/DZNqEcUNgqR/",
+        "tipo": "red-social"
+      }
+    ],
+    "verificadoEn": "2026-12-02"
   }
 ]
