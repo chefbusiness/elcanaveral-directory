@@ -1,6 +1,117 @@
 {
   "items": [
     {
+      "id": "organo-navidad-paolo-oreni-vicalvaro-5-dic-2026",
+      "nombre": "Ciclo de Navidad de órgano: Paolo Oreni",
+      "estado": "confirmado",
+      "inicio": "2026-12-05T20:00:00+01:00",
+      "fin": "2026-12-05T20:00:00+01:00",
+      "sinHora": false,
+      "lugar": {
+        "nombre": "Iglesia de Santa María la Antigua",
+        "direccion": "Calle Virgen de la Antigua, 9, Vicálvaro, Madrid",
+        "zona": "vicalvaro"
+      },
+      "organizador": {
+        "nombre": "Junta Municipal de Distrito de Vicálvaro",
+        "url": "https://x.com/jmdvicalvaro"
+      },
+      "gratis": true,
+      "precio": null,
+      "entradasUrl": null,
+      "categoria": "cultura",
+      "resumen": "Concierto del organista italiano Paolo Oreni, dentro del ciclo de Navidad del Festival Internacional de Órgano y Música Barroca de Vicálvaro, el sábado 5 de diciembre de 2026 a las 20:00 en la iglesia de Santa María la Antigua (calle Virgen de la Antigua, 9). Obras navideñas de Bach, Zipoli, Vierne o Widor y, para cerrar, una improvisación sobre temas navideños españoles. Entrada libre hasta completar aforo. Las fuentes no indican hora de fin.",
+      "fichasRelacionadas": [],
+      "fiestaSlug": null,
+      "fuentes": [
+        {
+          "nombre": "Diario de Vicálvaro, Ayuntamiento de Madrid (1 dic 2026) — ciclo de Navidad del Festival Internacional de Órgano y Música Barroca",
+          "url": "https://informate.madrid.es/4atri2",
+          "tipo": "web"
+        },
+        {
+          "nombre": "Junta Municipal de Distrito de Vicálvaro (X)",
+          "url": "https://x.com/jmdvicalvaro/status/2127760988048945249",
+          "tipo": "red-social"
+        }
+      ],
+      "verificadoEn": "2026-12-03"
+    },
+    {
+      "id": "organo-navidad-els-biesemans-vicalvaro-12-dic-2026",
+      "nombre": "Ciclo de Navidad de órgano: Els Biesemans",
+      "estado": "confirmado",
+      "inicio": "2026-12-12T20:00:00+01:00",
+      "fin": "2026-12-12T20:00:00+01:00",
+      "sinHora": false,
+      "lugar": {
+        "nombre": "Iglesia de Santa María la Antigua",
+        "direccion": "Calle Virgen de la Antigua, 9, Vicálvaro, Madrid",
+        "zona": "vicalvaro"
+      },
+      "organizador": {
+        "nombre": "Junta Municipal de Distrito de Vicálvaro",
+        "url": "https://x.com/jmdvicalvaro"
+      },
+      "gratis": true,
+      "precio": null,
+      "entradasUrl": null,
+      "categoria": "cultura",
+      "resumen": "Concierto de la organista belga Els Biesemans, dentro del ciclo de Navidad del Festival Internacional de Órgano y Música Barroca de Vicálvaro, el sábado 12 de diciembre de 2026 a las 20:00 en la iglesia de Santa María la Antigua (calle Virgen de la Antigua, 9). Barroco navideño con obras de Bach, Händel, Nicolas Séjan y Jean-François Dandrieu. Entrada libre hasta completar aforo. Las fuentes no indican hora de fin.",
+      "fichasRelacionadas": [],
+      "fiestaSlug": null,
+      "fuentes": [
+        {
+          "nombre": "Diario de Vicálvaro, Ayuntamiento de Madrid (1 dic 2026) — ciclo de Navidad del Festival Internacional de Órgano y Música Barroca",
+          "url": "https://informate.madrid.es/4atri2",
+          "tipo": "web"
+        },
+        {
+          "nombre": "Junta Municipal de Distrito de Vicálvaro (X)",
+          "url": "https://x.com/jmdvicalvaro/status/2127760988048945249",
+          "tipo": "red-social"
+        }
+      ],
+      "verificadoEn": "2026-12-03"
+    },
+    {
+      "id": "organo-navidad-ensemble-arcovelle-vicalvaro-19-dic-2026",
+      "nombre": "Ciclo de Navidad de órgano: Ensemble Arcovelle",
+      "estado": "confirmado",
+      "inicio": "2026-12-19T20:00:00+01:00",
+      "fin": "2026-12-19T20:00:00+01:00",
+      "sinHora": false,
+      "lugar": {
+        "nombre": "Iglesia de Santa María la Antigua",
+        "direccion": "Calle Virgen de la Antigua, 9, Vicálvaro, Madrid",
+        "zona": "vicalvaro"
+      },
+      "organizador": {
+        "nombre": "Junta Municipal de Distrito de Vicálvaro",
+        "url": "https://x.com/jmdvicalvaro"
+      },
+      "gratis": true,
+      "precio": null,
+      "entradasUrl": null,
+      "categoria": "cultura",
+      "resumen": "Concierto del Ensemble Arcovelle (Mila Haydon, violín solista; Sandra Hager, violín; Lorena Sainz León, viola; Yiqi Chen, violonchelo; Alina Artemyeva, clave), dentro del ciclo de Navidad del Festival Internacional de Órgano y Música Barroca de Vicálvaro, el sábado 19 de diciembre de 2026 a las 20:00 en la iglesia de Santa María la Antigua (calle Virgen de la Antigua, 9). Obras de Torelli, Vivaldi, Marcello, Albinoni y Biber, además de «La Follia» de Vivaldi. Entrada libre hasta completar aforo. Las fuentes no indican hora de fin.",
+      "fichasRelacionadas": [],
+      "fiestaSlug": null,
+      "fuentes": [
+        {
+          "nombre": "Diario de Vicálvaro, Ayuntamiento de Madrid (1 dic 2026) — ciclo de Navidad del Festival Internacional de Órgano y Música Barroca",
+          "url": "https://informate.madrid.es/4atri2",
+          "tipo": "web"
+        },
+        {
+          "nombre": "Junta Municipal de Distrito de Vicálvaro (X)",
+          "url": "https://x.com/jmdvicalvaro/status/2127760988048945249",
+          "tipo": "red-social"
+        }
+      ],
+      "verificadoEn": "2026-12-03"
+    },
+    {
       "id": "madrid-distrito-en-corto-vicalvaro-28-nov-2026",
       "nombre": "Madrid Distrito en Corto: cinco cortometrajes en Vicálvaro",
       "estado": "confirmado",
