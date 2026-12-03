@@ -21956,5 +21956,58 @@
       }
     ],
     "verificadoEn": "2026-12-02"
+  },
+  {
+    "slug": "emera-canaveral",
+    "name": "Emera Cañaveral",
+    "description": "Emera Cañaveral es una residencia privada para personas mayores, tanto válidas como dependientes, con centro de día. Está en la calle Luis Ocaña, 2, en El Cañaveral. Según su web, admite estancias permanentes y temporales, y la vida diaria se organiza en unidades de convivencia. En noviembre de 2026 obtuvo las acreditaciones de centro libre de sujeciones y de Centro Amigable con las Personas Mayores con Demencia.",
+    "category": "salud",
+    "categoryName": "Salud y Bienestar",
+    "zona": "el-canaveral",
+    "zonaName": "El Cañaveral",
+    "address": "C. Luis Ocaña, 2, 28052 Madrid",
+    "phone": "+34 919 92 08 49",
+    "website": "https://emera-group.es/residencias-personas-mayores/emera-el-canaveral/",
+    "marca": "Emera",
+    "tipoGestion": "privada",
+    "tags": [
+      "residencia",
+      "mayores",
+      "centro-de-día",
+      "dependencia"
+    ],
+    "aparcamiento": true,
+    "featured": false,
+    "servicios": [
+      "Residencia para personas mayores válidas y dependientes",
+      "Centro de día",
+      "Habitaciones dobles e individuales",
+      "Estancias permanentes",
+      "Estancias temporales (recuperación y respiro familiar)",
+      "Rehabilitación y postoperatorio",
+      "Servicio religioso",
+      "Cafetería",
+      "Parking",
+      "Jardines y terrazas",
+      "Cocina propia"
+    ],
+    "destacados": [
+      "Modelo de unidades de convivencia (según su web)",
+      "Acreditada como centro libre de sujeciones físicas y químicas (17 de noviembre de 2026, tras la evaluación de CEOMA)",
+      "Acreditada como Centro Amigable con las Personas Mayores con Demencia (noviembre de 2026)"
+    ],
+    "fuentes": [
+      {
+        "nombre": "Emera: web oficial de Emera El Cañaveral (servicios, dirección y teléfono)",
+        "url": "https://emera-group.es/residencias-personas-mayores/emera-el-canaveral/",
+        "tipo": "web"
+      },
+      {
+        "nombre": "Nuevo Sureste (2 dic 2026): acreditaciones de Emera Cañaveral",
+        "url": "https://nuevosureste.es/emera-canaveral-2/",
+        "tipo": "noticia"
+      }
+    ],
+    "verificadoEn": "2026-12-03"
   }
 ]
