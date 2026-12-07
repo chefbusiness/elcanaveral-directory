@@ -1,6 +1,43 @@
 {
   "items": [
     {
+      "id": "ciudad-de-la-navidad-vicalvaro-2026-2027",
+      "nombre": "Ciudad de la Navidad en Vicálvaro 2026-2027",
+      "estado": "confirmado",
+      "inicio": "2026-12-03T00:00:00+01:00",
+      "fin": "2027-01-10T00:00:00+01:00",
+      "sinHora": true,
+      "lugar": {
+        "nombre": "Recinto Ferial de Vicálvaro y avenida de Miguel Delibes (El Cañaveral)",
+        "direccion": "Calle de Villablanca, s/n (Recinto Ferial) y avenida de Miguel Delibes, entre las calles de la Ilusión y de la Simpatía, El Cañaveral, Vicálvaro, Madrid",
+        "zona": "el-canaveral"
+      },
+      "organizador": {
+        "nombre": "Junta Municipal de Distrito de Vicálvaro",
+        "url": "https://x.com/jmdvicalvaro"
+      },
+      "gratis": false,
+      "precio": null,
+      "entradasUrl": null,
+      "categoria": "ocio",
+      "resumen": "La Ciudad de la Navidad del distrito de Vicálvaro se celebra del 3 de diciembre de 2026 al 10 de enero de 2027, con pista de hielo, atracciones y espectáculos familiares, en dos ubicaciones: el Recinto Ferial (calle de Villablanca, s/n) y la avenida de Miguel Delibes, entre las calles de la Ilusión y de la Simpatía, en El Cañaveral. Así lo anunció la Junta Municipal de Vicálvaro el 3 de diciembre, el mismo día de la apertura, y lo confirma la ficha oficial del Ayuntamiento. El cartel difundido por la Junta indica que, a partir del 9 de diciembre, todos los miércoles las atracciones están al 50 % y la pista de hielo a precio reducido. Las fuentes no indican los horarios ni el precio habitual de la pista o de las atracciones. Una nota de Diario de Madrid del 4 de diciembre sitúa el evento «del 3 al 10 de diciembre»; esta ficha sigue el anuncio de la Junta y el cartel oficial, que cifran el periodo hasta el 10 de enero.",
+      "fichasRelacionadas": [],
+      "fiestaSlug": null,
+      "fuentes": [
+        {
+          "nombre": "Junta Municipal de Distrito de Vicálvaro (X, 3 dic 2026) — anuncio de la Ciudad de la Navidad",
+          "url": "https://x.com/jmdvicalvaro/status/2128493345982804421",
+          "tipo": "red-social"
+        },
+        {
+          "nombre": "Ayuntamiento de Madrid — Ciudad de la Navidad (ficha oficial; enlace del anuncio de la Junta)",
+          "url": "https://informate.madrid.es/a6shn2",
+          "tipo": "institucional"
+        }
+      ],
+      "verificadoEn": "2026-12-07"
+    },
+    {
       "id": "organo-navidad-paolo-oreni-vicalvaro-5-dic-2026",
       "nombre": "Ciclo de Navidad de órgano: Paolo Oreni",
       "estado": "confirmado",
