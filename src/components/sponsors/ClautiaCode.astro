@@ -1,0 +1,100 @@
+---
+/** Promo-code chip: copies the code and stays out of the sponsor-link click. */
+interface Props {
+  code: string;
+  label: string;
+  copied: string;
+  location: string;
+  variant: string;
+}
+const { code, label, copied, location, variant } = Astro.props;
+---
+<span class="cs__code-wrap">
+  <button
+    type="button"
+    class="cs__code"
+    data-clautia-code={code}
+    data-clautia-location={location}
+    data-clautia-variant={variant}
+    data-copied={copied}
+    aria-label={label}
+  >
+    <span class="cs__code-value">{code}</span>
+    <svg class="cs__code-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <rect x="9" y="9" width="13" height="13" rx="2" fill="none" stroke="currentColor" stroke-width="2"></rect>
+      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+    </svg>
+  </button>
+  <span class="cs__copied" role="status" aria-live="polite"></span>
+</span>
+<script is:inline>
+(function () {
+  if (window.__clautiaCodeCopy) return;
+  window.__clautiaCodeCopy = 1;
+  var timers = new WeakMap();
+
+  function fallbackCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.left = "0";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
+  function selectCode(btn) {
+    var value = btn.querySelector(".cs__code-value");
+    var sel = value && window.getSelection();
+    if (!value || !sel) return;
+    var range = document.createRange();
+    range.selectNodeContents(value);
+    sel.removeAllRanges();
+    sel.addRange(range);
+  }
+
+  function announce(btn) {
+    var wrap = btn.parentNode;
+    var live = wrap && wrap.querySelector(".cs__copied");
+    if (!live) return;
+    live.textContent = btn.getAttribute("data-copied") || "";
+    var prev = timers.get(btn);
+    if (prev) clearTimeout(prev);
+    timers.set(btn, setTimeout(function () { live.textContent = ""; }, 2000));
+  }
+
+  function track(btn) {
+    if (typeof window.gtag !== "function") return;
+    window.gtag("event", "clautia_code_copy", {
+      page: location.pathname,
+      location: btn.getAttribute("data-clautia-location"),
+      variant: btn.getAttribute("data-clautia-variant"),
+    });
+  }
+
+  document.addEventListener("click", function (e) {
+    var btn = e.target && e.target.closest && e.target.closest("button.cs__code");
+    if (!btn) return;
+    e.preventDefault();
+    e.stopPropagation();
+    var code = btn.getAttribute("data-clautia-code") || "";
+    var done = function (ok) {
+      if (!ok) { selectCode(btn); return; }
+      announce(btn);
+      track(btn);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(code).then(function () { done(true); }).catch(function () { done(fallbackCopy(code)); });
+    } else {
+      done(fallbackCopy(code));
+    }
+  }, true);
+})();
+</script>

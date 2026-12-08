@@ -21,7 +21,9 @@
      "LinkedIn: perfil o Página"
     ],
     "card_badge": "Patrocinador",
-    "card_link": "Ver herramienta →"
+    "card_link": "Ver herramienta →",
+    "copy_label": "Copiar el código EARLYBIRD30",
+    "copied": "¡Copiado!"
    },
    "offer": {
     "label": "Oferta de lanzamiento",
