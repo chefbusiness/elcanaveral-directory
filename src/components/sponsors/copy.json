@@ -1,0 +1,48 @@
+{
+ "domain": "elcanaveral.info",
+ "defaultLocale": "es",
+ "clautiaLocale": {
+  "es": "es"
+ },
+ "offer": {
+  "code": "EARLYBIRD30",
+  "until": "2027-02-08"
+ },
+ "locales": {
+  "es": {
+   "ui": {
+    "label": "Patrocinado",
+    "sr_new_tab": "(se abre en una pestaña nueva)",
+    "logo_alt": "Logotipo de Clautia, gestor agéntico de redes sociales",
+    "chips": [
+     "10 redes sociales",
+     "Marcas ilimitadas",
+     "Calendario por marca",
+     "LinkedIn: perfil o Página"
+    ],
+    "card_badge": "Patrocinador",
+    "card_link": "Ver herramienta →"
+   },
+   "offer": {
+    "label": "Oferta de lanzamiento",
+    "big": "−30 %",
+    "line": "los 3 primeros meses en los planes mensuales",
+    "line_code": "los 3 primeros meses en planes mensuales con el código",
+    "short": "los 3 primeros meses",
+    "with_code": "con el código",
+    "fine": "Para la primera suscripción de cada espacio, contratada hasta el 8 de febrero de 2027."
+   },
+   "eyebrow": "Clautia · Comercio de barrio",
+   "mega": {
+    "headline": "Que el barrio vea las novedades de su tienda cada semana",
+    "body": "Clautia redacta, programa y publica ofertas, horarios y novedades en 10 redes, para ayudar a llevar vecinos y clientes hasta su puerta.",
+    "cta": "Conocer Clautia"
+   },
+   "inline": {
+    "headline": "Tienda, taller o consulta: sus redes, con un agente de IA",
+    "body": "Clautia publica también en Google Business Profile, y el agente confirma antes de publicar al momento.",
+    "cta": "Ver Clautia"
+   }
+  }
+ }
+}

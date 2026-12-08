@@ -7,6 +7,7 @@ import type { Listicle } from "@/lib/listicles";
 import { abreDomingo } from "@/lib/directory";
 import { UBICACION_POR_DEFECTO, enlaceCtaLocalseoads } from "@/lib/localseoads";
 import { mencionaCalleRestringida } from "@/lib/seo-ficha.mjs";
+import ClautiaSponsor from "../../components/sponsors/ClautiaSponsor.astro";
 
 export function getStaticPaths() {
   return generateListiclePaths();
@@ -211,6 +212,8 @@ const faqSchema = listicle.faq && listicle.faq.length > 0
           );
         })}
       </div>
+
+      <ClautiaSponsor variant="banner" content={listicle.slug} locale="es" />
 
       <!-- Enlace al directorio completo de la categoría -->
       <div class="mt-6 text-center">

@@ -1,0 +1,147 @@
+/* Clautia sponsor component — shared by the holding sites.
+   Source of identity: https://clautia.com/prensa (press kit). Colors: lima #E6FF3D, tinta #0F0F0F, papel #F7F7F7, enlace #2433FF.
+   CSS only. No webfonts: type inherits from the host site (--cs-font). Per-site tokens go on .clautia-sponsor or an ancestor. */
+
+.clautia-sponsor {
+  --cs-lima: #e6ff3d;
+  --cs-ink: #0f0f0f;
+  --cs-paper: #f7f7f7;
+  --cs-link: #2433ff;
+  --cs-link-dark: #8a97ff;
+  --cs-muted: #5c5c5c;       /* secondary text on light (AA) */
+  --cs-muted-dark: #a3a3a3;  /* secondary text on ink */
+  /* host-site tokens (override per site) */
+  --cs-font: inherit;
+  --cs-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --cs-radius: 0;
+  --cs-border: rgba(15, 15, 15, .16);  /* neutral container border */
+  --cs-bg: #fff;                        /* neutral container bg (inline variant) */
+  --cs-gap: 2.5rem;                     /* vertical margin around the block */
+
+  display: block;
+  box-sizing: border-box;
+  clear: both;
+  width: 100%;
+  margin: var(--cs-gap) 0;
+  font-family: var(--cs-font);
+  font-size: 16px;
+  line-height: 1.45;
+  text-align: left;
+  letter-spacing: normal;
+  text-transform: none;
+  font-style: normal;
+}
+.clautia-sponsor *, .clautia-sponsor *::before, .clautia-sponsor *::after { box-sizing: border-box; }
+.clautia-sponsor a.cs__link {
+  display: flex; color: inherit; text-decoration: none; border: 0; background: none;
+  border-radius: var(--cs-radius); position: relative;
+}
+.clautia-sponsor a.cs__link:focus-visible { outline: 2px solid var(--cs-link); outline-offset: 3px; }
+.clautia-sponsor img.cs__logo { display: block; max-width: none; height: auto; margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; }
+.clautia-sponsor .cs__label {
+  font-family: var(--cs-mono); font-size: 10px; line-height: 1; letter-spacing: .14em; text-transform: uppercase; font-weight: 500;
+}
+.clautia-sponsor .cs__eyebrow {
+  font-family: var(--cs-mono); font-size: 11px; line-height: 1.3; letter-spacing: .1em; text-transform: uppercase; font-weight: 500;
+}
+.clautia-sponsor .cs__headline { font-weight: 600; letter-spacing: -.01em; line-height: 1.2; margin: 0; padding: 0; }
+.clautia-sponsor .cs__body { margin: 0; padding: 0; line-height: 1.5; }
+.clautia-sponsor .cs__cta {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5em; white-space: nowrap;
+  font-family: var(--cs-font); font-weight: 600; font-size: 14px; line-height: 1; padding: 13px 20px;
+  border-radius: var(--cs-radius); transition: background-color .15s, color .15s;
+}
+:is(.clautia-sponsor,.cs-topbar,.cb-aliado-card) .cs__sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---------- OFFER (verified on clautia.com/pricing; see DESIGN.md) ---------- */
+.clautia-sponsor .cs__offer { background: var(--cs-lima); color: var(--cs-ink); }
+:is(.clautia-sponsor,.cs-topbar) .cs__code {
+  display: inline-block; font-family: var(--cs-mono); font-weight: 700; letter-spacing: .06em; color: var(--cs-ink);
+  background: #fff; border: 2px dashed var(--cs-ink); padding: 6px 10px; line-height: 1.1; user-select: all; -webkit-user-select: all; cursor: text;
+}
+.clautia-sponsor .cs__offer-label { font-family: var(--cs-mono); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; font-weight: 600; }
+
+/* ---------- MEGABANNER (ink slab, full width of its container) ---------- */
+.clautia-sponsor--mega { display: grid; grid-template-columns: 1fr; background: var(--cs-ink); color: #f4f4f2; border: 1px solid var(--cs-border); border-radius: var(--cs-radius); overflow: hidden; }
+.clautia-sponsor--mega a.cs__link { flex-direction: column; gap: 22px; padding: 22px 24px 26px; }
+.clautia-sponsor--mega .cs__label { color: var(--cs-muted-dark); display: flex; align-items: center; gap: 10px; }
+.clautia-sponsor--mega .cs__label::before { content: ""; width: 8px; height: 8px; background: var(--cs-lima); display: inline-block; }
+.clautia-sponsor--mega .cs__row { display: grid; grid-template-columns: 1fr; gap: 20px; align-items: center; }
+.clautia-sponsor--mega .cs__logo { width: 168px; }
+.clautia-sponsor--mega .cs__eyebrow { color: var(--cs-lima); margin-bottom: 8px; }
+.clautia-sponsor--mega .cs__headline { font-size: 1.5rem; color: #f4f4f2; }
+.clautia-sponsor--mega .cs__body { color: var(--cs-muted-dark); font-size: .95rem; margin-top: 8px; max-width: 60ch; }
+.clautia-sponsor--mega .cs__chips { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; padding: 0; }
+.clautia-sponsor--mega .cs__chips li { margin: 0; padding: 6px 10px; border: 1px solid #3d3d3d; color: #f4f4f2; font-family: var(--cs-mono); font-size: 11px; line-height: 1.2; letter-spacing: .02em; }
+.clautia-sponsor--mega .cs__cta { background: var(--cs-lima); color: var(--cs-ink); width: 100%; }
+.clautia-sponsor--mega a.cs__link:hover .cs__cta, .clautia-sponsor--mega a.cs__link:focus-visible .cs__cta { background: #fff; }
+.clautia-sponsor--mega a.cs__link:focus-visible { outline-color: var(--cs-link-dark); }
+.clautia-sponsor--mega .cs__offer { padding: 20px 24px 22px; display: grid; gap: 8px; align-content: center; }
+.clautia-sponsor--mega .cs__offer-big { font-size: 2.75rem; line-height: 1; font-weight: 700; letter-spacing: -.03em; }
+.clautia-sponsor--mega .cs__offer-line { font-size: .95rem; font-weight: 600; line-height: 1.3; }
+.clautia-sponsor--mega .cs__offer .cs__code { justify-self: start; font-size: 1.15rem; margin-top: 4px; }
+.clautia-sponsor--mega .cs__offer-fine { font-size: .78rem; line-height: 1.35; }
+@media (min-width: 900px) {
+  .clautia-sponsor--mega { grid-template-columns: minmax(0, 1fr) 300px; }
+  .clautia-sponsor--mega a.cs__link { padding: 22px 36px 32px; gap: 26px; }
+  .clautia-sponsor--mega .cs__row { grid-template-columns: 168px minmax(0, 1fr); gap: 32px; }
+  .clautia-sponsor--mega .cs__headline { font-size: 1.7rem; }
+  .clautia-sponsor--mega .cs__cta { width: fit-content; grid-column: 2; }
+  .clautia-sponsor--mega .cs__offer { padding: 28px 28px; }
+}
+
+/* ---------- IN-CONTENT BANNER (neutral card, light) ---------- */
+.clautia-sponsor--inline { background: var(--cs-bg); color: var(--cs-ink); border: 1px solid var(--cs-border); border-radius: var(--cs-radius); max-width: 100%; overflow: hidden; }
+.clautia-sponsor--inline a.cs__link { flex-direction: column; gap: 14px; padding: 18px 20px 18px; border-left: 4px solid var(--cs-lima); border-radius: var(--cs-radius); }
+.clautia-sponsor--inline .cs__label { color: var(--cs-muted); }
+.clautia-sponsor--inline .cs__row { display: grid; grid-template-columns: 1fr; gap: 14px; align-items: center; }
+.clautia-sponsor--inline .cs__logo { width: 120px; }
+.clautia-sponsor--inline .cs__headline { font-size: 1.125rem; color: var(--cs-ink); }
+.clautia-sponsor--inline .cs__body { color: var(--cs-muted); font-size: .9rem; margin-top: 4px; }
+.clautia-sponsor--inline .cs__cta { background: var(--cs-ink); color: #fff; width: 100%; }
+.clautia-sponsor--inline a.cs__link:hover .cs__cta, .clautia-sponsor--inline a.cs__link:focus-visible .cs__cta { background: var(--cs-link); }
+.clautia-sponsor--inline .cs__offer { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; padding: 12px 20px; font-size: .85rem; line-height: 1.35; }
+.clautia-sponsor--inline .cs__offer-big { font-weight: 700; font-size: 1.25rem; letter-spacing: -.02em; }
+.clautia-sponsor--inline .cs__offer-line { font-weight: 600; flex: 1 1 14em; }
+.clautia-sponsor--inline .cs__offer-fine { flex: 1 1 100%; font-size: .75rem; }
+.clautia-sponsor--inline .cs__code { font-size: .95rem; padding: 4px 8px; }
+@media (min-width: 640px) {
+  .clautia-sponsor--inline a.cs__link { padding: 18px 24px 20px; }
+  .clautia-sponsor--inline .cs__row { grid-template-columns: 120px minmax(0, 1fr) auto; gap: 24px; }
+  .clautia-sponsor--inline .cs__cta { width: auto; }
+  .clautia-sponsor--inline .cs__offer { padding: 12px 24px; }
+}
+
+/* ---------- ROTATING BUSINESS-TYPE WORD (CSS only) ----------
+   All words sit in one grid cell, so the width is the longest word: no layout shift.
+   10 words x 3 s = 30 s cycle (matches the 10 keyframe slots below). Pauses on hover/focus (WCAG 2.2.2). */
+:is(.clautia-sponsor,.cs-topbar) .cs__rot { display: inline-grid; vertical-align: baseline; text-align: left; color: inherit; }
+:is(.clautia-sponsor,.cs-topbar) .cs__rot-word { grid-area: 1 / 1; white-space: nowrap; opacity: 0; font-weight: 700; box-shadow: inset 0 -.32em 0 var(--cs-lima); color: inherit; animation: cs-rot 30s infinite both; animation-delay: calc(var(--i) * 3s); }
+:is(.clautia-sponsor,.cs-topbar) .cs__rot-static { display: none; font-weight: 700; box-shadow: inset 0 -.32em 0 var(--cs-lima); color: inherit; }
+:is(.clautia-sponsor,.cs-topbar):hover .cs__rot-word, :is(.clautia-sponsor,.cs-topbar):focus-within .cs__rot-word { animation-play-state: paused; }
+@keyframes cs-rot {
+  0% { opacity: 0; transform: translateY(.35em); }
+  1.5% { opacity: 1; transform: none; }
+  8.5% { opacity: 1; transform: none; }
+  10% { opacity: 0; transform: translateY(-.35em); }
+  100% { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.clautia-sponsor,.cs-topbar) .cs__rot-word { display: none; animation: none; }
+  :is(.clautia-sponsor,.cs-topbar) .cs__rot-static { display: inline; }
+}
+
+/* ---------- card mini offer (chefbusiness.co /aliados/ card) ---------- */
+.clautia-sponsor-card-offer { background: #e6ff3d; color: #0f0f0f; margin: 0 0 16px; padding: 10px 12px; font-size: .82rem; line-height: 1.35; }
+.clautia-sponsor-card-offer strong { font-weight: 700; }
+.clautia-sponsor-card-offer .cs__code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-weight: 700; letter-spacing: .05em; background: #fff; border: 2px dashed #0f0f0f; padding: 2px 6px; user-select: all; -webkit-user-select: all; }
+.clautia-sponsor-card-offer small { display: block; margin-top: 4px; font-size: .72rem; }
+
+/* ---------- print / reduced motion ---------- */
+@media print { .clautia-sponsor, .cs-topbar { display: none; } }
+@media (prefers-reduced-motion: reduce) { .clautia-sponsor .cs__cta { transition: none; } }
+
+/* ---------- per-site tokens (set only what the host needs) ----------
+   chefbusiness.co : --cs-border: #e5ddd0; --cs-bg: #fefcf8;
+   johnguerrero.es : --cs-border: #000;    --cs-bg: #faf8f5;
+   other sites     : defaults.                                                         */

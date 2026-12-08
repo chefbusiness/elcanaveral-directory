@@ -1,0 +1,124 @@
+---
+/**
+ * ClautiaSponsor — shared Clautia sponsor block for the holding sites (one design, per-site copy).
+ * Source design: Holding DesignSEO, 8-dic-2026 (approved by John for draft PRs). Identity: clautia.com/prensa press kit, logos unmodified.
+ *
+ * Props
+ *  variant   "megabanner" | "banner" | "tarjeta" | "topbar"   → also utm_medium
+ *  content   page slug or placement → utm_content + GA4 `location` (topbar always reports "topbar")
+ *  locale    one of the keys in ./copy.json → locales (defaults to copy.defaultLocale)
+ *  override  optional per-post { headline?, body? }
+ *  rotating  rotating business-type word headline (johnguerrero.es only; needs copy.locales[x].rotator)
+ *  sector    value for the {sector} token (timlup.pro); falls back to locales[x].sectorFallback
+ *  today     build date; the offer block disappears after copy.offer.until (re-build on 9-feb-2027)
+ *
+ * No client JS. Tracking: include <ClautiaSponsorTracking /> once in the layout (only on sites with GA4).
+ */
+import copy from "./copy.json";
+import "./clautia-sponsor.css"; // bundled only on pages that render the component
+type Variant = "megabanner" | "banner" | "tarjeta" | "topbar";
+interface Props { variant: Variant; content: string; locale?: string; override?: { headline?: string; body?: string };
+  rotating?: boolean; sector?: string; today?: Date; assetBase?: string }
+const { variant, content, locale = copy.defaultLocale, override = {}, rotating = false, sector, today = new Date(),
+  assetBase = "/images/sponsors/clautia" } = Astro.props;
+const keyOf = (obj: any, k: string) => Object.keys(obj).find((x) => x.toLowerCase() === String(k).toLowerCase());
+const lk = keyOf(copy.locales, locale) ?? copy.defaultLocale; // case-insensitive: "pt-br" === "pt-BR"
+const L: any = (copy.locales as any)[lk];
+const ui = L.ui, o = L.offer;
+const showOffer = today.getTime() <= new Date(copy.offer.until + "T23:59:59+01:00").getTime();
+const sub = (s?: string) => (s ?? "").replaceAll("{sector}", sector || L.sectorFallback || "");
+const clautiaLocale = (copy.clautiaLocale as any)[lk] ?? "en"; // clautia.com has es, en, ca, eu, gl; anything else → /en
+const qs = new URLSearchParams({ utm_source: copy.domain, utm_medium: variant, utm_campaign: "holding_sponsor", utm_content: content });
+const href = `https://clautia.com/${clautiaLocale}?${qs}`;
+const loc = variant === "topbar" ? "topbar" : content;
+const rot = (rotating || variant === "topbar") ? L.rotator : null;
+const m = variant === "megabanner" ? L.mega : L.inline;
+const headline = sub(override.headline ?? m?.headline);
+const body = rot && L.body ? L.body : sub(override.body ?? m?.body);
+const cta = rot && L.cta ? L.cta : m?.cta;
+const link = { href, target: "_blank", rel: "sponsored noopener", "data-clautia-sponsor": "", "data-clautia-location": loc, "data-clautia-variant": variant };
+const words = rot ? rot.words.map((w: string, i: number) => ({ w, i })) : [];
+---
+{variant === "megabanner" && (
+  <aside class="clautia-sponsor clautia-sponsor--mega" aria-label={`${ui.label}: Clautia`}>
+    <a class="cs__link" {...link}>
+      <span class="cs__label">{ui.label}</span>
+      <div class="cs__row">
+        <img class="cs__logo" src={`${assetBase}/clautia-logotipo-oscuro.svg`} width="168" height="48" alt={ui.logo_alt} decoding="async" />
+        <div>
+          <div class="cs__eyebrow">{sub(L.eyebrow)}</div>
+          <div class="cs__headline">{headline}</div>
+          <div class="cs__body">{body}</div>
+          <ul class="cs__chips">{ui.chips.map((x: string) => <li>{x}</li>)}</ul>
+        </div>
+        <span class="cs__cta">{cta} <span aria-hidden="true">→</span></span>
+      </div>
+      <span class="cs__sr">{ui.sr_new_tab}</span>
+    </a>
+    {showOffer && (
+      <div class="cs__offer">
+        <span class="cs__offer-label">{o.label}</span><div class="cs__offer-big">{o.big}</div>
+        <div class="cs__offer-line">{o.line}</div><span class="cs__code">{copy.offer.code}</span><div class="cs__offer-fine">{o.fine}</div>
+      </div>
+    )}
+  </aside>
+)}
+{variant === "banner" && (
+  <aside class="clautia-sponsor clautia-sponsor--inline" aria-label={`${ui.label}: Clautia`}>
+    <a class="cs__link" {...link}>
+      <span class="cs__label">{ui.label}</span>
+      <div class="cs__row">
+        <img class="cs__logo" src={`${assetBase}/clautia-logotipo-claro.svg`} width="120" height="35" alt={ui.logo_alt} loading="lazy" decoding="async" />
+        <div>
+          {rot ? (
+            <div class="cs__headline">
+              <span class="cs__sr">{rot.sr_sentence}</span>
+              <span aria-hidden="true">{rot.before}<span class="cs__rot">{words.map(({ w, i }: any) => <span class="cs__rot-word" style={`--i:${i}`}>{w}</span>)}<span class="cs__rot-static">{rot.static_word}</span></span>{rot.after}</span>
+            </div>
+          ) : <div class="cs__headline">{headline}</div>}
+          <div class="cs__body">{body}</div>
+        </div>
+        <span class="cs__cta">{cta} <span aria-hidden="true">→</span></span>
+      </div>
+      <span class="cs__sr">{ui.sr_new_tab}</span>
+    </a>
+    {showOffer && (
+      <div class="cs__offer">
+        <span class="cs__offer-big">{o.big}</span>
+        <span class="cs__offer-line">{o.line_code} <span class="cs__code">{copy.offer.code}</span></span>
+        <span class="cs__offer-fine">{o.fine}</span>
+      </div>
+    )}
+  </aside>
+)}
+{variant === "tarjeta" && (
+  /* chefbusiness.co /aliados/ only. Render it INSIDE aliados.astro markup (or pass the scoped classes), so the page's scoped .cb-aliado-card styles apply. */
+  <a {...link} class="cb-aliado-card cb-aliado-card--tool">
+    <img class="cb-aliado-card-logo" src={`${assetBase}/clautia-simbolo.svg`} alt={ui.logo_alt} width="56" height="56" decoding="async" />
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px">
+      <div class="cb-aliado-card-tag" style="margin:0">{L.card.tag}</div>
+      <div class="cb-aliado-card-badge" style="margin:0">{ui.card_badge}</div>
+    </div>
+    <div class="cb-aliado-card-name">Clautia</div>
+    <p class="cb-aliado-card-desc">{L.card.desc}</p>
+    {showOffer && <div class="clautia-sponsor-card-offer"><strong>{o.big} {o.short}</strong> {o.with_code} <span class="cs__code">{copy.offer.code}</span><small>{o.fine}</small></div>}
+    <span class="cb-aliado-card-link">{ui.card_link}</span>
+    <span class="cs__sr">{ui.sr_new_tab}</span>
+  </a>
+)}
+{variant === "topbar" && rot && (
+  /* johnguerrero.es: once in BaseLayout, first child of <body>. <head> must include <ClautiaTopbarHead /> (no-flash check). */
+  <div class="cs-topbar" role="region" aria-label={`${ui.label}: Clautia`}>
+    <a class="cs__link" {...link}>
+      <span class="cs__label">{ui.label}</span>
+      <img class="cs__logo" src={`${assetBase}/clautia-logotipo-oscuro.svg`} width="96" height="28" alt={ui.logo_alt} decoding="async" />
+      <img class="cs-topbar__sym" src={`${assetBase}/clautia-simbolo.svg`} width="20" height="20" alt="Clautia" decoding="async" />
+      <span class="cs-topbar__text"><span class="cs-topbar__lead">{rot.lead}</span>{rot.before_mobile === undefined ? rot.before_short : <><span class="cs-topbar__pre">{rot.before_short}</span>{rot.before_mobile && <span class="cs-topbar__pre-m">{rot.before_mobile}</span>}</>}<span class="cs__sr">{rot.static_word}</span><span class="cs__rot" aria-hidden="true">{words.map(({ w, i }: any) => <span class="cs__rot-word" style={`--i:${i}`}>{w}</span>)}<span class="cs__rot-static">{rot.static_word}</span></span><span class="cs-topbar__tail">{rot.after.replace(/\.$/, "")}</span></span>
+      {showOffer && <span class="cs-topbar__offer"><span>{L.topbar.offer_short}</span><span class="cs__code">{copy.offer.code}</span></span>}
+      <span class="cs-topbar__cta">{L.topbar.cta} →</span>
+      <span class="cs__sr">{ui.sr_new_tab}</span>
+    </a>
+    <button type="button" class="cs-topbar__close" aria-label={L.topbar.close}>×</button>
+    <script is:inline>(function(){var b=document.currentScript&&document.currentScript.parentNode.querySelector(".cs-topbar__close");if(!b)return;b.addEventListener("click",function(){document.documentElement.classList.add("cs-tb-off");try{sessionStorage.setItem("cs-tb-x","1")}catch(e){}})})();</script>
+  </div>
+)}
