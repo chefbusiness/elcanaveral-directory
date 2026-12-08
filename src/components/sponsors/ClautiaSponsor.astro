@@ -12,9 +12,11 @@
  *  sector    value for the {sector} token (timlup.pro); falls back to locales[x].sectorFallback
  *  today     build date; the offer block disappears after copy.offer.until (re-build on 9-feb-2027)
  *
- * No client JS. Tracking: include <ClautiaSponsorTracking /> once in the layout (only on sites with GA4).
+ * The promo code is a button (ClautiaCode): it copies the code and does not follow the sponsor link.
+ * Tracking: include <ClautiaSponsorTracking /> once in the layout (only on sites with GA4).
  */
 import copy from "./copy.json";
+import ClautiaCode from "./ClautiaCode.astro";
 import "./clautia-sponsor.css"; // bundled only on pages that render the component
 type Variant = "megabanner" | "banner" | "tarjeta" | "topbar";
 interface Props { variant: Variant; content: string; locale?: string; override?: { headline?: string; body?: string };
@@ -37,6 +39,7 @@ const headline = sub(override.headline ?? m?.headline);
 const body = rot && L.body ? L.body : sub(override.body ?? m?.body);
 const cta = rot && L.cta ? L.cta : m?.cta;
 const link = { href, target: "_blank", rel: "sponsored noopener", "data-clautia-sponsor": "", "data-clautia-location": loc, "data-clautia-variant": variant };
+const codeProps = { code: copy.offer.code, label: ui.copy_label, copied: ui.copied, location: loc, variant };
 const words = rot ? rot.words.map((w: string, i: number) => ({ w, i })) : [];
 ---
 {variant === "megabanner" && (
@@ -58,7 +61,7 @@ const words = rot ? rot.words.map((w: string, i: number) => ({ w, i })) : [];
     {showOffer && (
       <div class="cs__offer">
         <span class="cs__offer-label">{o.label}</span><div class="cs__offer-big">{o.big}</div>
-        <div class="cs__offer-line">{o.line}</div><span class="cs__code">{copy.offer.code}</span><div class="cs__offer-fine">{o.fine}</div>
+        <div class="cs__offer-line">{o.line}</div><ClautiaCode {...codeProps} /><div class="cs__offer-fine">{o.fine}</div>
       </div>
     )}
   </aside>
@@ -85,7 +88,7 @@ const words = rot ? rot.words.map((w: string, i: number) => ({ w, i })) : [];
     {showOffer && (
       <div class="cs__offer">
         <span class="cs__offer-big">{o.big}</span>
-        <span class="cs__offer-line">{o.line_code} <span class="cs__code">{copy.offer.code}</span></span>
+        <span class="cs__offer-line"><span class="cs__offer-line-text">{o.line_code}</span><ClautiaCode {...codeProps} /></span>
         <span class="cs__offer-fine">{o.fine}</span>
       </div>
     )}
@@ -101,7 +104,7 @@ const words = rot ? rot.words.map((w: string, i: number) => ({ w, i })) : [];
     </div>
     <div class="cb-aliado-card-name">Clautia</div>
     <p class="cb-aliado-card-desc">{L.card.desc}</p>
-    {showOffer && <div class="clautia-sponsor-card-offer"><strong>{o.big} {o.short}</strong> {o.with_code} <span class="cs__code">{copy.offer.code}</span><small>{o.fine}</small></div>}
+    {showOffer && <div class="clautia-sponsor-card-offer"><strong>{o.big} {o.short}</strong> <span class="cs__offer-line-text">{o.with_code}</span> <ClautiaCode {...codeProps} /><small>{o.fine}</small></div>}
     <span class="cb-aliado-card-link">{ui.card_link}</span>
     <span class="cs__sr">{ui.sr_new_tab}</span>
   </a>
@@ -114,7 +117,7 @@ const words = rot ? rot.words.map((w: string, i: number) => ({ w, i })) : [];
       <img class="cs__logo" src={`${assetBase}/clautia-logotipo-oscuro.svg`} width="96" height="28" alt={ui.logo_alt} decoding="async" />
       <img class="cs-topbar__sym" src={`${assetBase}/clautia-simbolo.svg`} width="20" height="20" alt="Clautia" decoding="async" />
       <span class="cs-topbar__text"><span class="cs-topbar__lead">{rot.lead}</span>{rot.before_mobile === undefined ? rot.before_short : <><span class="cs-topbar__pre">{rot.before_short}</span>{rot.before_mobile && <span class="cs-topbar__pre-m">{rot.before_mobile}</span>}</>}<span class="cs__sr">{rot.static_word}</span><span class="cs__rot" aria-hidden="true">{words.map(({ w, i }: any) => <span class="cs__rot-word" style={`--i:${i}`}>{w}</span>)}<span class="cs__rot-static">{rot.static_word}</span></span><span class="cs-topbar__tail">{rot.after.replace(/\.$/, "")}</span></span>
-      {showOffer && <span class="cs-topbar__offer"><span>{L.topbar.offer_short}</span><span class="cs__code">{copy.offer.code}</span></span>}
+      {showOffer && <span class="cs-topbar__offer"><span class="cs__offer-line-text">{L.topbar.offer_short}</span><ClautiaCode {...codeProps} /></span>}
       <span class="cs-topbar__cta">{L.topbar.cta} →</span>
       <span class="cs__sr">{ui.sr_new_tab}</span>
     </a>
