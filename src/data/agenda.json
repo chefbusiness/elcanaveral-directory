@@ -112,6 +112,43 @@
       "verificadoEn": "2026-12-03"
     },
     {
+      "id": "la-muestra-canaveral-13-dic-2026",
+      "nombre": "La Muestra El Cañaveral – Vicálvaro (diciembre 2026)",
+      "estado": "confirmado",
+      "inicio": "2026-12-13T10:00:00+01:00",
+      "fin": "2026-12-13T16:00:00+01:00",
+      "sinHora": false,
+      "lugar": {
+        "nombre": "Avenida Provisional Gran Vía de Vicálvaro",
+        "direccion": "Avenida Provisional Gran Vía de Vicálvaro, El Cañaveral, Vicálvaro, Madrid",
+        "zona": "el-canaveral"
+      },
+      "organizador": {
+        "nombre": "Gescomer / La Muestra",
+        "url": "https://lamuestra.es/"
+      },
+      "gratis": false,
+      "precio": null,
+      "entradasUrl": null,
+      "categoria": "comercio",
+      "resumen": "Mercado de La Muestra en El Cañaveral (Vicálvaro): domingo 13 de diciembre de 2026, de 10:00 a 16:00, en la Avenida Provisional Gran Vía de Vicálvaro. Según lamuestra.es, la cita reúne productores, moda, artesanía y actividades infantiles, y la web anuncia también otra fecha el domingo 10 de enero de 2027, en el mismo horario y lugar. Algunos agregadores publican un horario de 10:00 a 18:00, pero se usa el de la web oficial. Según Mercadillos.org, el mercado de El Cañaveral se celebra el segundo domingo de cada mes.",
+      "fichasRelacionadas": [],
+      "fiestaSlug": null,
+      "fuentes": [
+        {
+          "nombre": "La Muestra (lamuestra.es) — próxima cita en El Cañaveral",
+          "url": "https://lamuestra.es/",
+          "tipo": "web"
+        },
+        {
+          "nombre": "Mercadillos.org — mercadillo de El Cañaveral",
+          "url": "https://mercadillos.org/es/madrid/mercadillo-el-canaveral",
+          "tipo": "web"
+        }
+      ],
+      "verificadoEn": "2026-12-10"
+    },
+    {
       "id": "organo-navidad-ensemble-arcovelle-vicalvaro-19-dic-2026",
       "nombre": "Ciclo de Navidad de órgano: Ensemble Arcovelle",
       "estado": "confirmado",
@@ -147,6 +184,43 @@
         }
       ],
       "verificadoEn": "2026-12-03"
+    },
+    {
+      "id": "contorno-madrid-vicalvaro-10-14-mar-2027",
+      "nombre": "Contorno Madrid, Festival de Arte Efímero y Paisaje",
+      "estado": "confirmado",
+      "inicio": "2027-03-10T00:00:00+01:00",
+      "fin": "2027-03-14T00:00:00+01:00",
+      "sinHora": true,
+      "lugar": {
+        "nombre": "Casco histórico de Vicálvaro (varios espacios)",
+        "direccion": "Vicálvaro, Madrid",
+        "zona": "vicalvaro"
+      },
+      "organizador": {
+        "nombre": "Ayuntamiento de Madrid, Área de Cultura, Turismo y Deporte",
+        "url": "https://www.madrid.es"
+      },
+      "gratis": false,
+      "precio": null,
+      "entradasUrl": null,
+      "categoria": "cultura",
+      "resumen": "Primera edición de Contorno Madrid, Festival de Arte Efímero y Paisaje, en Vicálvaro, del 10 al 14 de marzo de 2027. El año se deduce de la convocatoria de junio de 2026, que situaba el festival en marzo de 2027. Incluye cuatro intervenciones del Premio de Arte Público (Plaza Nido, Si las vallas hablaran, sobre.mesa y Fuente). El programa y los horarios aún no están publicados en las fuentes consultadas.",
+      "fichasRelacionadas": [],
+      "fiestaSlug": null,
+      "fuentes": [
+        {
+          "nombre": "Gacetín Madrid (9 dic 2026): el Premio de Arte Público llega a Vicálvaro con cuatro intervenciones",
+          "url": "https://gacetinmadrid.com/2026/12/09/premio-arte-publico-cuatro-intervenciones-vicalvaro/",
+          "tipo": "noticia"
+        },
+        {
+          "nombre": "elDiario.es Madrid (9 dic 2026): cuatro obras convertirán el casco histórico de Vicálvaro en un museo al aire libre",
+          "url": "https://www.eldiariodemadrid.es/cultura/cuatro-obras-arte-convertiran-casco-historico-vicalvaro-museo-aire-libre/20261209134538149118.html",
+          "tipo": "noticia"
+        }
+      ],
+      "verificadoEn": "2026-12-10"
     },
     {
       "id": "madrid-distrito-en-corto-vicalvaro-28-nov-2026",

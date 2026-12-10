@@ -1,6 +1,150 @@
 {
   "posts": [
     {
+      "slug": "contorno-madrid-vicalvaro-premio-arte-publico-marzo-2027",
+      "title": "Cuatro intervenciones del Premio de Arte Público llegarán a Vicálvaro en Contorno Madrid, del 10 al 14 de marzo de 2027",
+      "date": "2026-12-10",
+      "updated": "2026-12-10",
+      "excerpt": "El Ayuntamiento de Madrid ha resuelto la primera edición del Premio de Arte Público con más de un centenar de proyectos presentados y cuatro premios de 15.000 euros. Las obras de Izaskun Chinchilla, Javier Cruz Cornejo, Basurama y Masquepalabras se integrarán en Contorno Madrid, festival de arte efímero y paisaje que se celebrará en Vicálvaro del 10 al 14 de marzo de 2027.",
+      "image": {
+        "src": "/images/actualidad/contorno-madrid-vicalvaro-arte-efimero.webp",
+        "alt": "Vecinos adultos y dos niños trabajan con tijeras, telas y papel alrededor de varias mesas de madera desparejadas en un parque con plátanos y pinos, con casas de ladrillo y una torre de iglesia al fondo, en una mañana fría y soleada.",
+        "width": 864,
+        "height": 1080,
+        "credit": {
+          "note": "Ilustración generada con IA para elcanaveral.info. No es una fotografía del evento."
+        }
+      },
+      "tags": [
+        "Eventos",
+        "Ocio"
+      ],
+      "lead": "El Ayuntamiento de Madrid, a través del Área de Cultura, Turismo y Deporte, ha resuelto la primera edición del Premio de Arte Público. De más de un centenar de proyectos presentados, se han seleccionado cuatro, con 15.000 euros cada uno. Las intervenciones se integrarán en la primera edición de Contorno Madrid, Festival de Arte Efímero y Paisaje, que se celebrará en Vicálvaro del 10 al 14 de marzo de 2027.",
+      "datosClave": [
+        "Más de un centenar de proyectos presentados.",
+        "Cuatro premios de 15.000 euros cada uno; 60.000 euros en total según la convocatoria de junio de 2026.",
+        "Las obras son de Izaskun Chinchilla, Javier Cruz Cornejo, Basurama y Masquepalabras.",
+        "Contorno Madrid se celebra en Vicálvaro del 10 al 14 de marzo de 2027.",
+        "Los espacios están en el casco histórico de Vicálvaro, no en el barrio de El Cañaveral.",
+        "Las fuentes consultadas no publican aún el programa, los horarios ni el precio de acceso."
+      ],
+      "secciones": [
+        {
+          "h2": "Qué ha resuelto el Premio de Arte Público",
+          "parrafos": [
+            "El Ayuntamiento de Madrid ha resuelto la primera edición del Premio de Arte Público. Según Gacetín Madrid y elDiario.es Madrid, se presentaron más de un centenar de proyectos y se concedieron cuatro premios de 15.000 euros cada uno. La convocatoria de junio de 2026 fijaba el total en 60.000 euros.",
+            "Las cuatro propuestas seleccionadas son de Izaskun Chinchilla, Javier Cruz Cornejo y los colectivos Basurama y Masquepalabras. Se integrarán en la primera edición de Contorno Madrid, Festival de Arte Efímero y Paisaje, que se celebra en Vicálvaro del 10 al 14 de marzo de 2027."
+          ]
+        },
+        {
+          "h2": "Las cuatro intervenciones",
+          "parrafos": [
+            "Plaza Nido, de Izaskun Chinchilla, ocupará el patio de la Universidad Rey Juan Carlos. Se trata de una instalación provisional, fácil de montar y retirar, cuya cubierta se hace con textiles de segunda vida, y que ofrecerá sombra y un lugar donde pararse, descansar o quedar.",
+            "Si las vallas hablaran, de Basurama, convertirá la valla del CEIP Alfonso X el Sabio en un friso hecho entre muchos, que narrará el pasado de Vicálvaro a partir de cómo lo ve la comunidad educativa.",
+            "sobre.mesa, de Masquepalabras, ocupará el parque municipal del Madroño con un conjunto de ocho mesas que se pueden mover y reutilizar y que irán cambiando de disposición según la actividad: desde lecturas en común y experimentos con sonido hasta talleres de tela, recitales poéticos o comidas y conversaciones sobre lo que comemos.",
+            "Fuente, de Javier Cruz Cornejo, se alzará en un solar de la calle de San Cipriano. Será una fuente efímera en recuerdo del último pino que permanece en el antiguo recinto de la cementera Portland Valderrivas, construida con cemento obtenido a partir del moldeado de ese pino, junto a bloques de hielo que recuerdan a la vieja fábrica de hielo Rivera. A su alrededor se podrán leer textos con relatos y recuerdos de la historia local."
+          ]
+        },
+        {
+          "h2": "Un festival del que aún faltan datos",
+          "parrafos": [
+            "Según Gacetín Madrid, los espacios están en el casco histórico de Vicálvaro. Están en el mismo distrito que El Cañaveral, pero no en el barrio.",
+            "En las fuentes consultadas aún no se ha publicado el programa de actividades, ni los horarios, ni el precio de acceso al festival. Tampoco hay información sobre cómo llegar a cada espacio más allá de los lugares citados."
+          ]
+        }
+      ],
+      "fuentes": [
+        {
+          "name": "Gacetín Madrid (9 dic 2026): el Premio de Arte Público llega a Vicálvaro con cuatro intervenciones",
+          "url": "https://gacetinmadrid.com/2026/12/09/premio-arte-publico-cuatro-intervenciones-vicalvaro/"
+        },
+        {
+          "name": "elDiario.es Madrid (9 dic 2026): cuatro obras convertirán el casco histórico de Vicálvaro en un museo al aire libre",
+          "url": "https://www.eldiariodemadrid.es/cultura/cuatro-obras-arte-convertiran-casco-historico-vicalvaro-museo-aire-libre/20261209134538149118.html"
+        },
+        {
+          "name": "elDiario.es Madrid (junio 2026): convocatoria del Premio de Arte Público",
+          "url": "https://www.eldiariodemadrid.es/articulo/cultura/premio-arte-publico-madrid-vicalvaro-60000-euros-intervenciones-artisticas/20260610092756133422.html"
+        }
+      ]
+    },
+    {
+      "slug": "centro-acogida-salamina-primeros-usuarios-diciembre-2026",
+      "title": "El centro de acogida Salamina de El Cañaveral recibirá a sus primeros usuarios a partir de la segunda quincena de diciembre",
+      "date": "2026-12-10",
+      "updated": "2026-12-10",
+      "excerpt": "El nuevo centro de acogida de la calle Batalla de Salamina, en El Cañaveral, abrirá de forma progresiva: 40 plazas operativas en una primera fase y capacidad completa para 176 personas en marzo de 2027. Será el primer centro de la red municipal en el que las personas usuarias podrán usar libremente la cocina y la lavandería.",
+      "image": {
+        "src": "/images/actualidad/centro-acogida-salamina.webp",
+        "alt": "Cocina común de un edificio de alojamiento de nueva construcción, con encimera de acero inoxidable, fregadero junto a una ventana grande que da a un jardín con árboles jóvenes, una pila de platos, una jarra de agua, sillas de madera, taquillas al fondo y lavadoras en una sala contigua. No hay personas.",
+        "width": 864,
+        "height": 1080,
+        "credit": {
+          "note": "Ilustración generada con IA para elcanaveral.info. No es una fotografía del evento."
+        }
+      },
+      "tags": [
+        "Servicios",
+        "Urbanismo"
+      ],
+      "lead": "El centro de acogida Salamina, en la calle Batalla de Salamina, 21, en la zona industrial de El Cañaveral (Vicálvaro), empezará a recibir a sus primeros usuarios a partir de la segunda quincena de diciembre. El contrato comenzó a ejecutarse el 1 de diciembre y la apertura será progresiva: 40 plazas en una primera fase y 176, la capacidad completa, en marzo de 2027. Será el segundo centro con más plazas de la red municipal.",
+      "datosClave": [
+        "Apertura progresiva: 40 plazas operativas en la primera fase y 176 plazas en marzo de 2027.",
+        "El contrato inició su ejecución el 1 de diciembre de 2026.",
+        "Será el segundo centro de acogida con más capacidad de la red municipal.",
+        "Primer centro municipal donde las personas usuarias podrán usar libremente la cocina y la lavandería.",
+        "Ubicación: calle Batalla de Salamina, 21, zona industrial de El Cañaveral, distrito de Vicálvaro.",
+        "Inversión municipal de 9 millones de euros; 3.619 m² construidos sobre una parcela de 14.745 m².",
+        "Antes de la llegada de los primeros usuarios, el Ayuntamiento invitará a las asociaciones vecinales del distrito a conocer el centro."
+      ],
+      "secciones": [
+        {
+          "h2": "Una apertura por fases",
+          "parrafos": [
+            "El centro recibirá a sus primeros usuarios a partir de la segunda quincena de diciembre. La primera fase se desarrollará entre diciembre de 2026 y febrero de 2027 con 40 plazas, según 20minutos. La segunda empezará en marzo de 2027, cuando el equipamiento alcance las 176 plazas y la capacidad completa.",
+            "Nuevo Sureste publica los datos facilitados por el Área de Gobierno de Políticas Sociales, Familia e Igualdad del Ayuntamiento de Madrid. El contrato empezó a ejecutarse el 1 de diciembre de 2026."
+          ]
+        },
+        {
+          "h2": "Personas con una trayectoria reciente en la calle",
+          "parrafos": [
+            "El recurso se dirige a personas que llevan poco tiempo viviendo en la calle. Nuevo Sureste, con datos del Ayuntamiento, sitúa ese perfil entre cero y tres meses; 20minutos lo formula como menos de seis meses. Las dos fuentes difieren en el plazo, pero coinciden en que se trata de personas con una trayectoria muy reciente en la calle.",
+            "Según los datos municipales que recoge Nuevo Sureste, las personas con entre cero y tres meses en la calle suponen ya el 27 % de las personas sin hogar de la ciudad y son el grupo que más ha crecido.",
+            "El objetivo es una intervención social temprana para evitar que el sinhogarismo se prolongue. El centro cubre alojamiento, manutención e higiene, con itinerarios individualizados de inclusión: formación e inserción laboral, acceso a prestaciones, integración comunitaria y paso a una vivienda o a otro recurso estable."
+          ]
+        },
+        {
+          "h2": "Cómo es el centro por dentro",
+          "parrafos": [
+            "El edificio tiene 3.619 metros cuadrados construidos sobre una parcela de 14.745 metros cuadrados, con una inversión municipal de 9 millones de euros. Se organiza en un eje central con espacios comunes y 12 módulos habitacionales a ambos lados, dos de ellos adaptados a personas con movilidad reducida. Cada módulo cuenta con cuatro habitaciones, taquillas, aseo, duchas y zona común.",
+            "El programa incluye un módulo de admisión, atención social, cocina y comedor, sala de televisión, dos salas polivalentes, lavandería, ropero, consigna, espacio para animales de compañía y una zona exterior ajardinada.",
+            "El modelo de gestión apuesta por la autonomía: será el primer centro de la red municipal en el que los usuarios podrán usar libremente la cocina y la lavandería. En los próximos meses se instalarán cerraduras electrónicas en las habitaciones. Las taquillas ya funcionan con códigos personales y acceso sin restricción horaria."
+          ]
+        },
+        {
+          "h2": "Las asociaciones vecinales podrán visitarlo antes de que lleguen los primeros usuarios",
+          "parrafos": [
+            "Antes de que lleguen los primeros usuarios, el Ayuntamiento invitará a las asociaciones vecinales del distrito a visitar el centro, según Nuevo Sureste.",
+            "La ubicación ya la adelantamos en <a href=\"/actualidad/el-canaveral-centro-acogida-sin-hogar-176-plazas/\">la noticia del 15 de julio de 2026</a>, cuando se anunciaba que las obras terminarían en otoño: la calle Batalla de Salamina, 21, en la zona industrial de El Cañaveral, en el distrito de Vicálvaro, según la nota de prensa del Ayuntamiento del 29 de junio de 2026. Esta información actualiza aquel anuncio."
+          ]
+        }
+      ],
+      "fuentes": [
+        {
+          "name": "Nuevo Sureste (10 dic 2026): el centro de acogida Salamina recibirá a sus primeros usuarios",
+          "url": "https://nuevosureste.es/centro-acogida-salamina-el-canaveral/"
+        },
+        {
+          "name": "20minutos (9 dic 2026): un centro en El Cañaveral para personas sin hogar con menos de seis meses en la calle",
+          "url": "https://www.20minutos.es/madrid/los-sin-hogar-con-menos-seis-meses-calle-dispondran-un-centro-canaveral-para-cocinar-lavar-mantener-su-autonomia_7069770_0.html"
+        },
+        {
+          "name": "Ayuntamiento de Madrid (29 jun 2026): las obras del centro de acogida de Batalla de Salamina finalizarán en otoño",
+          "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Actualidad/Noticias/Las-obras-de-construccion-del-centro-de-acogida-para-personas-sin-hogar-de-la-calle-de-Batalla-de-Salamina-finalizaran-en-otono/?vgnextfmt=default&vgnextoid=6b2a90ea6131f910VgnVCM100000891ecb1aRCRD&vgnextchannel=a12149fa40ec9410VgnVCM100000171f5a0aRCRD"
+        }
+      ]
+    },
+    {
       "slug": "emera-canaveral-acreditaciones-ceoma",
       "title": "Emera Cañaveral, la residencia de mayores del barrio, se acredita como centro libre de sujeciones y amigable con la demencia",
       "date": "2026-12-03",
