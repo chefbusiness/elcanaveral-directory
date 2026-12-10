@@ -39,17 +39,17 @@
         {
           "h2": "Las cuatro intervenciones",
           "parrafos": [
-            "Plaza Nido, de Izaskun Chinchilla, se instalará en el patio de la Universidad Rey Juan Carlos. Es una estructura ligera y desmontable, cubierta con elementos textiles reutilizados, que convertirá temporalmente el patio en un espacio de sombra, descanso y encuentro.",
-            "Si las vallas hablaran, de Basurama, transformará el vallado del CEIP Alfonso X el Sabio en un friso colectivo que contará la historia de Vicálvaro desde la mirada de su comunidad escolar.",
-            "sobre.mesa, de Masquepalabras, llevará al parque municipal del Madroño ocho mesas móviles y reutilizadas que se colocarán en distintas configuraciones para actividades participativas: lecturas compartidas, laboratorios sonoros, talleres textiles, recitales de poesía y encuentros en torno a la alimentación.",
-            "Fuente, de Javier Cruz Cornejo, ocupará un solar de la calle de San Cipriano. La obra recupera la memoria industrial y obrera del distrito con cemento obtenido del moldeado del último pino del antiguo recinto de la cementera Portland Valderrivas y con bloques de hielo que evocan la antigua fábrica de hielo Rivera. Será una fuente efímera acompañada de textos con relatos y recuerdos locales."
+            "Plaza Nido, de Izaskun Chinchilla, ocupará el patio de la Universidad Rey Juan Carlos. Se trata de una instalación provisional, fácil de montar y retirar, cuya cubierta se hace con textiles de segunda vida, y que ofrecerá sombra y un lugar donde pararse, descansar o quedar durante el festival.",
+            "Si las vallas hablaran, de Basurama, convertirá la valla del CEIP Alfonso X el Sabio en un friso hecho entre muchos, que narrará el pasado de Vicálvaro a partir de cómo lo ve la comunidad educativa.",
+            "sobre.mesa, de Masquepalabras, ocupará el parque municipal del Madroño con un conjunto de ocho mesas que se pueden mover y reutilizar y que irán cambiando de disposición según la actividad: desde lecturas en común y experimentos con sonido hasta talleres de tela, recitales poéticos o comidas y conversaciones sobre lo que comemos.",
+            "Fuente, de Javier Cruz Cornejo, se alzará en un solar de la calle de San Cipriano. Será una fuente efímera construida con cemento que reproduce el molde del último pino que hubo en la antigua cementera Portland Valderrivas, junto a bloques de hielo que recuerdan a la vieja fábrica de hielo Rivera. A su alrededor se podrán leer textos con vivencias y memorias de vecinos."
           ]
         },
         {
           "h2": "Un festival del que aún faltan datos",
           "parrafos": [
-            "Los espacios de las intervenciones están en el casco histórico de Vicálvaro, dentro del distrito de Vicálvaro, no en el barrio de El Cañaveral. Así lo sitúa Gacetín Madrid.",
-            "En las fuentes consultadas aún no se ha publicado el programa de actividades, ni los horarios, ni el precio de acceso al festival. Tampoco hay información sobre cómo llegar a cada espacio más allá de las direcciones citadas."
+            "Según Gacetín Madrid, los espacios están en el casco histórico de Vicálvaro. Están en el mismo distrito que El Cañaveral, pero no en el barrio.",
+            "En las fuentes consultadas aún no se ha publicado el programa de actividades, ni los horarios, ni el precio de acceso al festival. Tampoco hay información sobre cómo llegar a cada espacio más allá de los lugares citados."
           ]
         }
       ],
@@ -70,10 +70,10 @@
     },
     {
       "slug": "centro-acogida-salamina-primeros-usuarios-diciembre-2026",
-      "title": "El centro de acogida Salamina de El Cañaveral recibirá a sus primeros usuarios en la segunda quincena de diciembre",
+      "title": "El centro de acogida Salamina de El Cañaveral recibirá a sus primeros usuarios a partir de la segunda quincena de diciembre",
       "date": "2026-12-10",
       "updated": "2026-12-10",
-      "excerpt": "El nuevo centro de acogida de la calle Batalla de Salamina, en El Cañaveral, abrirá de forma progresiva: 40 plazas operativas en una primera fase y capacidad completa para 176 personas en marzo de 2027. Será el primer centro de la red municipal en el que las personas usuarias podrán usar la cocina y la lavandería.",
+      "excerpt": "El nuevo centro de acogida de la calle Batalla de Salamina, en El Cañaveral, abrirá de forma progresiva: 40 plazas operativas en una primera fase y capacidad completa para 176 personas en marzo de 2027. Será el primer centro de la red municipal en el que las personas usuarias podrán usar libremente la cocina y la lavandería.",
       "image": {
         "src": "/images/actualidad/centro-acogida-salamina.webp",
         "alt": "Cocina común de un edificio de alojamiento de nueva construcción, con encimera de acero inoxidable, fregadero junto a una ventana grande que da a un jardín con árboles jóvenes, una pila de platos, una jarra de agua, sillas de madera, taquillas al fondo y lavadoras en una sala contigua. No hay personas.",
@@ -87,7 +87,7 @@
         "Servicios",
         "Urbanismo"
       ],
-      "lead": "El centro de acogida Salamina, en la calle Batalla de Salamina, 21, en la zona industrial de El Cañaveral (Vicálvaro), empezará a recibir a sus primeros usuarios en la segunda quincena de diciembre. El contrato comenzó a ejecutarse el 1 de diciembre y la apertura será progresiva: 40 plazas en una primera fase y 176, la capacidad completa, en marzo de 2027. Será el segundo centro con más plazas de la red municipal.",
+      "lead": "El centro de acogida Salamina, en la calle Batalla de Salamina, 21, en la zona industrial de El Cañaveral (Vicálvaro), empezará a recibir a sus primeros usuarios a partir de la segunda quincena de diciembre. El contrato comenzó a ejecutarse el 1 de diciembre y la apertura será progresiva: 40 plazas en una primera fase y 176, la capacidad completa, en marzo de 2027. Será el segundo centro con más plazas de la red municipal.",
       "datosClave": [
         "Apertura progresiva: 40 plazas operativas en la primera fase y 176 plazas en marzo de 2027.",
         "El contrato inició su ejecución el 1 de diciembre de 2026.",
@@ -102,14 +102,14 @@
           "h2": "Una apertura por fases",
           "parrafos": [
             "El centro recibirá a sus primeros usuarios a partir de la segunda quincena de diciembre. La primera fase se desarrollará entre diciembre de 2026 y febrero de 2027 con 40 plazas, según 20minutos. La segunda empezará en marzo de 2027, cuando el equipamiento alcance las 176 plazas y la capacidad completa.",
-            "Los datos proceden del Área de Gobierno de Políticas Sociales, Familia e Igualdad del Ayuntamiento de Madrid, que ha trasladado Nuevo Sureste. El contrato empezó a ejecutarse el 1 de diciembre de 2026."
+            "Nuevo Sureste publica los datos facilitados por el Área de Gobierno de Políticas Sociales, Familia e Igualdad del Ayuntamiento de Madrid. El contrato empezó a ejecutarse el 1 de diciembre de 2026."
           ]
         },
         {
           "h2": "Personas con una trayectoria reciente en la calle",
           "parrafos": [
-            "El recurso se dirige a personas que llevan poco tiempo viviendo en la calle. Nuevo Sureste, con datos del Ayuntamiento, sitúa ese perfil entre cero y tres meses; 20minutos lo formula como menos de seis meses. Las dos fuentes difieren en el plazo, así que nos quedamos con la idea de una trayectoria muy reciente en la calle.",
-            "Según el Ayuntamiento, ese perfil supone ya el 27 % de las personas sin hogar de la ciudad y es el grupo que más ha crecido.",
+            "El recurso se dirige a personas que llevan poco tiempo viviendo en la calle. Nuevo Sureste, con datos del Ayuntamiento, sitúa ese perfil entre cero y tres meses; 20minutos lo formula como menos de seis meses. Las dos fuentes difieren en el plazo, pero coinciden en que se trata de personas con una trayectoria muy reciente en la calle.",
+            "Según los datos municipales que recoge Nuevo Sureste, las personas con entre cero y tres meses en la calle suponen ya el 27 % de las personas sin hogar de la ciudad y son el grupo que más ha crecido.",
             "El objetivo es una intervención social temprana para evitar que el sinhogarismo se prolongue. El centro cubre alojamiento, manutención e higiene, con itinerarios individualizados de inclusión: formación e inserción laboral, acceso a prestaciones, integración comunitaria y paso a una vivienda o a otro recurso estable."
           ]
         },
@@ -122,10 +122,10 @@
           ]
         },
         {
-          "h2": "El barrio podrá conocerlo antes de la apertura",
+          "h2": "Las asociaciones vecinales podrán visitarlo antes de que lleguen los primeros usuarios",
           "parrafos": [
             "Antes de que lleguen los primeros usuarios, el Ayuntamiento invitará a las asociaciones vecinales del distrito a visitar el centro, según Nuevo Sureste.",
-            "La ubicación ya la adelantamos en <a href=\"/actualidad/el-canaveral-centro-acogida-sin-hogar-176-plazas/\">la noticia del 15 de julio de 2026</a>, cuando las obras se planteaban para el otoño: la calle Batalla de Salamina, 21, en la zona industrial de El Cañaveral, en el distrito de Vicálvaro, según la nota de prensa del Ayuntamiento del 29 de junio de 2026. Esta información actualiza aquel anuncio."
+            "La ubicación ya la adelantamos en <a href=\"/actualidad/el-canaveral-centro-acogida-sin-hogar-176-plazas/\">la noticia del 15 de julio de 2026</a>, cuando se anunciaba que las obras terminarían en otoño: la calle Batalla de Salamina, 21, en la zona industrial de El Cañaveral, en el distrito de Vicálvaro, según la nota de prensa del Ayuntamiento del 29 de junio de 2026. Esta información actualiza aquel anuncio."
           ]
         }
       ],
@@ -135,7 +135,7 @@
           "url": "https://nuevosureste.es/centro-acogida-salamina-el-canaveral/"
         },
         {
-          "name": "20minutos (9 dic 2026): los sin hogar con menos de seis meses en la calle dispondrán de un centro en El Cañaveral",
+          "name": "20minutos (9 dic 2026): un centro en El Cañaveral para personas sin hogar con menos de seis meses en la calle",
           "url": "https://www.20minutos.es/madrid/los-sin-hogar-con-menos-seis-meses-calle-dispondran-un-centro-canaveral-para-cocinar-lavar-mantener-su-autonomia_7069770_0.html"
         },
         {
