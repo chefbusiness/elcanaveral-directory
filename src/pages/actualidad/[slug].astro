@@ -152,6 +152,8 @@ const breadcrumbSchema = {
           </figure>
         )}
         <p class="text-gray-600 leading-relaxed mt-4 text-lg">{post.lead}</p>
+        {/* Tras el primer párrafo (el lead). El banner del cuerpo no se mueve. */}
+        <ClautiaSlot hueco="intro" content={clautiaContent} />
       </header>
 
       {post.datosClave && post.datosClave.length > 0 && (

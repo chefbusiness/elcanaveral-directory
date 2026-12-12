@@ -119,3 +119,40 @@
   .cs-slot--list .clautia-sponsor--mega .cs__cta { width: fit-content; grid-column: 2; }
   .cs-slot--list .clautia-sponsor--mega .cs__offer { padding: 8px 20px 9px; }
 }
+/* Tras el primer párrafo: megabanner completo (titular, cuerpo, chips, −30 % y CTA),
+   a todo el ancho de la columna. Se apila si el hueco mide menos de 900 px —las
+   columnas editoriales son de 768 px— para que el titular no quede en una rendija
+   y nada desborde a 390 px. */
+.cs-slot--intro {
+  container: cs-intro / inline-size;
+  max-width: 100%;
+  min-width: 0;
+}
+.cs-slot--intro .clautia-sponsor--mega {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 100%;
+  min-width: 0;
+}
+.cs-slot--intro .clautia-sponsor--mega a.cs__link,
+.cs-slot--intro .clautia-sponsor--mega .cs__row,
+.cs-slot--intro .clautia-sponsor--mega .cs__offer {
+  min-width: 0;
+  max-width: 100%;
+}
+.cs-slot--intro .clautia-sponsor--mega .cs__row { grid-template-columns: minmax(0, 1fr); }
+.cs-slot--intro .clautia-sponsor--mega .cs__logo { max-width: min(168px, 100%); height: auto; }
+.cs-slot--intro .clautia-sponsor--mega .cs__headline,
+.cs-slot--intro .clautia-sponsor--mega .cs__body,
+.cs-slot--intro .clautia-sponsor--mega .cs__offer-line,
+.cs-slot--intro .clautia-sponsor--mega .cs__offer-fine { overflow-wrap: break-word; }
+.cs-slot--intro .clautia-sponsor--mega .cs__cta {
+  width: 100%;
+  max-width: 100%;
+  grid-column: auto;
+}
+.cs-slot--intro .clautia-sponsor--mega .cs__offer button.cs__code { max-width: 100%; }
+@container cs-intro (min-width: 900px) {
+  .cs-slot--intro .clautia-sponsor--mega { grid-template-columns: minmax(0, 1fr) minmax(220px, 300px); }
+  .cs-slot--intro .clautia-sponsor--mega .cs__row { grid-template-columns: 168px minmax(0, 1fr); gap: 32px; }
+  .cs-slot--intro .clautia-sponsor--mega .cs__cta { width: fit-content; grid-column: 2; }
+}

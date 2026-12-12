@@ -53,6 +53,8 @@ const breadcrumbSchema = {
         </div>
         {f.edicion && <p class="text-sm text-accent-600 font-semibold mt-3">{f.edicion}</p>}
         <p class="text-gray-600 leading-relaxed mt-4 text-lg">{f.resumen}</p>
+        {/* Tras el resumen, no antes (la edición es un rótulo, no el primer párrafo). */}
+        <ClautiaSlot hueco="intro" content={clautiaContent} />
       </header>
 
       {f.bloques && f.bloques.map((b: any, i: number) => (

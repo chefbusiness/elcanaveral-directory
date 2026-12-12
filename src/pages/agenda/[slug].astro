@@ -118,6 +118,8 @@ const breadcrumbSchema = {
       </header>
 
       <p class="text-gray-700 leading-relaxed text-lg">{evento.resumen}</p>
+      {/* Tras el primer párrafo del cuerpo. El banner de antes de las fuentes no se mueve. */}
+      <ClautiaSlot hueco="intro" content={`pagina-agenda-${evento.id}`} />
 
       <dl class="mt-6 bg-white rounded-xl border border-warm-200 divide-y divide-warm-100">
         <div class="p-4">
