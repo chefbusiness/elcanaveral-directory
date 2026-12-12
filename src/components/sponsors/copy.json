@@ -23,7 +23,11 @@
     "card_badge": "Patrocinador",
     "card_link": "Ver herramienta →",
     "copy_label": "Copiar el código EARLYBIRD30",
-    "copied": "¡Copiado!"
+    "copied": "¡Copiado!",
+    "logos_networks": "Publica en 10 redes",
+    "logos_networks_aria": "Publica en 10 redes",
+    "logos_agents": "Funciona con tu agente de IA",
+    "logos_agents_aria": "Funciona con tu agente de IA"
    },
    "offer": {
     "label": "Oferta de lanzamiento",

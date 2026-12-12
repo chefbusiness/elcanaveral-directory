@@ -44,6 +44,7 @@
 .clautia-sponsor .cs__eyebrow {
   font-family: var(--cs-mono); font-size: 11px; line-height: 1.3; letter-spacing: .1em; text-transform: uppercase; font-weight: 500;
 }
+.clautia-sponsor .cs__copy { min-width: 0; max-width: 100%; container: cs-copy / inline-size; }
 .clautia-sponsor .cs__headline { font-weight: 600; letter-spacing: -.01em; line-height: 1.2; margin: 0; padding: 0; }
 .clautia-sponsor .cs__body { margin: 0; padding: 0; line-height: 1.5; }
 .clautia-sponsor .cs__cta {
@@ -168,6 +169,121 @@
 /* ---------- topbar offer: code sits beside the short line, and wraps clear of it ---------- */
 .cs-topbar .cs-topbar__offer {
   display: inline-flex; flex-wrap: wrap; align-items: center; gap: .4rem .55rem; max-width: 100%;
+}
+
+/* ---------- logo rows, directly under the headline and before the CTA ---------- */
+.clautia-sponsor .cs__logos {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 16px 0 4px;
+  min-width: 0;
+  max-width: 100%;
+}
+.clautia-sponsor .cs__logos-block {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  max-width: 100%;
+}
+.clautia-sponsor .cs__logos-kicker {
+  margin: 0;
+  padding: 0;
+  font-size: 1rem;
+  line-height: 1.3;
+  font-weight: 700;
+  letter-spacing: normal;
+  text-transform: none;
+}
+.clautia-sponsor--mega .cs__logos-kicker { color: #f4f4f2; }
+.clautia-sponsor--inline .cs__logos-kicker { color: var(--cs-ink); }
+.clautia-sponsor .cs__logos-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 14px 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  min-width: 0;
+  max-width: 100%;
+}
+.clautia-sponsor .cs__logos-list--agents { gap: 14px 12px; }
+.clautia-sponsor .cs__logos-list li {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  flex: 0 0 auto;
+  min-width: 0;
+}
+.clautia-sponsor .cs__logos-list--agents li {
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 4.85rem;
+}
+.clautia-sponsor img.cs__mark {
+  display: block;
+  width: 32px;
+  height: 32px;
+  max-width: none;
+  object-fit: contain;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+  overflow: visible;
+}
+/* The source SVG is a white rounded tile. On a light banner the tile matches the page,
+   so a hairline follows its own silhouette. It is not cropped to a circle. */
+.clautia-sponsor--inline img.cs__mark--tile {
+  filter: drop-shadow(0 0 0.7px rgba(15, 15, 15, .9));
+}
+.clautia-sponsor .cs__mark-name {
+  display: block;
+  max-width: 100%;
+  margin: 0;
+  font-size: .75rem;
+  line-height: 1.2;
+  font-weight: 600;
+  text-align: center;
+  letter-spacing: normal;
+  text-transform: none;
+}
+.clautia-sponsor--mega .cs__mark-name { color: #e4e4e2; }
+.clautia-sponsor--inline .cs__mark-name { color: var(--cs-ink); }
+@media (min-width: 768px) {
+  .clautia-sponsor .cs__logos { gap: 18px; margin-top: 18px; }
+  .clautia-sponsor .cs__logos-list { gap: 16px 18px; }
+  .clautia-sponsor .cs__logos-list--agents { gap: 16px 14px; }
+  .clautia-sponsor .cs__logos-list--agents li { width: 5.4rem; }
+  .clautia-sponsor img.cs__mark { width: 40px; height: 40px; }
+  .clautia-sponsor .cs__logos-kicker { font-size: 1.0625rem; }
+}
+/* Narrow copy column: two even rows, so the last logo is not left alone. */
+@container cs-copy (max-width: 640px) {
+  .clautia-sponsor .cs__logos-list--networks {
+    display: grid;
+    grid-template-columns: repeat(5, max-content);
+    justify-content: start;
+    justify-items: center;
+    gap: 12px 16px;
+  }
+  .clautia-sponsor .cs__logos-list--agents {
+    display: grid;
+    grid-template-columns: repeat(3, max-content);
+    justify-content: start;
+    justify-items: center;
+    gap: 14px 12px;
+  }
+  .clautia-sponsor .cs__logos-list--agents li { width: 4.7rem; }
 }
 
 /* ---------- print / reduced motion ---------- */

@@ -1,0 +1,81 @@
+---
+/**
+ * Logo rows under the banner headline, before the body and the CTA.
+ * Agents first (the claim), then the ten networks. Brand names stay as written.
+ * Dark banners use the light mark where the color file would disappear on ink.
+ * Grok Bot and Manus keep the white tile baked into the source SVG.
+ */
+interface Props {
+  tone: "dark" | "light";
+  assetBase: string;
+  networksLabel: string;
+  networksAria: string;
+  agentsLabel: string;
+  agentsAria: string;
+}
+
+const { tone, assetBase, networksLabel, networksAria, agentsLabel, agentsAria } = Astro.props;
+const onDark = tone === "dark";
+const networks = [
+  { file: "instagram.svg", alt: "Instagram" },
+  { file: "facebook.svg", alt: "Facebook" },
+  { file: onDark ? "tiktok-dark.svg" : "tiktok.svg", alt: "TikTok" },
+  { file: onDark ? "x-dark.svg" : "x.svg", alt: "X" },
+  { file: "linkedin.svg", alt: "LinkedIn" },
+  { file: "youtube.svg", alt: "YouTube" },
+  { file: onDark ? "threads-dark.svg" : "threads.svg", alt: "Threads" },
+  { file: "bluesky.svg", alt: "Bluesky" },
+  { file: "telegram.svg", alt: "Telegram" },
+  { file: "google.svg", alt: "Google Business Profile" },
+];
+const agents = [
+  { file: onDark ? "openai-dark.svg" : "openai.svg", alt: "ChatGPT", tile: false },
+  { file: "claude.svg", alt: "Claude", tile: false },
+  { file: "claude-code.svg", alt: "Claude Code", tile: false },
+  { file: "gemini.svg", alt: "Gemini", tile: false },
+  { file: "manus.svg", alt: "Manus", tile: true },
+  { file: "grok-bot.svg", alt: "Grok Bot", tile: true },
+];
+---
+
+<div class="cs__logos">
+  <div class="cs__logos-block">
+    <p class="cs__logos-kicker" aria-hidden="true">{agentsLabel}</p>
+    <ul class="cs__logos-list cs__logos-list--agents" aria-label={agentsAria}>
+      {agents.map((logo) => (
+        <li>
+          <img
+            class:list={["cs__mark", logo.tile && "cs__mark--tile"]}
+            src={`${assetBase}/logos/agents/${logo.file}`}
+            alt={logo.alt}
+            title={logo.alt}
+            width="40"
+            height="40"
+            loading="lazy"
+            decoding="async"
+          />
+          <span class="cs__mark-name" aria-hidden="true">{logo.alt}</span>
+        </li>
+      ))}
+    </ul>
+  </div>
+  <div class="cs__logos-block">
+    <p class="cs__logos-kicker" aria-hidden="true">{networksLabel}</p>
+    <ul class="cs__logos-list cs__logos-list--networks" aria-label={networksAria}>
+      {networks.map((logo) => (
+        <li>
+          <img
+            class="cs__mark"
+            src={`${assetBase}/logos/networks/${logo.file}`}
+            alt={logo.alt}
+            title={logo.alt}
+            width="40"
+            height="40"
+            loading="lazy"
+            decoding="async"
+          />
+        </li>
+      ))}
+    </ul>
+  </div>
+</div>

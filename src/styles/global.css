@@ -135,7 +135,9 @@
 }
 .cs-slot--intro .clautia-sponsor--mega a.cs__link,
 .cs-slot--intro .clautia-sponsor--mega .cs__row,
-.cs-slot--intro .clautia-sponsor--mega .cs__offer {
+.cs-slot--intro .clautia-sponsor--mega .cs__offer,
+.cs-slot--intro .clautia-sponsor--mega .cs__logos,
+.cs-slot--intro .clautia-sponsor--mega .cs__logos-list {
   min-width: 0;
   max-width: 100%;
 }

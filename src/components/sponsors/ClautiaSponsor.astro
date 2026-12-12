@@ -17,6 +17,7 @@
  */
 import copy from "./copy.json";
 import ClautiaCode from "./ClautiaCode.astro";
+import ClautiaLogoRows from "./ClautiaLogoRows.astro";
 import "./clautia-sponsor.css"; // bundled only on pages that render the component
 type Variant = "megabanner" | "banner" | "tarjeta" | "topbar";
 interface Props { variant: Variant; content: string; locale?: string; override?: { headline?: string; body?: string };
@@ -41,6 +42,13 @@ const cta = rot && L.cta ? L.cta : m?.cta;
 const link = { href, target: "_blank", rel: "sponsored noopener", "data-clautia-sponsor": "", "data-clautia-location": loc, "data-clautia-variant": variant };
 const codeProps = { code: copy.offer.code, label: ui.copy_label, copied: ui.copied, location: loc, variant };
 const words = rot ? rot.words.map((w: string, i: number) => ({ w, i })) : [];
+const logoRows = {
+  assetBase,
+  networksLabel: ui.logos_networks,
+  networksAria: ui.logos_networks_aria,
+  agentsLabel: ui.logos_agents,
+  agentsAria: ui.logos_agents_aria,
+};
 ---
 {variant === "megabanner" && (
   <aside class="clautia-sponsor clautia-sponsor--mega" aria-label={`${ui.label}: Clautia`}>
@@ -48,9 +56,10 @@ const words = rot ? rot.words.map((w: string, i: number) => ({ w, i })) : [];
       <span class="cs__label">{ui.label}</span>
       <div class="cs__row">
         <img class="cs__logo" src={`${assetBase}/clautia-logotipo-oscuro.svg`} width="168" height="48" alt={ui.logo_alt} decoding="async" />
-        <div>
+        <div class="cs__copy">
           <div class="cs__eyebrow">{sub(L.eyebrow)}</div>
           <div class="cs__headline">{headline}</div>
+          <ClautiaLogoRows tone="dark" {...logoRows} />
           <div class="cs__body">{body}</div>
           <ul class="cs__chips">{ui.chips.map((x: string) => <li>{x}</li>)}</ul>
         </div>
@@ -72,13 +81,14 @@ const words = rot ? rot.words.map((w: string, i: number) => ({ w, i })) : [];
       <span class="cs__label">{ui.label}</span>
       <div class="cs__row">
         <img class="cs__logo" src={`${assetBase}/clautia-logotipo-claro.svg`} width="120" height="35" alt={ui.logo_alt} loading="lazy" decoding="async" />
-        <div>
+        <div class="cs__copy">
           {rot ? (
             <div class="cs__headline">
               <span class="cs__sr">{rot.sr_sentence}</span>
               <span aria-hidden="true">{rot.before}<span class="cs__rot">{words.map(({ w, i }: any) => <span class="cs__rot-word" style={`--i:${i}`}>{w}</span>)}<span class="cs__rot-static">{rot.static_word}</span></span>{rot.after}</span>
             </div>
           ) : <div class="cs__headline">{headline}</div>}
+          <ClautiaLogoRows tone="light" {...logoRows} />
           <div class="cs__body">{body}</div>
         </div>
         <span class="cs__cta">{cta} <span aria-hidden="true">→</span></span>
