@@ -5,6 +5,15 @@
 > antes de retomar) · `roadmap.md` (hecho/pendiente priorizado). La receta de push del sandbox y el acceso
 > GSC por API están en `memoria.md`.
 
+## 2026-12-12 · sesión Claude Code (Mac) · Clautia patrocina TODO el sitio · EN PRODUCCIÓN (PR #36, `c44962f`)
+
+- Petición de John (12-12-2026): Clautia patrocina los directorios del grupo. Banner con etiqueta «Sponsor» (literal), enlace en pestaña nueva con `rel="sponsored noopener"` y UTM (`utm_campaign=holding_sponsor`, `utm_content` por página). Kit del holding en `src/components/sponsors/` SIN modificar; solo `copy.json` es del sitio.
+- La oferta EARLYBIRD30 se decide al compilar y caduca el 08-02-2027. **Este sitio no se recompila solo: forzar un build el 09-02-2027.**
+- Antes el banner solo salía en `blog/[slug]`. Ahora: fichas gratuitas (no en fichas de pago, destacadas ni cerradas), categorías, zonas, zona×categoría, directorio, temáticas, informativas, portada e índices y detalle de actualidad, agenda, guías, escapadas, fiestas y comunidad. Sin banner: alta, anúnciate, planes, sponsor, contacto, gracias y legales.
+- Piezas: `src/components/ClautiaSlot.astro` (prop `hueco`: ficha / listado / editorial), `src/lib/clautia.ts`, bloque final de `src/styles/global.css` (container queries).
+- **Sitemap:** los commits cuyo mensaje lleva `[sin-lastmod]` no cuentan para el `lastmod` (`scripts/sitemap-lastmod.mjs`). Usar esa marca (en el commit y en el título del PR) en cambios que solo tocan publicidad o maquetación.
+- Auditoría adversarial (opus) sin bloqueantes; vista previa de Netlify y producción comprobadas con curl. NO visto en navegador: en móvil la franja de la ficha empuja el nombre bajo la primera pantalla (John la quiere ahí; bajarla es mover una línea en `[categoria]/[slug].astro`).
+
 ## Identidad del proyecto
 
 | | |
