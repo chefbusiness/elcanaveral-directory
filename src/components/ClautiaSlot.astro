@@ -1,6 +1,8 @@
 ---
 /**
- * Hueco del patrocinio de Clautia en elcanaveral.info. Un solo hueco por página.
+ * Hueco del patrocinio de Clautia en elcanaveral.info.
+ * En fichas y listados hay un solo hueco. En el cuerpo editorial hay dos: intro (tras el
+ * primer párrafo) y editorial (el que ya estaba, sin cambiar de sitio ni de tracking).
  * El kit del holding (./sponsors/) no se toca: aquí solo se elige la variante, la clase del hueco
  * (.cs-slot*, en src/styles/global.css) y el utm_content.
  *
@@ -8,6 +10,8 @@
  *  hueco="listado"   megabanner completo si el hueco mide 900 px o más; franja compacta si mide
  *                    menos (.cs-slot--list). Listados, portada y páginas informativas.
  *  hueco="editorial" banner en línea (variante "banner"). Cuerpo de blog, actualidad, agenda, guías…
+ *  hueco="intro"     megabanner completo tras el primer párrafo del mismo contenido (.cs-slot--intro).
+ *                    utm_content y la location de GA4 llevan el sufijo -intro. El editorial no cambia.
  *  content           utm_content: negocio-<slug>, categoria-<slug>, zona-<slug>, blog-<slug>,
  *                    pagina-<nombre> o home. Se limpia a [a-z0-9-].
  */
@@ -15,15 +19,21 @@ import ClautiaSponsor from "@/components/sponsors/ClautiaSponsor.astro";
 import { utmContent } from "@/lib/clautia";
 
 interface Props {
-  hueco: "ficha" | "listado" | "editorial";
+  hueco: "ficha" | "listado" | "editorial" | "intro";
   content: string;
 }
 
 const { hueco, content } = Astro.props;
 const variant = hueco === "editorial" ? "banner" : "megabanner";
-const clase = hueco === "ficha" ? "cs-slot cs-slot--top" : hueco === "listado" ? "cs-slot cs-slot--list" : "cs-slot";
+const clase =
+  hueco === "ficha" ? "cs-slot cs-slot--top" :
+  hueco === "listado" ? "cs-slot cs-slot--list" :
+  hueco === "intro" ? "cs-slot cs-slot--intro" :
+  "cs-slot";
+const limpio = utmContent(content);
+const utm = hueco === "intro" ? `${limpio}-intro` : limpio;
 ---
 
 <div class={clase}>
-  <ClautiaSponsor variant={variant} content={utmContent(content)} locale="es" />
+  <ClautiaSponsor variant={variant} content={utm} locale="es" />
 </div>

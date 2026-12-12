@@ -57,6 +57,8 @@ const breadcrumbSchema = {
           {region.desc} Todo pensado <strong>desde El Cañaveral</strong>: te decimos qué es cada sitio y cómo
           llegar. Usa los filtros para encontrar el plan perfecto —con los niños, con el perro o las dos cosas a la vez.
         </p>
+        {/* Tras el primer párrafo. La rejilla no se parte y el banner final no se mueve. */}
+        <ClautiaSlot hueco="intro" content={`pagina-escapadas-${region.id}`} />
       </header>
 
       <AfinidadFilter tags={data.afinidades} />

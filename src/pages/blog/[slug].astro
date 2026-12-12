@@ -115,6 +115,8 @@ const faqSchema = listicle.faq && listicle.faq.length > 0
           Actualizado en {fmtDate(listicle.updatedDate)} · {ranked.length} {listicle.noun}
         </p>
         <p class="text-gray-600 leading-relaxed mt-4 text-lg">{listicle.intro}</p>
+        {/* Tras el primer párrafo. El del final del ranking no se mueve. */}
+        <ClautiaSlot hueco="intro" content={`blog-${listicle.slug}`} />
       </header>
 
       <!-- Metodología (transparencia) -->

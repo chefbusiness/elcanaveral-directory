@@ -82,6 +82,8 @@ function ctaLabel(platform: string, type: string) {
       <p class="text-base sm:text-lg text-gray-600 max-w-3xl mx-auto mb-8">
         {intro.description}
       </p>
+      {/* Tras el primer párrafo. El banner de mitad de página no se mueve. */}
+      <ClautiaSlot hueco="intro" content="pagina-comunidad" />
 
       <!-- Stats -->
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl mx-auto">
