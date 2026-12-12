@@ -55,11 +55,11 @@ const logoRows = {
     <a class="cs__link" {...link}>
       <span class="cs__label">{ui.label}</span>
       <div class="cs__row">
-        <img class="cs__logo" src={`${assetBase}/clautia-logotipo-oscuro.svg`} width="168" height="48" alt={ui.logo_alt} decoding="async" />
+        <img class="cs__logo" src={`${assetBase}/clautia-logotipo-claro.svg`} width="168" height="48" alt={ui.logo_alt} decoding="async" />
         <div class="cs__copy">
           <div class="cs__eyebrow">{sub(L.eyebrow)}</div>
           <div class="cs__headline">{headline}</div>
-          <ClautiaLogoRows tone="dark" {...logoRows} />
+          <ClautiaLogoRows tone="light" {...logoRows} />
           <div class="cs__body">{body}</div>
           <ul class="cs__chips">{ui.chips.map((x: string) => <li>{x}</li>)}</ul>
         </div>

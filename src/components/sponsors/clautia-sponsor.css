@@ -256,3 +256,54 @@
    chefbusiness.co : --cs-border: #e5ddd0; --cs-bg: #fefcf8;
    johnguerrero.es : --cs-border: #000;    --cs-bg: #faf8f5;
    other sites     : defaults.                                                         */
+
+/* ---------- DISEÑO CLARO ÚNICO (John, 12-dic-2026) ----------
+   Todos los banners de Clautia van en blanco con texto oscuro. Sin fondo negro.
+   Logos limpios: sin baldosas ni recuadros detrás. Agentes en una fila y redes
+   justo debajo (dos filas de 5 si no caben). Este bloque manda sobre lo anterior. */
+.clautia-sponsor.clautia-sponsor--mega,
+.clautia-sponsor.clautia-sponsor--inline {
+  background: #fff; color: var(--cs-ink, #0f0f0f);
+  border: 1px solid rgba(15, 15, 15, .14); box-shadow: 0 1px 3px rgba(15, 15, 15, .06);
+  border-radius: 10px; overflow: hidden;
+}
+.clautia-sponsor.clautia-sponsor--mega a.cs__link,
+.clautia-sponsor.clautia-sponsor--inline a.cs__link { border-left: 4px solid var(--cs-lima, #e6ff3d); border-radius: 0; background: transparent; }
+.clautia-sponsor.clautia-sponsor--mega .cs__label,
+.clautia-sponsor.clautia-sponsor--inline .cs__label { color: #5c5c5c; }
+.clautia-sponsor.clautia-sponsor--mega .cs__eyebrow,
+.clautia-sponsor.clautia-sponsor--inline .cs__eyebrow { color: #4a4a4a; }
+.clautia-sponsor.clautia-sponsor--mega .cs__headline,
+.clautia-sponsor.clautia-sponsor--inline .cs__headline { color: var(--cs-ink, #0f0f0f); }
+.clautia-sponsor.clautia-sponsor--mega .cs__body,
+.clautia-sponsor.clautia-sponsor--inline .cs__body { color: #4a4a4a; }
+.clautia-sponsor.clautia-sponsor--mega .cs__chips li { border-color: rgba(15, 15, 15, .18); color: var(--cs-ink, #0f0f0f); background: #fafafa; }
+.clautia-sponsor.clautia-sponsor--mega :is(.cs__platforms-kicker, .cs__logos-kicker, .cs__logo-kicker, .cs__proof-label, .cs__logo-row-label),
+.clautia-sponsor.clautia-sponsor--inline :is(.cs__platforms-kicker, .cs__logos-kicker, .cs__logo-kicker, .cs__proof-label, .cs__logo-row-label) { color: var(--cs-ink, #0f0f0f); }
+/* CTA: tinta sobre blanco */
+.clautia-sponsor.clautia-sponsor--mega .cs__cta,
+.clautia-sponsor.clautia-sponsor--inline .cs__cta { background: var(--cs-ink, #0f0f0f); color: #fff; border-radius: 6px; }
+.clautia-sponsor.clautia-sponsor--mega .cs__cta:hover,
+.clautia-sponsor.clautia-sponsor--inline .cs__cta:hover { background: var(--cs-link, #2433ff); color: #fff; }
+/* Oferta: lima, separada del bloque blanco por una línea fina */
+.clautia-sponsor.clautia-sponsor--mega .cs__offer,
+.clautia-sponsor.clautia-sponsor--inline .cs__offer { background: var(--cs-lima, #e6ff3d); color: var(--cs-ink, #0f0f0f); border-top: 1px solid rgba(15, 15, 15, .1); }
+/* Logos limpios: ninguna baldosa, borde ni fondo detrás de una marca */
+.clautia-sponsor :is(ul, li) img,
+.clautia-sponsor :is(.cs__logo-tile, .cs__mark--tile, .cs__proof-mark--tile, .cs__mark, .cs__proof-logo, .cs__logo-pill) {
+  background: transparent !important; border: 0 !important; box-shadow: none !important; border-radius: 0 !important; padding: 0 !important;
+}
+.clautia-sponsor ul:has(img) :is(li, span) { background: transparent !important; border: 0 !important; box-shadow: none !important; padding: 0 !important; }
+/* Filas: agentes en una línea; redes en una línea o en dos de 5 */
+.clautia-sponsor ul:has(img) { display: flex !important; flex-wrap: nowrap !important; gap: 8px !important; align-items: center; margin: 0; padding: 0; }
+.clautia-sponsor ul:has(img) img { width: 18px !important; height: 18px !important; }
+.clautia-sponsor ul:has(> li:nth-child(10) img) { display: grid !important; grid-template-columns: repeat(10, 18px); gap: 6px 8px !important; }
+@media (max-width: 339px) {
+  .clautia-sponsor ul:has(> li:nth-child(10) img) { grid-template-columns: repeat(5, 18px); }
+}
+@media (min-width: 768px) {
+  .clautia-sponsor ul:has(img) { gap: 10px !important; }
+  .clautia-sponsor ul:has(img) img { width: 20px !important; height: 20px !important; }
+  .clautia-sponsor ul:has(> li:nth-child(10) img) { grid-template-columns: repeat(10, 20px); gap: 8px 10px !important; }
+}
+.clautia-sponsor.clautia-sponsor--mega > a.cs__cta { margin-top: 12px; }
