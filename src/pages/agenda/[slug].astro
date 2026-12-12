@@ -118,7 +118,7 @@ const breadcrumbSchema = {
       </header>
 
       <p class="text-gray-700 leading-relaxed text-lg">{evento.resumen}</p>
-      {/* Tras el primer párrafo del cuerpo. El banner de antes de las fuentes no se mueve. */}
+      {/* Un solo banner por página, tras el primer párrafo. */}
       <ClautiaSlot hueco="intro" content={`pagina-agenda-${evento.id}`} />
 
       <dl class="mt-6 bg-white rounded-xl border border-warm-200 divide-y divide-warm-100">
@@ -181,9 +181,6 @@ const breadcrumbSchema = {
           </a>
         )}
       </div>
-
-      {/* Clautia: tras el cuerpo del evento (ficha y botones), antes del H2 de fuentes. */}
-      <ClautiaSlot hueco="editorial" content={`pagina-agenda-${evento.id}`} />
 
       <section class="mt-8">
         <h2 class="text-lg font-bold text-brand-900 mb-2">Fuentes</h2>
