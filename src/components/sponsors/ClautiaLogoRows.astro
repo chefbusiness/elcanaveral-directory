@@ -1,0 +1,77 @@
+---
+/**
+ * Two logo rows on the Clautia megabanner and in-content banner.
+ * Brand names stay in their original form. The row labels come from copy.json.
+ * Dark banners use the light mark where the color file would disappear on ink.
+ */
+interface Props {
+  tone: "dark" | "light";
+  assetBase: string;
+  networksLabel: string;
+  networksAria: string;
+  agentsLabel: string;
+  agentsAria: string;
+}
+
+const { tone, assetBase, networksLabel, networksAria, agentsLabel, agentsAria } = Astro.props;
+const onDark = tone === "dark";
+const networks = [
+  { file: "instagram.svg", alt: "Instagram" },
+  { file: "facebook.svg", alt: "Facebook" },
+  { file: onDark ? "tiktok-dark.svg" : "tiktok.svg", alt: "TikTok" },
+  { file: onDark ? "x-dark.svg" : "x.svg", alt: "X" },
+  { file: "linkedin.svg", alt: "LinkedIn" },
+  { file: "youtube.svg", alt: "YouTube" },
+  { file: onDark ? "threads-dark.svg" : "threads.svg", alt: "Threads" },
+  { file: "bluesky.svg", alt: "Bluesky" },
+  { file: "telegram.svg", alt: "Telegram" },
+  { file: "google.svg", alt: "Google Business Profile" },
+];
+const agents = [
+  { file: onDark ? "openai-dark.svg" : "openai.svg", alt: "ChatGPT" },
+  { file: "claude.svg", alt: "Claude" },
+  { file: "claude-code.svg", alt: "Claude Code" },
+  { file: "gemini.svg", alt: "Gemini" },
+  { file: "manus.svg", alt: "Manus" },
+  { file: "grok-bot.svg", alt: "Grok Bot" },
+];
+---
+
+<div class="cs__logos">
+  <div class="cs__logos-block">
+    <p class="cs__logos-kicker" aria-hidden="true">{networksLabel}</p>
+    <ul class="cs__logos-list" aria-label={networksAria}>
+      {networks.map((logo) => (
+        <li>
+          <img
+            class="cs__mark"
+            src={`${assetBase}/logos/networks/${logo.file}`}
+            alt={logo.alt}
+            width="28"
+            height="28"
+            loading="lazy"
+            decoding="async"
+          />
+        </li>
+      ))}
+    </ul>
+  </div>
+  <div class="cs__logos-block">
+    <p class="cs__logos-kicker" aria-hidden="true">{agentsLabel}</p>
+    <ul class="cs__logos-list" aria-label={agentsAria}>
+      {agents.map((logo) => (
+        <li>
+          <img
+            class="cs__mark"
+            src={`${assetBase}/logos/agents/${logo.file}`}
+            alt={logo.alt}
+            width="28"
+            height="28"
+            loading="lazy"
+            decoding="async"
+          />
+        </li>
+      ))}
+    </ul>
+  </div>
+</div>

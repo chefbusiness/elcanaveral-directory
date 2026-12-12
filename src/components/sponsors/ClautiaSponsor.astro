@@ -17,6 +17,7 @@
  */
 import copy from "./copy.json";
 import ClautiaCode from "./ClautiaCode.astro";
+import ClautiaLogoRows from "./ClautiaLogoRows.astro";
 import "./clautia-sponsor.css"; // bundled only on pages that render the component
 type Variant = "megabanner" | "banner" | "tarjeta" | "topbar";
 interface Props { variant: Variant; content: string; locale?: string; override?: { headline?: string; body?: string };
@@ -41,6 +42,13 @@ const cta = rot && L.cta ? L.cta : m?.cta;
 const link = { href, target: "_blank", rel: "sponsored noopener", "data-clautia-sponsor": "", "data-clautia-location": loc, "data-clautia-variant": variant };
 const codeProps = { code: copy.offer.code, label: ui.copy_label, copied: ui.copied, location: loc, variant };
 const words = rot ? rot.words.map((w: string, i: number) => ({ w, i })) : [];
+const logoRows = {
+  assetBase,
+  networksLabel: ui.logos_networks,
+  networksAria: ui.logos_networks_aria,
+  agentsLabel: ui.logos_agents,
+  agentsAria: ui.logos_agents_aria,
+};
 ---
 {variant === "megabanner" && (
   <aside class="clautia-sponsor clautia-sponsor--mega" aria-label={`${ui.label}: Clautia`}>
@@ -64,6 +72,7 @@ const words = rot ? rot.words.map((w: string, i: number) => ({ w, i })) : [];
         <div class="cs__offer-line">{o.line}</div><ClautiaCode {...codeProps} /><div class="cs__offer-fine">{o.fine}</div>
       </div>
     )}
+    <ClautiaLogoRows tone="dark" {...logoRows} />
   </aside>
 )}
 {variant === "banner" && (
@@ -92,6 +101,7 @@ const words = rot ? rot.words.map((w: string, i: number) => ({ w, i })) : [];
         <span class="cs__offer-fine">{o.fine}</span>
       </div>
     )}
+    <ClautiaLogoRows tone="light" {...logoRows} />
   </aside>
 )}
 {variant === "tarjeta" && (

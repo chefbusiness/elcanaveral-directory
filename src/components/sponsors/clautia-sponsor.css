@@ -170,6 +170,84 @@
   display: inline-flex; flex-wrap: wrap; align-items: center; gap: .4rem .55rem; max-width: 100%;
 }
 
+/* ---------- logo rows (networks + AI agents). Below the offer, so the CTA and the code stay put. ---------- */
+.clautia-sponsor .cs__logos {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+  max-width: 100%;
+}
+.clautia-sponsor .cs__logos-block {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+  max-width: 100%;
+}
+.clautia-sponsor .cs__logos-kicker {
+  margin: 0;
+  padding: 0;
+  font-size: .8125rem;
+  line-height: 1.3;
+  font-weight: 600;
+  letter-spacing: normal;
+  text-transform: none;
+}
+.clautia-sponsor .cs__logos-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  min-width: 0;
+  max-width: 100%;
+}
+.clautia-sponsor .cs__logos-list li {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  flex: 0 0 auto;
+}
+.clautia-sponsor img.cs__mark {
+  display: block;
+  width: 22px;
+  height: 22px;
+  max-width: none;
+  object-fit: contain;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+}
+@media (min-width: 768px) {
+  .clautia-sponsor .cs__logos-list { gap: 10px 12px; }
+  .clautia-sponsor img.cs__mark { width: 28px; height: 28px; }
+}
+.clautia-sponsor--mega .cs__logos {
+  grid-column: 1 / -1;
+  padding: 16px 24px 22px;
+  border-top: 1px solid #2a2a2a;
+}
+.clautia-sponsor--mega .cs__logos-kicker { color: var(--cs-lima); }
+.clautia-sponsor--inline .cs__logos {
+  padding: 14px 20px 16px;
+  border-top: 1px solid var(--cs-border);
+}
+.clautia-sponsor--inline .cs__logos-kicker { color: var(--cs-ink); }
+@media (min-width: 640px) {
+  .clautia-sponsor--inline .cs__logos { padding: 16px 24px 18px; }
+}
+@media (min-width: 900px) {
+  .clautia-sponsor--mega .cs__logos { padding: 18px 36px 26px; }
+}
+
 /* ---------- print / reduced motion ---------- */
 @media print { .clautia-sponsor, .cs-topbar { display: none; } }
 @media (prefers-reduced-motion: reduce) { .clautia-sponsor .cs__cta { transition: none; } }
