@@ -88,13 +88,11 @@
 .cs-slot--top .clautia-sponsor--mega .cs__offer .cs__code-wrap { margin-top: 0; }
 .cs-slot--top .clautia-sponsor--mega .cs__offer button.cs__code { font-size: .85rem; }
 .cs-slot--top .clautia-sponsor--mega .cs__offer-fine { flex: 1 1 100%; font-size: .75rem; }
-.cs-slot--top .clautia-sponsor--mega .cs__logos { padding-left: 16px; padding-right: 16px; }
 @media (min-width: 640px) {
   .cs-slot--top .clautia-sponsor--mega a.cs__link { padding: 14px 20px 16px; }
   .cs-slot--top .clautia-sponsor--mega .cs__row { grid-template-columns: 104px minmax(0, 1fr); gap: 10px 20px; }
   .cs-slot--top .clautia-sponsor--mega .cs__cta { width: fit-content; grid-column: 2; }
   .cs-slot--top .clautia-sponsor--mega .cs__offer { padding: 8px 20px 9px; }
-  .cs-slot--top .clautia-sponsor--mega .cs__logos { padding-left: 20px; padding-right: 20px; }
 }
 .cs-slot--list { container: cs-slot / inline-size; }
 @container cs-slot (max-width: 899.98px) {
@@ -114,14 +112,12 @@
   .cs-slot--list .clautia-sponsor--mega .cs__offer .cs__code-wrap { margin-top: 0; }
   .cs-slot--list .clautia-sponsor--mega .cs__offer button.cs__code { font-size: .85rem; }
   .cs-slot--list .clautia-sponsor--mega .cs__offer-fine { flex: 1 1 100%; font-size: .75rem; }
-  .cs-slot--list .clautia-sponsor--mega .cs__logos { padding-left: 16px; padding-right: 16px; }
 }
 @container cs-slot (min-width: 640px) and (max-width: 899.98px) {
   .cs-slot--list .clautia-sponsor--mega a.cs__link { padding: 14px 20px 16px; }
   .cs-slot--list .clautia-sponsor--mega .cs__row { grid-template-columns: 104px minmax(0, 1fr); gap: 10px 20px; }
   .cs-slot--list .clautia-sponsor--mega .cs__cta { width: fit-content; grid-column: 2; }
   .cs-slot--list .clautia-sponsor--mega .cs__offer { padding: 8px 20px 9px; }
-  .cs-slot--list .clautia-sponsor--mega .cs__logos { padding-left: 20px; padding-right: 20px; }
 }
 /* Tras el primer párrafo: megabanner completo (titular, cuerpo, chips, −30 % y CTA),
    a todo el ancho de la columna. Se apila si el hueco mide menos de 900 px —las

@@ -56,9 +56,10 @@ const logoRows = {
       <span class="cs__label">{ui.label}</span>
       <div class="cs__row">
         <img class="cs__logo" src={`${assetBase}/clautia-logotipo-oscuro.svg`} width="168" height="48" alt={ui.logo_alt} decoding="async" />
-        <div>
+        <div class="cs__copy">
           <div class="cs__eyebrow">{sub(L.eyebrow)}</div>
           <div class="cs__headline">{headline}</div>
+          <ClautiaLogoRows tone="dark" {...logoRows} />
           <div class="cs__body">{body}</div>
           <ul class="cs__chips">{ui.chips.map((x: string) => <li>{x}</li>)}</ul>
         </div>
@@ -72,7 +73,6 @@ const logoRows = {
         <div class="cs__offer-line">{o.line}</div><ClautiaCode {...codeProps} /><div class="cs__offer-fine">{o.fine}</div>
       </div>
     )}
-    <ClautiaLogoRows tone="dark" {...logoRows} />
   </aside>
 )}
 {variant === "banner" && (
@@ -81,13 +81,14 @@ const logoRows = {
       <span class="cs__label">{ui.label}</span>
       <div class="cs__row">
         <img class="cs__logo" src={`${assetBase}/clautia-logotipo-claro.svg`} width="120" height="35" alt={ui.logo_alt} loading="lazy" decoding="async" />
-        <div>
+        <div class="cs__copy">
           {rot ? (
             <div class="cs__headline">
               <span class="cs__sr">{rot.sr_sentence}</span>
               <span aria-hidden="true">{rot.before}<span class="cs__rot">{words.map(({ w, i }: any) => <span class="cs__rot-word" style={`--i:${i}`}>{w}</span>)}<span class="cs__rot-static">{rot.static_word}</span></span>{rot.after}</span>
             </div>
           ) : <div class="cs__headline">{headline}</div>}
+          <ClautiaLogoRows tone="light" {...logoRows} />
           <div class="cs__body">{body}</div>
         </div>
         <span class="cs__cta">{cta} <span aria-hidden="true">→</span></span>
@@ -101,7 +102,6 @@ const logoRows = {
         <span class="cs__offer-fine">{o.fine}</span>
       </div>
     )}
-    <ClautiaLogoRows tone="light" {...logoRows} />
   </aside>
 )}
 {variant === "tarjeta" && (
