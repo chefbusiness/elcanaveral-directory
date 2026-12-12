@@ -6,6 +6,7 @@ import agendaData from "@/data/agenda.json";
 import type { AgendaFile, EstadoAgenda, EventoAgenda } from "@/lib/novedades.mjs";
 import { loadNegocios } from "@/lib/directory";
 import { enlaceCtaLocalseoads } from "@/lib/localseoads";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
 import {
   admiteSchemaEvento,
   fechaSchema,
@@ -178,6 +179,9 @@ const breadcrumbSchema = {
           </a>
         )}
       </div>
+
+      {/* Clautia: tras el cuerpo del evento (ficha y botones), antes del H2 de fuentes. */}
+      <ClautiaSlot hueco="editorial" content={`pagina-agenda-${evento.id}`} />
 
       <section class="mt-8">
         <h2 class="text-lg font-bold text-brand-900 mb-2">Fuentes</h2>

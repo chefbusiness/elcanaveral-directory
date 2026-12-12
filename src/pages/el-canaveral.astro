@@ -10,6 +10,7 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
 import { loadCategorias, loadNegocios, loadZonas } from "@/lib/directory";
 
 const base = "https://www.elcanaveral.info";
@@ -185,6 +186,8 @@ const breadcrumbSchema = {
           </div>
         </div>
       </section>
+
+      <ClautiaSlot hueco="listado" content="pagina-el-canaveral" />
 
       <!-- Historia -->
       <section class="mb-12">

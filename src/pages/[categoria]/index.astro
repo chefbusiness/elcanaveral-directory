@@ -8,6 +8,8 @@ import { crearResolutorCifras, resolverEnProfundidad } from "@/lib/cifras-datos.
 import { listiclesDeCategoria } from "@/lib/enlaces-internos.mjs";
 import ZonaFilter from "@/components/ZonaFilter.astro";
 import FiltrosServicios from "@/components/FiltrosServicios.astro";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
+import { esPlanPago } from "@/lib/planes.mjs";
 import type { Negocio, Categoria } from "@/lib/directory";
 import seoOverrides from "@/data/seo-overrides.json";
 
@@ -41,6 +43,9 @@ const seoFaq: { q: string; a: string }[] = seo.faq || [];
 // Las respuestas pueden llevar enlaces internos (se renderizan con set:html);
 // para el JSON-LD se envía texto plano (schema.org no espera HTML en las respuestas).
 const stripHtml = (s: string) => s.replace(/<[^>]+>/g, "");
+// Clautia: tras la cabecera. Si el listado abre con una ficha de pago (el sponsor de la categoría
+// o un plan va primero por ordenarPorPlan), baja al final del listado para no ir encima de quien paga.
+const clautiaAlFinal = esPlanPago(negocios[0]);
 
 const faqSchema = seoFaq.length > 0
   ? {
@@ -106,6 +111,8 @@ const itemListSchema = {
         </div>
       )}
 
+      {!clautiaAlFinal && <ClautiaSlot hueco="listado" content={`categoria-${slug}`} />}
+
       {zonasConNegocios.length > 1 && (
         <ZonaFilter zonas={zonasConNegocios} total={negocios.length} />
       )}
@@ -140,6 +147,8 @@ const itemListSchema = {
       {negocios.length === 0 && (
         <p class="text-gray-500 text-center py-12">No hay negocios en esta categoria aun.</p>
       )}
+
+      {clautiaAlFinal && <ClautiaSlot hueco="listado" content={`categoria-${slug}`} />}
 
       {seoFaq.length > 0 && (
         <section class="mt-12 max-w-3xl">

@@ -4,6 +4,8 @@ import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
 import NegocioCard from "@/components/NegocioCard.astro";
 import GuiaCard from "@/components/GuiaCard.astro";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
+import { esPlanPago } from "@/lib/planes.mjs";
 import { generateZonaPaths, loadCategorias, getNegociosByCategoriaYZona } from "@/lib/directory";
 import { loadPublishedListicles } from "@/lib/listicles";
 import type { Negocio, Zona } from "@/lib/directory";
@@ -25,6 +27,8 @@ const categoriasEnZona = categorias
     count: getNegociosByCategoriaYZona(cat.slug, slug!).length,
   }))
   .filter((cat) => cat.count > 0);
+// Clautia: tras la cabecera; si el listado abre con una ficha de pago, al final del listado.
+const clautiaAlFinal = esPlanPago(negocios[0]);
 
 const zonaSchema = {
   "@context": "https://schema.org",
@@ -66,6 +70,8 @@ const zonaSchema = {
         <p class="text-sm text-gray-400 mt-1">{count} negocios registrados</p>
       </div>
 
+      {!clautiaAlFinal && <ClautiaSlot hueco="listado" content={`zona-${slug}`} />}
+
       {categoriasEnZona.length > 0 && (
         <div class="flex flex-wrap gap-2 mb-8">
           {categoriasEnZona.map((cat) => (
@@ -101,6 +107,8 @@ const zonaSchema = {
       {negocios.length === 0 && (
         <p class="text-gray-500 text-center py-12">Aun no hay negocios registrados en esta zona.</p>
       )}
+
+      {clautiaAlFinal && <ClautiaSlot hueco="listado" content={`zona-${slug}`} />}
     </div>
   </section>
 

@@ -2,6 +2,7 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
 import actualidadData from "@/data/actualidad.json";
 
 const today = new Date();
@@ -33,6 +34,8 @@ const fmt = (iso: string) => new Date(iso).toLocaleDateString("es-ES", { day: "n
           Aquí se queda el relato, con su fecha.
         </p>
       </header>
+
+      <ClautiaSlot hueco="listado" content="pagina-actualidad" />
 
       {posts.length > 0 ? (
         <div class="space-y-5">

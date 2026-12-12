@@ -3,6 +3,8 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
 import NegocioCard from "@/components/NegocioCard.astro";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
+import { esPlanPago } from "@/lib/planes.mjs";
 import { generateZonaCategoriaPaths, abreDomingo } from "@/lib/directory";
 import { getListicleByCategory, getListicleByCategoryZona, getRankedNegocios } from "@/lib/listicles";
 import type { Negocio, Zona, Categoria } from "@/lib/directory";
@@ -20,6 +22,9 @@ interface Props {
 const { zona, categoria, negocios } = Astro.props;
 // Prefiere la guia especifica de esta zona; si no, la general de la categoria.
 const guia = getListicleByCategoryZona(categoria.slug, zona.slug) || getListicleByCategory(categoria.slug);
+// Clautia: tras la cabecera y su intro; si el listado abre con una ficha de pago, al final del listado.
+const clautiaAlFinal = esPlanPago(negocios[0]);
+const clautiaContent = `zona-${zona.slug}-${categoria.slug}`;
 
 // --- Intro y FAQ con datos reales -------------------------------------------
 // Estas páginas ya reciben impresiones en Google (la de supermercados de El Cañaveral convierte al
@@ -146,6 +151,8 @@ const breadcrumbSchema = {
         ))}
       </div>
 
+      {!clautiaAlFinal && <ClautiaSlot hueco="listado" content={clautiaContent} />}
+
       {guia && (
         <a
           href={`/blog/${guia.slug}/`}
@@ -167,6 +174,8 @@ const breadcrumbSchema = {
           <NegocioCard negocio={negocio} />
         ))}
       </div>
+
+      {clautiaAlFinal && <ClautiaSlot hueco="listado" content={clautiaContent} />}
 
       {faq.length > 0 && (
         <section class="mt-12">

@@ -2,6 +2,7 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
 import comunidadData from "@/data/comunidad.json";
 
 const { intro, platforms, types, accounts } = comunidadData as any;
@@ -175,6 +176,13 @@ function ctaLabel(platform: string, type: string) {
       </div>
     </section>
   )}
+
+  <!-- Clautia (banner en línea): a mitad de la página, antes del H2 de Destacadas -->
+  <div class="px-4">
+    <div class="max-w-6xl mx-auto">
+      <ClautiaSlot hueco="editorial" content="pagina-comunidad" />
+    </div>
+  </div>
 
   <!-- Destacadas -->
   {featured.length > 0 && (

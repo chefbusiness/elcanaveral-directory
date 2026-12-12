@@ -5,6 +5,7 @@ import Footer from "@/components/Footer.astro";
 import SearchBar from "@/components/SearchBar.astro";
 import NegocioCard from "@/components/NegocioCard.astro";
 import GuiaCard from "@/components/GuiaCard.astro";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
 import { loadCategorias, loadZonas, getNegociosPatrocinados, loadNegocios } from "@/lib/directory";
 import { loadPublishedListicles } from "@/lib/listicles";
 import { enlacesDePortada } from "@/lib/enlaces-internos.mjs";
@@ -167,6 +168,13 @@ const websiteSchema = {
       </a>
     </div>
   </section>
+
+  <!-- Clautia (patrocinio): un único banner, entre los accesos de arriba y las categorías -->
+  <div class="px-4">
+    <div class="max-w-6xl mx-auto">
+      <ClautiaSlot hueco="listado" content="home" />
+    </div>
+  </div>
 
   <!-- Categorias -->
   <section class="py-16 px-4">

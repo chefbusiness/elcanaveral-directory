@@ -10,6 +10,7 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
 import { loadNegocios, type Negocio } from "@/lib/directory";
 
 const base = "https://www.elcanaveral.info";
@@ -201,6 +202,8 @@ const estrella = (n: Negocio) => (n.rating ? `★ ${n.rating}${n.numReviews ? ` 
           Cañaveral. Cualquier cifra cerrada que veas de ese tipo no tiene fuente verificable.
         </p>
       </section>
+
+      <ClautiaSlot hueco="listado" content="pagina-vivienda" />
 
       <!-- Alquilar -->
       <section class="mb-12">
