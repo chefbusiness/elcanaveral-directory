@@ -2,6 +2,8 @@
 /**
  * Logo rows under the banner headline, before the body and the CTA.
  * Agents first (the claim), then the ten networks. Brand names stay as written.
+ * Visible captions under each agent mark add a second line of height, so the
+ * name stays on the image (alt + title) and on the list (aria-label).
  * Dark banners use the light mark where the color file would disappear on ink.
  * Grok Bot and Manus keep the white tile baked into the source SVG.
  */
@@ -49,12 +51,11 @@ const agents = [
             src={`${assetBase}/logos/agents/${logo.file}`}
             alt={logo.alt}
             title={logo.alt}
-            width="40"
-            height="40"
+            width="22"
+            height="22"
             loading="lazy"
             decoding="async"
           />
-          <span class="cs__mark-name" aria-hidden="true">{logo.alt}</span>
         </li>
       ))}
     </ul>
@@ -69,8 +70,8 @@ const agents = [
             src={`${assetBase}/logos/networks/${logo.file}`}
             alt={logo.alt}
             title={logo.alt}
-            width="40"
-            height="40"
+            width="22"
+            height="22"
             loading="lazy"
             decoding="async"
           />
