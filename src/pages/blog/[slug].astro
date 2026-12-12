@@ -115,7 +115,7 @@ const faqSchema = listicle.faq && listicle.faq.length > 0
           Actualizado en {fmtDate(listicle.updatedDate)} · {ranked.length} {listicle.noun}
         </p>
         <p class="text-gray-600 leading-relaxed mt-4 text-lg">{listicle.intro}</p>
-        {/* Tras el primer párrafo. El del final del ranking no se mueve. */}
+        {/* Un solo banner por página: el del primer párrafo. El del final del ranking duplicaba a Clautia. */}
         <ClautiaSlot hueco="intro" content={`blog-${listicle.slug}`} />
       </header>
 
@@ -214,9 +214,6 @@ const faqSchema = listicle.faq && listicle.faq.length > 0
           );
         })}
       </div>
-
-      {/* Clautia: tras el cuerpo. El cuerpo es el ranking, que es una lista y no se parte. */}
-      <ClautiaSlot hueco="editorial" content={`blog-${listicle.slug}`} />
 
       <!-- Enlace al directorio completo de la categoría -->
       <div class="mt-6 text-center">

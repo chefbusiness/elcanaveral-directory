@@ -82,7 +82,7 @@ function ctaLabel(platform: string, type: string) {
       <p class="text-base sm:text-lg text-gray-600 max-w-3xl mx-auto mb-8">
         {intro.description}
       </p>
-      {/* Tras el primer párrafo. El banner de mitad de página no se mueve. */}
+      {/* Un solo banner por página, tras el primer párrafo. */}
       <ClautiaSlot hueco="intro" content="pagina-comunidad" />
 
       <!-- Stats -->
@@ -178,13 +178,6 @@ function ctaLabel(platform: string, type: string) {
       </div>
     </section>
   )}
-
-  <!-- Clautia (banner en línea): a mitad de la página, antes del H2 de Destacadas -->
-  <div class="px-4">
-    <div class="max-w-6xl mx-auto">
-      <ClautiaSlot hueco="editorial" content="pagina-comunidad" />
-    </div>
-  </div>
 
   <!-- Destacadas -->
   {featured.length > 0 && (

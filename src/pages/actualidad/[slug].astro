@@ -4,7 +4,6 @@ import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
 import actualidadData from "@/data/actualidad.json";
 import ClautiaSlot from "@/components/ClautiaSlot.astro";
-import { huecoClautia } from "@/lib/clautia";
 
 export function getStaticPaths() {
   const today = new Date();
@@ -25,8 +24,6 @@ const imagen =
     ? post.image
     : null;
 const credito = imagen?.credit && typeof imagen.credit === "object" ? imagen.credit : null;
-// Clautia (banner en línea): antes del H2 de la sección central; -1 = tras el cuerpo.
-const clautiaAt = huecoClautia(post.secciones.map((s: any) => Boolean(s.h2)));
 const clautiaContent = `pagina-actualidad-${post.slug}`;
 // Misma entidad que la Organization de la home (src/pages/index.astro): sin el
 // @id, cada noticia declaraba una Organization distinta del mismo editor y un
@@ -152,7 +149,7 @@ const breadcrumbSchema = {
           </figure>
         )}
         <p class="text-gray-600 leading-relaxed mt-4 text-lg">{post.lead}</p>
-        {/* Tras el primer párrafo (el lead). El banner del cuerpo no se mueve. */}
+        {/* Un solo banner por página, tras el primer párrafo. */}
         <ClautiaSlot hueco="intro" content={clautiaContent} />
       </header>
 
@@ -168,9 +165,8 @@ const breadcrumbSchema = {
       )}
 
       <div class="prose-custom space-y-6">
-        {post.secciones.map((s: any, i: number) => (
+        {post.secciones.map((s: any) => (
           <>
-            {i === clautiaAt && <ClautiaSlot hueco="editorial" content={clautiaContent} />}
             <section>
               {s.h2 && <h2 class="text-xl sm:text-2xl font-bold text-brand-900 mb-3">{s.h2}</h2>}
               {s.parrafos.map((p: string) => (
@@ -180,8 +176,6 @@ const breadcrumbSchema = {
           </>
         ))}
       </div>
-
-      {clautiaAt === -1 && <ClautiaSlot hueco="editorial" content={clautiaContent} />}
 
       {post.fuentes && post.fuentes.length > 0 && (
         <div class="mt-10 pt-6 border-t border-warm-200">

@@ -57,7 +57,7 @@ const breadcrumbSchema = {
           {region.desc} Todo pensado <strong>desde El Cañaveral</strong>: te decimos qué es cada sitio y cómo
           llegar. Usa los filtros para encontrar el plan perfecto —con los niños, con el perro o las dos cosas a la vez.
         </p>
-        {/* Tras el primer párrafo. La rejilla no se parte y el banner final no se mueve. */}
+        {/* Un solo banner por página, tras el primer párrafo. */}
         <ClautiaSlot hueco="intro" content={`pagina-escapadas-${region.id}`} />
       </header>
 
@@ -86,9 +86,6 @@ const breadcrumbSchema = {
           </div>
         ))}
       </div>
-
-      {/* Clautia: tras el cuerpo (la rejilla de planes se filtra y no se parte). */}
-      <ClautiaSlot hueco="editorial" content={`pagina-escapadas-${region.id}`} />
 
       <p class="text-center mt-10">
         <a href="/escapadas/" class="text-sm font-medium text-brand-600 hover:text-brand-700">&larr; Todas las regiones</a>
