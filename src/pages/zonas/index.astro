@@ -2,6 +2,7 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
 import { loadZonas } from "@/lib/directory";
 
 const zonas = loadZonas();
@@ -16,6 +17,7 @@ const zonas = loadZonas();
   <section class="pt-24 pb-16 px-4">
     <div class="max-w-6xl mx-auto">
       <h1 class="text-3xl font-bold mb-8">Zonas</h1>
+      <ClautiaSlot hueco="listado" content="pagina-zonas" />
       <div class="grid sm:grid-cols-2 gap-6">
         {zonas.map((zona) => (
           <a

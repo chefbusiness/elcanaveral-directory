@@ -3,6 +3,7 @@ import BaseLayout from "@/layouts/BaseLayout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
 import ReclamarFicha from "@/components/ReclamarFicha.astro";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
 import guiasData from "@/data/guias.json";
 import { guiaEducacionInfantil } from "@/lib/guia-educacion.mjs";
 import { getNegocioBySlug, type Negocio } from "@/lib/directory";
@@ -239,6 +240,10 @@ const faqSchema = {
         </section>
       )}
 
+      {/* Clautia (banner en línea): entre bloques, nunca dentro de una lista. Con el bloque de inglés,
+          antes del segundo H2; si no, tras la lista. */}
+      {conIngles && <ClautiaSlot hueco="editorial" content={`pagina-guia-${guia.slug}`} />}
+
       {conIngles && <h2 class="text-2xl font-bold text-brand-900 mb-2">Todas las guarderías y escuelas infantiles del directorio</h2>}
 
       <ol class="space-y-4 list-none">
@@ -295,6 +300,8 @@ const faqSchema = {
           );
         })}
       </ol>
+
+      {!conIngles && <ClautiaSlot hueco="editorial" content={`pagina-guia-${guia.slug}`} />}
 
       <section class="mt-12">
         <h2 class="text-2xl font-bold text-brand-900 mb-5">Preguntas frecuentes</h2>

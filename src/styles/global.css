@@ -50,3 +50,72 @@
     display: none;
   }
 }
+
+/* ── Clautia (patrocinio del holding) ──
+   El kit vive en src/components/sponsors/ y no se toca (es común al holding, byte a byte). Aquí solo
+   va el envoltorio del sitio, que pinta src/components/ClautiaSlot.astro: tokens --cs-* con el color
+   de borde y el radio de las tarjetas de elcanaveral.info, y 48 px de aire arriba y abajo (colapsan
+   con el margen de los bloques vecinos). Fuera de @layer a propósito: el kit tampoco va en capa, y
+   estas reglas le ganan por especificidad (también a sus reglas de 900 px). */
+.cs-slot { margin: 48px 0; }
+.cs-slot .clautia-sponsor {
+  --cs-gap: 0;
+  --cs-border: var(--color-warm-200, #e8e4dd);
+  --cs-bg: #fff;
+  --cs-radius: var(--radius, 0.75rem);
+}
+/* Franja COMPACTA del megabanner: etiqueta «Sponsor» + logo + titular + botón, con la oferta y su
+   letra pequeña debajo (sin antetítulo, cuerpo ni chips). El megabanner completo mide ~700 px en
+   móvil y hundiría el nombre del negocio o el listado.
+   · .cs-slot--top  (ficha de negocio, entre la miga de pan y la cabecera): compacta SIEMPRE.
+   · .cs-slot--list (listados, portada y páginas informativas): compacta cuando el HUECO mide menos
+     de 900 px. Se mide el hueco y no la pantalla (container query) porque muchas páginas van en
+     columnas de 768 o 896 px, donde el megabanner completo dejaría el titular en ~200 px de ancho. */
+.cs-slot--top { margin: 0 0 32px; }
+.cs-slot--top .clautia-sponsor--mega { grid-template-columns: 1fr; }
+.cs-slot--top .clautia-sponsor--mega a.cs__link { padding: 14px 16px 16px; gap: 10px; }
+.cs-slot--top .clautia-sponsor--mega .cs__row { grid-template-columns: 1fr; gap: 12px; align-items: center; }
+.cs-slot--top .clautia-sponsor--mega .cs__logo { width: 104px; }
+.cs-slot--top .clautia-sponsor--mega .cs__eyebrow,
+.cs-slot--top .clautia-sponsor--mega .cs__chips,
+.cs-slot--top .clautia-sponsor--mega .cs__body,
+.cs-slot--top .clautia-sponsor--mega .cs__offer-label { display: none; }
+.cs-slot--top .clautia-sponsor--mega .cs__headline { font-size: 1.1rem; }
+.cs-slot--top .clautia-sponsor--mega .cs__cta { width: 100%; grid-column: auto; padding: 10px 16px; }
+.cs-slot--top .clautia-sponsor--mega .cs__offer { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; padding: 8px 16px 9px; }
+.cs-slot--top .clautia-sponsor--mega .cs__offer-big { font-size: 1.25rem; }
+.cs-slot--top .clautia-sponsor--mega .cs__offer-line { font-size: .8rem; flex: 0 1 auto; }
+.cs-slot--top .clautia-sponsor--mega .cs__offer .cs__code-wrap { margin-top: 0; }
+.cs-slot--top .clautia-sponsor--mega .cs__offer button.cs__code { font-size: .85rem; }
+.cs-slot--top .clautia-sponsor--mega .cs__offer-fine { flex: 1 1 100%; font-size: .75rem; }
+@media (min-width: 640px) {
+  .cs-slot--top .clautia-sponsor--mega a.cs__link { padding: 14px 20px 16px; }
+  .cs-slot--top .clautia-sponsor--mega .cs__row { grid-template-columns: 104px minmax(0, 1fr); gap: 10px 20px; }
+  .cs-slot--top .clautia-sponsor--mega .cs__cta { width: fit-content; grid-column: 2; }
+  .cs-slot--top .clautia-sponsor--mega .cs__offer { padding: 8px 20px 9px; }
+}
+.cs-slot--list { container: cs-slot / inline-size; }
+@container cs-slot (max-width: 899.98px) {
+  .cs-slot--list .clautia-sponsor--mega { grid-template-columns: 1fr; }
+  .cs-slot--list .clautia-sponsor--mega a.cs__link { padding: 14px 16px 16px; gap: 10px; }
+  .cs-slot--list .clautia-sponsor--mega .cs__row { grid-template-columns: 1fr; gap: 12px; align-items: center; }
+  .cs-slot--list .clautia-sponsor--mega .cs__logo { width: 104px; }
+  .cs-slot--list .clautia-sponsor--mega .cs__eyebrow,
+  .cs-slot--list .clautia-sponsor--mega .cs__chips,
+  .cs-slot--list .clautia-sponsor--mega .cs__body,
+  .cs-slot--list .clautia-sponsor--mega .cs__offer-label { display: none; }
+  .cs-slot--list .clautia-sponsor--mega .cs__headline { font-size: 1.1rem; }
+  .cs-slot--list .clautia-sponsor--mega .cs__cta { width: 100%; grid-column: auto; padding: 10px 16px; }
+  .cs-slot--list .clautia-sponsor--mega .cs__offer { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; padding: 8px 16px 9px; }
+  .cs-slot--list .clautia-sponsor--mega .cs__offer-big { font-size: 1.25rem; }
+  .cs-slot--list .clautia-sponsor--mega .cs__offer-line { font-size: .8rem; flex: 0 1 auto; }
+  .cs-slot--list .clautia-sponsor--mega .cs__offer .cs__code-wrap { margin-top: 0; }
+  .cs-slot--list .clautia-sponsor--mega .cs__offer button.cs__code { font-size: .85rem; }
+  .cs-slot--list .clautia-sponsor--mega .cs__offer-fine { flex: 1 1 100%; font-size: .75rem; }
+}
+@container cs-slot (min-width: 640px) and (max-width: 899.98px) {
+  .cs-slot--list .clautia-sponsor--mega a.cs__link { padding: 14px 20px 16px; }
+  .cs-slot--list .clautia-sponsor--mega .cs__row { grid-template-columns: 104px minmax(0, 1fr); gap: 10px 20px; }
+  .cs-slot--list .clautia-sponsor--mega .cs__cta { width: fit-content; grid-column: 2; }
+  .cs-slot--list .clautia-sponsor--mega .cs__offer { padding: 8px 20px 9px; }
+}

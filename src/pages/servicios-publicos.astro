@@ -2,6 +2,7 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
 
 const maps = (q: string) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
 
@@ -73,6 +74,8 @@ const breadcrumbSchema = { "@context": "https://schema.org", "@type": "Breadcrum
           <a href="/educacion/" class="text-sm font-medium text-brand-600 hover:text-brand-700">Guarderías y academias del barrio &rarr;</a>
         </div>
       </section>
+
+      <ClautiaSlot hueco="listado" content="pagina-servicios-publicos" />
 
       <!-- Salud pública -->
       <section class="bg-white rounded-xl border border-warm-200 p-5 mb-6">

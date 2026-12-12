@@ -5,6 +5,13 @@ import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { fechaLastmodFicha, masReciente } from "../src/lib/fechas-ficha.mjs";
 
+// Commits que tocan plantillas sin cambiar el contenido (publicidad, maquetación): llevan esta marca
+// en el título del PR y en el commit, y no cuentan para el lastmod. No mezclar contenido en ellos.
+// --fixed-strings es OBLIGATORIO: sin él "[...]" es un rango de regex, git falla y el catch deja
+// el sitemap entero sin lastmod.
+export const MARCA_SIN_LASTMOD = "[sin-lastmod]";
+export const GIT_LOG_SIN_MARCADOS = ["--invert-grep", "--fixed-strings", `--grep=${MARCA_SIN_LASTMOD}`];
+
 const CON_NEGOCIOS = new Set([
   "src/pages/index.astro",
   "src/pages/directorio/index.astro",
@@ -196,7 +203,7 @@ function asegurarHistoria(root) {
 export function leerHistorialGit(root) {
   asegurarHistoria(root);
   try {
-    const text = execFileSync("git", ["log", "--pretty=format:---%cI", "--name-only", "--", "src/pages", "src/data"], {
+    const text = execFileSync("git", ["log", ...GIT_LOG_SIN_MARCADOS, "--pretty=format:---%cI", "--name-only", "--", "src/pages", "src/data"], {
       cwd: root,
       encoding: "utf8",
       maxBuffer: 64 * 1024 * 1024,

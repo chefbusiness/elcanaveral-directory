@@ -8,6 +8,7 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
 import { abreDomingo, loadCategorias, loadNegocios, type Negocio } from "@/lib/directory";
 
 const negocios = loadNegocios();
@@ -185,6 +186,8 @@ const breadcrumbSchema = {
         los supermercados abren <strong>por la mañana</strong> (9:00-15:00 según la cadena) y las panaderías, unas hasta mediodía y otras hasta la noche.
         Si buscas algo concreto, en cada ficha tienes horario completo, teléfono y mapa.
       </div>
+
+      <ClautiaSlot hueco="listado" content="pagina-abiertos-los-domingos" />
 
       {grupos.map((g) => (
         <section class="mb-12" id={g.id}>

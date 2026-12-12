@@ -2,6 +2,7 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
 
 // Outlets cerca de El Cañaveral (compras de marca con descuento)
 const outlets = [
@@ -120,6 +121,8 @@ const breadcrumbSchema = { "@context": "https://schema.org", "@type": "Breadcrum
           tienes ordenados, con <strong>distancia y cómo llegar</strong> desde el barrio.
         </p>
       </header>
+
+      <ClautiaSlot hueco="listado" content="pagina-compras" />
 
       <!-- Outlets -->
       <section class="mb-12">

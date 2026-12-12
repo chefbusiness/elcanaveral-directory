@@ -2,6 +2,7 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
 
 const buses = [
   {
@@ -119,6 +120,8 @@ const breadcrumbSchema = {
           </div>
         ))}
       </div>
+
+      <ClautiaSlot hueco="listado" content="pagina-transporte" />
 
       <!-- Cercanías + Metro -->
       <div class="grid sm:grid-cols-2 gap-4 mb-10">

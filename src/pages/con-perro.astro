@@ -2,6 +2,7 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
 import { loadNegocios } from "@/lib/directory";
 import espaciosData from "@/data/espacios.json";
 import escapadasData from "@/data/escapadas.json";
@@ -81,6 +82,8 @@ const breadcrumbSchema = { "@context": "https://schema.org", "@type": "Breadcrum
           de mascotas mejor valorados del barrio y alrededores.
         </p>
       </header>
+
+      <ClautiaSlot hueco="listado" content="pagina-con-perro" />
 
       <!-- Áreas caninas -->
       <section class="mb-12">

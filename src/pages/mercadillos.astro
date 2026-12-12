@@ -2,6 +2,7 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
 
 // Mercadillos del barrio y alrededores (datos orientativos: confirmar fecha/horario antes de ir)
 const mercadillos = [
@@ -121,6 +122,8 @@ const breadcrumbSchema = { "@context": "https://schema.org", "@type": "Breadcrum
           ))}
         </div>
       </section>
+
+      <ClautiaSlot hueco="listado" content="pagina-mercadillos" />
 
       <!-- Mercados cubiertos / especiales -->
       <section class="mb-12">

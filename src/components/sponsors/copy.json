@@ -11,14 +11,14 @@
  "locales": {
   "es": {
    "ui": {
-    "label": "Patrocinado",
+    "label": "Sponsor",
     "sr_new_tab": "(se abre en una pestaña nueva)",
     "logo_alt": "Logotipo de Clautia, gestor agéntico de redes sociales",
     "chips": [
      "10 redes sociales",
      "Marcas ilimitadas",
      "Calendario por marca",
-     "LinkedIn: perfil o Página"
+     "Google Business Profile incluido"
     ],
     "card_badge": "Patrocinador",
     "card_link": "Ver herramienta →",
@@ -34,15 +34,15 @@
     "with_code": "con el código",
     "fine": "Para la primera suscripción de cada espacio, contratada hasta el 8 de febrero de 2027."
    },
-   "eyebrow": "Clautia · Comercio de barrio",
+   "eyebrow": "Para negocios del barrio · Clautia",
    "mega": {
-    "headline": "Que el barrio vea las novedades de su tienda cada semana",
-    "body": "Clautia redacta, programa y publica ofertas, horarios y novedades en 10 redes, para ayudar a llevar vecinos y clientes hasta su puerta.",
+    "headline": "¿Tienes un negocio en el barrio? Un agente de IA lleva tus redes",
+    "body": "El agente de IA de Clautia redacta, programa y publica las novedades de tu bar, tu tienda o tu consulta en 10 redes sociales, Google Business Profile incluido. Antes de publicar al momento, lo confirma contigo.",
     "cta": "Conocer Clautia"
    },
    "inline": {
-    "headline": "Tienda, taller o consulta: sus redes, con un agente de IA",
-    "body": "Clautia publica también en Google Business Profile, y el agente confirma antes de publicar al momento.",
+    "headline": "Bar, tienda o consulta: tus redes, con un agente de IA",
+    "body": "Redacta, programa y publica en 10 redes sociales, Google Business Profile incluido. Antes de publicar al momento, lo confirma contigo.",
     "cta": "Ver Clautia"
    }
   }

@@ -1,0 +1,29 @@
+---
+/**
+ * Hueco del patrocinio de Clautia en elcanaveral.info. Un solo hueco por página.
+ * El kit del holding (./sponsors/) no se toca: aquí solo se elige la variante, la clase del hueco
+ * (.cs-slot*, en src/styles/global.css) y el utm_content.
+ *
+ *  hueco="ficha"     megabanner en franja compacta SIEMPRE (.cs-slot--top). Ficha de negocio gratuita.
+ *  hueco="listado"   megabanner completo si el hueco mide 900 px o más; franja compacta si mide
+ *                    menos (.cs-slot--list). Listados, portada y páginas informativas.
+ *  hueco="editorial" banner en línea (variante "banner"). Cuerpo de blog, actualidad, agenda, guías…
+ *  content           utm_content: negocio-<slug>, categoria-<slug>, zona-<slug>, blog-<slug>,
+ *                    pagina-<nombre> o home. Se limpia a [a-z0-9-].
+ */
+import ClautiaSponsor from "@/components/sponsors/ClautiaSponsor.astro";
+import { utmContent } from "@/lib/clautia";
+
+interface Props {
+  hueco: "ficha" | "listado" | "editorial";
+  content: string;
+}
+
+const { hueco, content } = Astro.props;
+const variant = hueco === "editorial" ? "banner" : "megabanner";
+const clase = hueco === "ficha" ? "cs-slot cs-slot--top" : hueco === "listado" ? "cs-slot cs-slot--list" : "cs-slot";
+---
+
+<div class={clase}>
+  <ClautiaSponsor variant={variant} content={utmContent(content)} locale="es" />
+</div>

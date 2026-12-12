@@ -10,6 +10,7 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
 import { loadNegocios, type Negocio } from "@/lib/directory";
 
 const base = "https://www.elcanaveral.info";
@@ -127,6 +128,8 @@ const breadcrumbSchema = {
           <li>🚑 <strong>112</strong>: urgencias sanitarias. Y para urgencias veterinarias, el hospital 24 h del barrio (abajo).</li>
         </ul>
       </section>
+
+      <ClautiaSlot hueco="listado" content="pagina-farmacias-de-guardia" />
 
       <section class="mb-12">
         <h2 class="text-2xl font-bold text-brand-900 mb-1">💊 Farmacias en El Cañaveral y alrededores</h2>

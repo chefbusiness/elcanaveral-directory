@@ -9,6 +9,7 @@ import { estaCerrado, generateNegocioPaths, generateLocalBusinessSchema, getNego
 import type { Negocio } from "@/lib/directory";
 import { UBICACION_POR_DEFECTO, enlaceCtaLocalseoads } from "@/lib/localseoads";
 import ReclamarFicha from "@/components/ReclamarFicha.astro";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
 import { ctaPublicable, esPatrocinado, esPlanPago, fotosDeFicha } from "@/lib/planes.mjs";
 import { textoDatosRevisados } from "@/lib/fechas-ficha.mjs";
 import { metaDeFicha, tituloDeFicha } from "@/lib/seo-ficha.mjs";
@@ -24,6 +25,9 @@ const cerrado = estaCerrado(negocio);
 const fotos = fotosDeFicha(negocio);
 const ctaNegocio = ctaPublicable(negocio);
 const planPago = esPlanPago(negocio);
+// Clautia solo en fichas gratuitas: una ficha con plan de pago (presencia, destacado, crecimiento o
+// sponsor) o marcada como featured no lleva publicidad ajena encima de su nombre.
+const conClautia = !planPago && !cerrado && negocio.featured !== true;
 const textoRevision = textoDatosRevisados(negocio);
 const proximaApertura = negocio.estado === "proxima-apertura";
 const fichaSeo = resolverEnProfundidad(
@@ -88,6 +92,8 @@ const otrosEnZona = getNegociosByZona(negocio.zona)
 
         <!-- ===== COLUMNA PRINCIPAL ===== -->
         <div class="lg:col-span-2 space-y-6">
+
+          {conClautia && <ClautiaSlot hueco="ficha" content={`negocio-${negocio.slug}`} />}
 
           <!-- Galería de fotos -->
           {fotos.length > 0 && (
