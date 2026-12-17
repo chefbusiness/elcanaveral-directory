@@ -2,7 +2,7 @@
   "items": [
     {
       "id": "cuentacuentos-navidad-ciudad-navidad-canaveral-19-dic-2026",
-      "nombre": "Cuentacuentos de Navidad en la Ciudad de la Navidad de El Cañaveral",
+      "nombre": "Cuentacuentos en la Ciudad de la Navidad de El Cañaveral",
       "estado": "confirmado",
       "inicio": "2026-12-19T18:30:00+01:00",
       "fin": "2026-12-19T18:30:00+01:00",
@@ -33,11 +33,11 @@
       "verificadoEn": "2026-12-17"
     },
     {
-      "id": "campus-navidad-vibe-pro-canaveral-2026",
-      "nombre": "Campus de Navidad de ViBe PRO en El Cañaveral",
+      "id": "campus-navidad-vibe-pro-canaveral-23-dic-2026",
+      "nombre": "Campus de Navidad de ViBe PRO en El Cañaveral (23 de diciembre)",
       "estado": "confirmado",
       "inicio": "2026-12-23T09:00:00+01:00",
-      "fin": "2027-01-04T14:00:00+01:00",
+      "fin": "2026-12-23T14:00:00+01:00",
       "sinHora": false,
       "lugar": {
         "nombre": "Campo Municipal de Fútbol El Cañaveral",
@@ -45,14 +45,14 @@
         "zona": "el-canaveral"
       },
       "organizador": {
-        "nombre": "ViBe PRO (ViBe El Cañaveral)",
+        "nombre": "ViBe PRO (C.D. ViBe Cañaveral)",
         "url": "https://www.vibepro.es/campus-futbol-navidad"
       },
       "gratis": false,
       "precio": "110 € el campus completo; 25 € por día suelto",
       "entradasUrl": "https://www.vibepro.es/campus-futbol-navidad",
       "categoria": "deporte",
-      "resumen": "Campus de fútbol de Navidad de ViBe PRO en el Campo Municipal de Fútbol El Cañaveral (calle de la Igualdad, 41), en cinco jornadas no consecutivas: 23, 28, 29 y 30 de diciembre de 2026 y 4 de enero de 2027. Horario de 09:00 a 14:00, con acogida desde las 08:30 sin coste adicional. Desde 4 años, con o sin equipo y sin necesidad de pertenecer a la Escuela ViBe. Precio: 110 € el campus completo y 25 € por día suelto; 99 € para jugadores de la Escuela de Fútbol ViBe El Cañaveral y un 5 % adicional para hermanos desde el segundo, acumulable. Cupo de 40 plazas. Incluye una hora de inglés sin coste adicional los días 23, 28, 29 y 30 de diciembre. Inscripción en línea con pago al completarla. La organización no ha publicado aún la lista de material ni las condiciones de cancelación, y no ha anunciado servicio de comida.",
+      "resumen": "Jornada del 23 de diciembre de 2026 del Campus de Navidad de ViBe PRO en El Cañaveral, en el Campo Municipal de Fútbol El Cañaveral (calle de la Igualdad, 41). El campus se reparte en cinco jornadas: 23, 28, 29 y 30 de diciembre de 2026 y 4 de enero de 2027. Horario de 09:00 a 14:00, con acogida desde las 08:30 sin coste adicional. Desde 4 años, de cualquier club o sin club y sin necesidad de pertenecer a la Escuela de Fútbol ViBe El Cañaveral. Precio: 110 € el campus completo y 25 € por día suelto; 99 € para jugadores de la Escuela de Fútbol ViBe El Cañaveral y un 5 % adicional para hermanos desde el segundo, acumulable. Cupo de 40 plazas. Incluye una hora de inglés sin coste adicional ese día. Inscripción en línea con pago al completarla. La organización no ha publicado aún la lista de material ni las condiciones de cancelación, y no ha anunciado servicio de comida.",
       "fichasRelacionadas": [],
       "fiestaSlug": null,
       "fuentes": [
@@ -65,10 +65,202 @@
       "verificadoEn": "2026-12-17"
     },
     {
-      "id": "papa-noel-y-paje-real-ciudad-navidad-canaveral-2026",
-      "nombre": "Papá Noel y el Paje Real en la Ciudad de la Navidad de El Cañaveral",
+      "id": "campus-navidad-vibe-pro-canaveral-28-dic-2026",
+      "nombre": "Campus de Navidad de ViBe PRO en El Cañaveral (28 de diciembre)",
+      "estado": "confirmado",
+      "inicio": "2026-12-28T09:00:00+01:00",
+      "fin": "2026-12-28T14:00:00+01:00",
+      "sinHora": false,
+      "lugar": {
+        "nombre": "Campo Municipal de Fútbol El Cañaveral",
+        "direccion": "Calle de la Igualdad, 41, 28052 Madrid",
+        "zona": "el-canaveral"
+      },
+      "organizador": {
+        "nombre": "ViBe PRO (C.D. ViBe Cañaveral)",
+        "url": "https://www.vibepro.es/campus-futbol-navidad"
+      },
+      "gratis": false,
+      "precio": "110 € el campus completo; 25 € por día suelto",
+      "entradasUrl": "https://www.vibepro.es/campus-futbol-navidad",
+      "categoria": "deporte",
+      "resumen": "Jornada del 28 de diciembre de 2026 del Campus de Navidad de ViBe PRO en El Cañaveral, en el Campo Municipal de Fútbol El Cañaveral (calle de la Igualdad, 41). El campus se reparte en cinco jornadas: 23, 28, 29 y 30 de diciembre de 2026 y 4 de enero de 2027. Horario de 09:00 a 14:00, con acogida desde las 08:30 sin coste adicional. Desde 4 años, de cualquier club o sin club y sin necesidad de pertenecer a la Escuela de Fútbol ViBe El Cañaveral. Precio: 110 € el campus completo y 25 € por día suelto; 99 € para jugadores de la Escuela de Fútbol ViBe El Cañaveral y un 5 % adicional para hermanos desde el segundo, acumulable. Cupo de 40 plazas. Incluye una hora de inglés sin coste adicional ese día. Inscripción en línea con pago al completarla. La organización no ha publicado aún la lista de material ni las condiciones de cancelación, y no ha anunciado servicio de comida.",
+      "fichasRelacionadas": [],
+      "fiestaSlug": null,
+      "fuentes": [
+        {
+          "nombre": "ViBe PRO: Campus Navidad 2026 (consultada el 17 dic 2026)",
+          "url": "https://www.vibepro.es/campus-futbol-navidad",
+          "tipo": "web"
+        }
+      ],
+      "verificadoEn": "2026-12-17"
+    },
+    {
+      "id": "campus-navidad-vibe-pro-canaveral-29-dic-2026",
+      "nombre": "Campus de Navidad de ViBe PRO en El Cañaveral (29 de diciembre)",
+      "estado": "confirmado",
+      "inicio": "2026-12-29T09:00:00+01:00",
+      "fin": "2026-12-29T14:00:00+01:00",
+      "sinHora": false,
+      "lugar": {
+        "nombre": "Campo Municipal de Fútbol El Cañaveral",
+        "direccion": "Calle de la Igualdad, 41, 28052 Madrid",
+        "zona": "el-canaveral"
+      },
+      "organizador": {
+        "nombre": "ViBe PRO (C.D. ViBe Cañaveral)",
+        "url": "https://www.vibepro.es/campus-futbol-navidad"
+      },
+      "gratis": false,
+      "precio": "110 € el campus completo; 25 € por día suelto",
+      "entradasUrl": "https://www.vibepro.es/campus-futbol-navidad",
+      "categoria": "deporte",
+      "resumen": "Jornada del 29 de diciembre de 2026 del Campus de Navidad de ViBe PRO en El Cañaveral, en el Campo Municipal de Fútbol El Cañaveral (calle de la Igualdad, 41). El campus se reparte en cinco jornadas: 23, 28, 29 y 30 de diciembre de 2026 y 4 de enero de 2027. Horario de 09:00 a 14:00, con acogida desde las 08:30 sin coste adicional. Desde 4 años, de cualquier club o sin club y sin necesidad de pertenecer a la Escuela de Fútbol ViBe El Cañaveral. Precio: 110 € el campus completo y 25 € por día suelto; 99 € para jugadores de la Escuela de Fútbol ViBe El Cañaveral y un 5 % adicional para hermanos desde el segundo, acumulable. Cupo de 40 plazas. Incluye una hora de inglés sin coste adicional ese día. Inscripción en línea con pago al completarla. La organización no ha publicado aún la lista de material ni las condiciones de cancelación, y no ha anunciado servicio de comida.",
+      "fichasRelacionadas": [],
+      "fiestaSlug": null,
+      "fuentes": [
+        {
+          "nombre": "ViBe PRO: Campus Navidad 2026 (consultada el 17 dic 2026)",
+          "url": "https://www.vibepro.es/campus-futbol-navidad",
+          "tipo": "web"
+        }
+      ],
+      "verificadoEn": "2026-12-17"
+    },
+    {
+      "id": "campus-navidad-vibe-pro-canaveral-30-dic-2026",
+      "nombre": "Campus de Navidad de ViBe PRO en El Cañaveral (30 de diciembre)",
+      "estado": "confirmado",
+      "inicio": "2026-12-30T09:00:00+01:00",
+      "fin": "2026-12-30T14:00:00+01:00",
+      "sinHora": false,
+      "lugar": {
+        "nombre": "Campo Municipal de Fútbol El Cañaveral",
+        "direccion": "Calle de la Igualdad, 41, 28052 Madrid",
+        "zona": "el-canaveral"
+      },
+      "organizador": {
+        "nombre": "ViBe PRO (C.D. ViBe Cañaveral)",
+        "url": "https://www.vibepro.es/campus-futbol-navidad"
+      },
+      "gratis": false,
+      "precio": "110 € el campus completo; 25 € por día suelto",
+      "entradasUrl": "https://www.vibepro.es/campus-futbol-navidad",
+      "categoria": "deporte",
+      "resumen": "Jornada del 30 de diciembre de 2026 del Campus de Navidad de ViBe PRO en El Cañaveral, en el Campo Municipal de Fútbol El Cañaveral (calle de la Igualdad, 41). El campus se reparte en cinco jornadas: 23, 28, 29 y 30 de diciembre de 2026 y 4 de enero de 2027. Horario de 09:00 a 14:00, con acogida desde las 08:30 sin coste adicional. Desde 4 años, de cualquier club o sin club y sin necesidad de pertenecer a la Escuela de Fútbol ViBe El Cañaveral. Precio: 110 € el campus completo y 25 € por día suelto; 99 € para jugadores de la Escuela de Fútbol ViBe El Cañaveral y un 5 % adicional para hermanos desde el segundo, acumulable. Cupo de 40 plazas. Incluye una hora de inglés sin coste adicional ese día. Inscripción en línea con pago al completarla. La organización no ha publicado aún la lista de material ni las condiciones de cancelación, y no ha anunciado servicio de comida.",
+      "fichasRelacionadas": [],
+      "fiestaSlug": null,
+      "fuentes": [
+        {
+          "nombre": "ViBe PRO: Campus Navidad 2026 (consultada el 17 dic 2026)",
+          "url": "https://www.vibepro.es/campus-futbol-navidad",
+          "tipo": "web"
+        }
+      ],
+      "verificadoEn": "2026-12-17"
+    },
+    {
+      "id": "campus-navidad-vibe-pro-canaveral-4-ene-2027",
+      "nombre": "Campus de Navidad de ViBe PRO en El Cañaveral (4 de enero)",
+      "estado": "confirmado",
+      "inicio": "2027-01-04T09:00:00+01:00",
+      "fin": "2027-01-04T14:00:00+01:00",
+      "sinHora": false,
+      "lugar": {
+        "nombre": "Campo Municipal de Fútbol El Cañaveral",
+        "direccion": "Calle de la Igualdad, 41, 28052 Madrid",
+        "zona": "el-canaveral"
+      },
+      "organizador": {
+        "nombre": "ViBe PRO (C.D. ViBe Cañaveral)",
+        "url": "https://www.vibepro.es/campus-futbol-navidad"
+      },
+      "gratis": false,
+      "precio": "110 € el campus completo; 25 € por día suelto",
+      "entradasUrl": "https://www.vibepro.es/campus-futbol-navidad",
+      "categoria": "deporte",
+      "resumen": "Jornada del 4 de enero de 2027 del Campus de Navidad de ViBe PRO en El Cañaveral, en el Campo Municipal de Fútbol El Cañaveral (calle de la Igualdad, 41). El campus se reparte en cinco jornadas: 23, 28, 29 y 30 de diciembre de 2026 y 4 de enero de 2027. Horario de 09:00 a 14:00, con acogida desde las 08:30 sin coste adicional. Desde 4 años, de cualquier club o sin club y sin necesidad de pertenecer a la Escuela de Fútbol ViBe El Cañaveral. Precio: 110 € el campus completo y 25 € por día suelto; 99 € para jugadores de la Escuela de Fútbol ViBe El Cañaveral y un 5 % adicional para hermanos desde el segundo, acumulable. Cupo de 40 plazas. Ese día no hay inglés. Inscripción en línea con pago al completarla. La organización no ha publicado aún la lista de material ni las condiciones de cancelación, y no ha anunciado servicio de comida.",
+      "fichasRelacionadas": [],
+      "fiestaSlug": null,
+      "fuentes": [
+        {
+          "nombre": "ViBe PRO: Campus Navidad 2026 (consultada el 17 dic 2026)",
+          "url": "https://www.vibepro.es/campus-futbol-navidad",
+          "tipo": "web"
+        }
+      ],
+      "verificadoEn": "2026-12-17"
+    },
+    {
+      "id": "papa-noel-ciudad-navidad-canaveral-23-dic-2026",
+      "nombre": "Papá Noel en la Ciudad de la Navidad de El Cañaveral",
       "estado": "confirmado",
       "inicio": "2026-12-23T18:00:00+01:00",
+      "fin": "2026-12-23T20:00:00+01:00",
+      "sinHora": false,
+      "lugar": {
+        "nombre": "Ciudad de la Navidad de El Cañaveral",
+        "direccion": "Avenida de Miguel Delibes, entre las calles de la Ilusión y de la Simpatía, El Cañaveral, Vicálvaro, Madrid",
+        "zona": "el-canaveral"
+      },
+      "organizador": {
+        "nombre": "Ciudad de la Navidad (Vicálvaro y El Cañaveral)",
+        "url": "https://www.instagram.com/p/Dg0y3YkBxK9/"
+      },
+      "gratis": false,
+      "precio": null,
+      "entradasUrl": null,
+      "categoria": "ocio",
+      "resumen": "Papá Noel visita la Ciudad de la Navidad de El Cañaveral el miércoles 23 de diciembre de 2026, de 18:00 a 20:00. La Ciudad de la Navidad del distrito tiene dos ubicaciones: el Recinto Ferial de Vicálvaro y la avenida de Miguel Delibes, entre las calles de la Ilusión y de la Simpatía, en El Cañaveral. La fuente no indica el precio.",
+      "fichasRelacionadas": [],
+      "fiestaSlug": null,
+      "fuentes": [
+        {
+          "nombre": "Ciudad de la Navidad (Instagram, 11 dic 2026) — programa de actividades",
+          "url": "https://www.instagram.com/p/Dg0y3YkBxK9/",
+          "tipo": "red-social"
+        }
+      ],
+      "verificadoEn": "2026-12-17"
+    },
+    {
+      "id": "paje-real-ciudad-navidad-canaveral-2-ene-2027",
+      "nombre": "Paje Real en la Ciudad de la Navidad de El Cañaveral",
+      "estado": "confirmado",
+      "inicio": "2027-01-02T18:00:00+01:00",
+      "fin": "2027-01-02T20:00:00+01:00",
+      "sinHora": false,
+      "lugar": {
+        "nombre": "Ciudad de la Navidad de El Cañaveral",
+        "direccion": "Avenida de Miguel Delibes, entre las calles de la Ilusión y de la Simpatía, El Cañaveral, Vicálvaro, Madrid",
+        "zona": "el-canaveral"
+      },
+      "organizador": {
+        "nombre": "Ciudad de la Navidad (Vicálvaro y El Cañaveral)",
+        "url": "https://www.instagram.com/p/Dg0y3YkBxK9/"
+      },
+      "gratis": false,
+      "precio": null,
+      "entradasUrl": null,
+      "categoria": "ocio",
+      "resumen": "El Paje Real estará el sábado 2 de enero de 2027, de 18:00 a 20:00, en la Ciudad de la Navidad de El Cañaveral para recoger las cartas de los más pequeños. La Ciudad de la Navidad del distrito tiene dos ubicaciones: el Recinto Ferial de Vicálvaro y la avenida de Miguel Delibes, entre las calles de la Ilusión y de la Simpatía, en El Cañaveral. La fuente no indica el precio.",
+      "fichasRelacionadas": [],
+      "fiestaSlug": null,
+      "fuentes": [
+        {
+          "nombre": "Ciudad de la Navidad (Instagram, 11 dic 2026) — programa de actividades",
+          "url": "https://www.instagram.com/p/Dg0y3YkBxK9/",
+          "tipo": "red-social"
+        }
+      ],
+      "verificadoEn": "2026-12-17"
+    },
+    {
+      "id": "paje-real-ciudad-navidad-canaveral-3-ene-2027",
+      "nombre": "Paje Real en la Ciudad de la Navidad de El Cañaveral",
+      "estado": "confirmado",
+      "inicio": "2027-01-03T18:00:00+01:00",
       "fin": "2027-01-03T20:00:00+01:00",
       "sinHora": false,
       "lugar": {
@@ -84,7 +276,7 @@
       "precio": null,
       "entradasUrl": null,
       "categoria": "ocio",
-      "resumen": "Papá Noel visita la Ciudad de la Navidad de El Cañaveral el miércoles 23 de diciembre de 2026, de 18:00 a 20:00. El Paje Real recoge las cartas de los más pequeños el sábado 2 y el domingo 3 de enero de 2027, también de 18:00 a 20:00. La Ciudad de la Navidad del distrito tiene dos ubicaciones: el Recinto Ferial de Vicálvaro y la avenida de Miguel Delibes, entre las calles de la Ilusión y de la Simpatía, en El Cañaveral. La fuente no indica el precio.",
+      "resumen": "El Paje Real estará el domingo 3 de enero de 2027, de 18:00 a 20:00, en la Ciudad de la Navidad de El Cañaveral para recoger las cartas de los más pequeños. La Ciudad de la Navidad del distrito tiene dos ubicaciones: el Recinto Ferial de Vicálvaro y la avenida de Miguel Delibes, entre las calles de la Ilusión y de la Simpatía, en El Cañaveral. La fuente no indica el precio.",
       "fichasRelacionadas": [],
       "fiestaSlug": null,
       "fuentes": [
