@@ -2,6 +2,7 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
 import escapadasData from "@/data/escapadas.json";
 
 const data = escapadasData as any;
@@ -28,6 +29,8 @@ const regiones = data.regiones.map((r: any) => ({
           cómo llegar y filtros para encontrar tu plan (con niños, con perro, gratis o para refrescarte).
         </p>
       </header>
+
+      <ClautiaSlot hueco="listado" content="pagina-escapadas" />
 
       <div class="grid sm:grid-cols-2 gap-6">
         {regiones.map((r: any) => (

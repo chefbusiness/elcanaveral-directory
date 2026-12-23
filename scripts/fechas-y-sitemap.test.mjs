@@ -4,6 +4,7 @@ import test from "node:test";
 import { fechaIsoValida, fechaLastmodFicha, masReciente, textoDatosRevisados } from "../src/lib/fechas-ficha.mjs";
 import { hrefVolverFicha } from "../src/lib/gracias-ficha.mjs";
 import {
+  GIT_LOG_SIN_MARCADOS,
   createLastmodLookup,
   indexarPaginas,
   normalizarRuta,
@@ -156,7 +157,7 @@ test("aperturas y agenda usan la fecha del dato, no el día del build", () => {
 
 test("el sitemap real usa la fecha git, no el día del build", () => {
   const dia = (archivo) =>
-    execFileSync("git", ["log", "-1", "--format=%cI", "--", archivo], { encoding: "utf8" }).trim().slice(0, 10);
+    execFileSync("git", ["log", "-1", ...GIT_LOG_SIN_MARCADOS, "--format=%cI", "--", archivo], { encoding: "utf8" }).trim().slice(0, 10);
   const lookup = createLastmodLookup();
   assert.equal(lookup("https://www.elcanaveral.info/transporte/"), dia("src/pages/transporte.astro"));
   const ficha = lookup("https://www.elcanaveral.info/supermercados/mercadona-coslada/");

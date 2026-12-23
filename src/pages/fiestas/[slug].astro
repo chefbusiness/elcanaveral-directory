@@ -4,6 +4,7 @@ import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
 import fiestasData from "@/data/fiestas.json";
 import { textoFechaLarga } from "@/lib/novedades.mjs";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
 
 export function getStaticPaths() {
   return (fiestasData as any[]).map((f) => ({ params: { slug: f.slug }, props: f }));
@@ -11,6 +12,7 @@ export function getStaticPaths() {
 
 const f = Astro.props as any;
 const base = "https://www.elcanaveral.info";
+const clautiaContent = `pagina-fiestas-${f.slug}`;
 const breadcrumbSchema = {
   "@context": "https://schema.org",
   "@type": "BreadcrumbList",
@@ -48,9 +50,12 @@ const breadcrumbSchema = {
         </div>
         {f.edicion && <p class="text-sm text-accent-600 font-semibold mt-3">{f.edicion}</p>}
         <p class="text-gray-600 leading-relaxed mt-4 text-lg">{f.resumen}</p>
+        {/* Un solo banner por página, tras el resumen. */}
+        <ClautiaSlot hueco="intro" content={clautiaContent} />
       </header>
 
       {f.bloques && f.bloques.map((b: any) => (
+        <>
         <section class="mb-6 bg-white rounded-xl border border-warm-200 p-5">
           <h2 class="text-lg font-bold text-brand-900 mb-2">{b.titulo}</h2>
           {b.texto && <p class="text-gray-700 leading-relaxed text-sm sm:text-base">{b.texto}</p>}
@@ -64,6 +69,7 @@ const breadcrumbSchema = {
             </ul>
           )}
         </section>
+        </>
       ))}
 
       {f.oficial && (

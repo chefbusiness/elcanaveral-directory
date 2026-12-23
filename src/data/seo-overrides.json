@@ -391,8 +391,8 @@
       "description": "Gimnasio completo abierto las 24 horas con acceso por huella: musculación, cardio y clases. {{nota:dreamfit-valdebernardo}} de 5 con {{reseñas:dreamfit-valdebernardo}} reseñas. Cerca de El Cañaveral (calle de los Pinillas, 1)."
     },
     "estanco-el-canaveral": {
-      "title": "Estanco El Cañaveral — Tabaco, lotería y prensa en Blas de Lezo",
-      "description": "El estanco del barrio en la avenida de Blas de Lezo, 74: tabaco y timbre del Estado, lotería, recargas y prensa. {{nota:estanco-el-canaveral}} de 5 con {{reseñas:estanco-el-canaveral}} reseñas. Horario: {{horario:estanco-el-canaveral}}."
+      "title": "Estanco El Cañaveral: lotería, timbre, recargas y prensa",
+      "description": "Estanco El Cañaveral, en la avenida de Blas de Lezo, 74 (28052). Teléfono 910 11 49 56. Servicios: timbre del Estado, lotería, recargas y prensa."
     },
     "mi-alcampo": {
       "title": "Mi Alcampo El Cañaveral — Supermercado en calle Anna Frank",
@@ -426,6 +426,14 @@
       "title": "Burger King El Cañaveral (Madrid) — Miguel Delibes, 55",
       "h1": "Burger King El Cañaveral (Madrid)",
       "description": "Burger King en El Cañaveral (Madrid), Miguel Delibes, 55. Abre {{horario:burger-king-canaveral}}, con Whopper, Auto-King y entrega a domicilio."
+    },
+    "churreria-canaveral": {
+      "title": "Churrería Cañaveral: opiniones y dirección en Vicálvaro",
+      "description": "Churrería Cañaveral, en la calle de la Casa de Tilly, 12 (Vicálvaro), teléfono 722 36 26 15."
+    },
+    "telelavo-canaveral": {
+      "title": "Telelavo El Cañaveral: lavandería y tintorería a domicilio",
+      "description": "Lavandería y tintorería con recogida y entrega a domicilio, calle Anna Frank, 8, local 2; 4,9/5 en Google Maps; L-V 10-14 y 17-20, sábados 10h30-14."
     }
   }
 }

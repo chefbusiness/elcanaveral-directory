@@ -6,9 +6,13 @@ import NegocioCard from "@/components/NegocioCard.astro";
 import SearchBar from "@/components/SearchBar.astro";
 import ZonaFilter from "@/components/ZonaFilter.astro";
 import FiltrosServicios from "@/components/FiltrosServicios.astro";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
+import { esPlanPago } from "@/lib/planes.mjs";
 import { loadNegocios, loadCategorias, loadZonas } from "@/lib/directory";
 
 const negocios = loadNegocios();
+// Clautia: tras la cabecera y el buscador; si el listado abre con una ficha de pago, al final.
+const clautiaAlFinal = esPlanPago(negocios[0]);
 const categorias = loadCategorias();
 const zonas = loadZonas();
 ---
@@ -23,6 +27,7 @@ const zonas = loadZonas();
     <div class="max-w-6xl mx-auto">
       <h1 class="text-3xl font-bold mb-6">Directorio de negocios</h1>
       <SearchBar />
+      {!clautiaAlFinal && <ClautiaSlot hueco="listado" content="pagina-directorio" />}
     </div>
   </section>
 
@@ -57,6 +62,11 @@ const zonas = loadZonas();
         <NegocioCard negocio={negocio} />
       ))}
     </div>
+    {clautiaAlFinal && (
+      <div class="max-w-6xl mx-auto">
+        <ClautiaSlot hueco="listado" content="pagina-directorio" />
+      </div>
+    )}
   </section>
 
   <Footer />

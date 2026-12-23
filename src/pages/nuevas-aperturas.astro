@@ -2,6 +2,7 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
 import ReclamarFicha from "@/components/ReclamarFicha.astro";
 import FormularioSugerencia from "@/components/FormularioSugerencia.astro";
 import aperturasData from "@/data/aperturas.json";
@@ -111,6 +112,8 @@ const breadcrumbSchema = {
           confirmada, no la inventamos.
         </p>
       </header>
+
+      <ClautiaSlot hueco="listado" content="pagina-nuevas-aperturas" />
 
       <section class="mb-10">
         <h2 class="text-2xl font-bold text-brand-900 mb-4">Ya abiertas</h2>

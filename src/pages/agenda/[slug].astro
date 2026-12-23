@@ -6,6 +6,7 @@ import agendaData from "@/data/agenda.json";
 import type { AgendaFile, EstadoAgenda, EventoAgenda } from "@/lib/novedades.mjs";
 import { loadNegocios } from "@/lib/directory";
 import { enlaceCtaLocalseoads } from "@/lib/localseoads";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
 import {
   admiteSchemaEvento,
   fechaSchema,
@@ -117,6 +118,8 @@ const breadcrumbSchema = {
       </header>
 
       <p class="text-gray-700 leading-relaxed text-lg">{evento.resumen}</p>
+      {/* Un solo banner por página, tras el primer párrafo. */}
+      <ClautiaSlot hueco="intro" content={`pagina-agenda-${evento.id}`} />
 
       <dl class="mt-6 bg-white rounded-xl border border-warm-200 divide-y divide-warm-100">
         <div class="p-4">

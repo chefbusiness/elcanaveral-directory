@@ -2,6 +2,7 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
 import guiasData from "@/data/guias.json";
 import { guiaEducacionInfantil } from "@/lib/guia-educacion.mjs";
 import { textoFechaLarga } from "@/lib/novedades.mjs";
@@ -62,6 +63,8 @@ const itemListSchema = {
           Listas cortas. Cada sitio lleva una fuente que se puede abrir y el día en que la contrastamos.
         </p>
       </header>
+
+      <ClautiaSlot hueco="listado" content="pagina-guias" />
       <ul class="space-y-4">
         {guias.map((guia) => (
           <li class="bg-white rounded-xl border border-warm-200 p-5">

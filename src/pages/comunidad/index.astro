@@ -2,6 +2,7 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
 import comunidadData from "@/data/comunidad.json";
 
 const { intro, platforms, types, accounts } = comunidadData as any;
@@ -81,6 +82,8 @@ function ctaLabel(platform: string, type: string) {
       <p class="text-base sm:text-lg text-gray-600 max-w-3xl mx-auto mb-8">
         {intro.description}
       </p>
+      {/* Un solo banner por página, tras el primer párrafo. */}
+      <ClautiaSlot hueco="intro" content="pagina-comunidad" />
 
       <!-- Stats -->
       <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl mx-auto">

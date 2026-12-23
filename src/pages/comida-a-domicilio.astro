@@ -2,6 +2,7 @@
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import Header from "@/components/Header.astro";
 import Footer from "@/components/Footer.astro";
+import ClautiaSlot from "@/components/ClautiaSlot.astro";
 import { loadNegocios } from "@/lib/directory";
 
 // Restaurantes del directorio que reparten a domicilio (dato real de Google),
@@ -92,6 +93,8 @@ const breadcrumbSchema = { "@context": "https://schema.org", "@type": "Breadcrum
           abajo te contamos con qué apps pedir.
         </p>
       </header>
+
+      <ClautiaSlot hueco="listado" content="pagina-comida-a-domicilio" />
 
       <!-- Metodología -->
       <div class="bg-brand-50 border border-brand-100 rounded-xl p-4 mb-10 text-sm text-gray-600">
