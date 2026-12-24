@@ -1,6 +1,149 @@
 {
   "items": [
     {
+      "id": "taller-farolillos-invierno-fuente-san-pedro-26-dic-2026",
+      "nombre": "Taller infantil «Farolillos de invierno»",
+      "estado": "confirmado",
+      "inicio": "2026-12-26T10:30:00+01:00",
+      "fin": "2026-12-26T13:00:00+01:00",
+      "sinHora": false,
+      "lugar": {
+        "nombre": "Centro Cultural Fuente de San Pedro-Valderrivas",
+        "direccion": "Calle Titanio, 5, Vicálvaro, Madrid",
+        "zona": "vicalvaro"
+      },
+      "organizador": {
+        "nombre": "Junta Municipal de Distrito de Vicálvaro",
+        "url": "https://x.com/jmdvicalvaro"
+      },
+      "gratis": true,
+      "precio": null,
+      "entradasUrl": null,
+      "categoria": "cultura",
+      "resumen": "Taller infantil para hacer farolillos de cartulina con ventanas de papel translúcido e iluminación LED, el sábado 26 de diciembre de 2026, en dos turnos: de 10:30 a 12:00 y de 12:00 a 13:00. Se ha trasladado temporalmente al Centro Cultural Fuente de San Pedro-Valderrivas (calle Titanio, 5). Gratuito, para niños de 5 a 12 años. Inscripción presencial o por teléfono hasta completar aforo; la nota del distrito facilita el 913 016 460. Los horarios son los de la nota del 23 de diciembre; la programación municipal de diciembre situaba el final del segundo turno a las 13:30.",
+      "fichasRelacionadas": [],
+      "fiestaSlug": null,
+      "fuentes": [
+        {
+          "nombre": "Diario de Vicálvaro, Ayuntamiento de Madrid (23 dic 2026): talleres creativos, teatro y música para la Navidad en Vicálvaro (25-27 de diciembre)",
+          "url": "https://diario.madrid.es/vicalvaro/2026/12/23/talleres-creativos-teatro-y-musica-para-disfrutar-de-la-navidad-en-vicalvaro-25-27-de-diciembre/",
+          "tipo": "web"
+        },
+        {
+          "nombre": "Ayuntamiento de Madrid: programación cultural de Vicálvaro, diciembre de 2026 (talleres infantiles gratuitos)",
+          "url": "https://www.madrid.es/UnidadWeb/UGBBDD/Actividades/Distritos/Vicalvaro/ficheros/Prog_dic_vicalvaro.pdf",
+          "tipo": "institucional"
+        }
+      ],
+      "verificadoEn": "2026-12-24"
+    },
+    {
+      "id": "taller-pueblo-nevado-miniatura-fuente-san-pedro-27-dic-2026",
+      "nombre": "Taller infantil «Pueblo nevado en miniatura»",
+      "estado": "confirmado",
+      "inicio": "2026-12-27T10:30:00+01:00",
+      "fin": "2026-12-27T13:00:00+01:00",
+      "sinHora": false,
+      "lugar": {
+        "nombre": "Centro Cultural Fuente de San Pedro-Valderrivas",
+        "direccion": "Calle Titanio, 5, Vicálvaro, Madrid",
+        "zona": "vicalvaro"
+      },
+      "organizador": {
+        "nombre": "Junta Municipal de Distrito de Vicálvaro",
+        "url": "https://x.com/jmdvicalvaro"
+      },
+      "gratis": true,
+      "precio": null,
+      "entradasUrl": null,
+      "categoria": "cultura",
+      "resumen": "Taller infantil para construir entre todos la maqueta de un pueblo nevado, con casas, calles y una plaza, el domingo 27 de diciembre de 2026, en dos turnos: de 10:30 a 12:00 y de 12:00 a 13:00. Se ha trasladado temporalmente al Centro Cultural Fuente de San Pedro-Valderrivas (calle Titanio, 5). Gratuito, para niños de 5 a 12 años. Inscripción presencial o por teléfono hasta completar aforo; la nota del distrito facilita el 917 753 140. Los horarios son los de la nota del 23 de diciembre; la programación municipal de diciembre situaba el final del segundo turno a las 13:30.",
+      "fichasRelacionadas": [],
+      "fiestaSlug": null,
+      "fuentes": [
+        {
+          "nombre": "Diario de Vicálvaro, Ayuntamiento de Madrid (23 dic 2026): talleres creativos, teatro y música para la Navidad en Vicálvaro (25-27 de diciembre)",
+          "url": "https://diario.madrid.es/vicalvaro/2026/12/23/talleres-creativos-teatro-y-musica-para-disfrutar-de-la-navidad-en-vicalvaro-25-27-de-diciembre/",
+          "tipo": "web"
+        },
+        {
+          "nombre": "Ayuntamiento de Madrid: programación cultural de Vicálvaro, diciembre de 2026 (talleres infantiles gratuitos)",
+          "url": "https://www.madrid.es/UnidadWeb/UGBBDD/Actividades/Distritos/Vicalvaro/ficheros/Prog_dic_vicalvaro.pdf",
+          "tipo": "institucional"
+        }
+      ],
+      "verificadoEn": "2026-12-24"
+    },
+    {
+      "id": "torneo-ajedrez-navidad-vicalvaro-27-dic-2026",
+      "nombre": "Torneo de Ajedrez de Navidad de Vicálvaro",
+      "estado": "confirmado",
+      "inicio": "2026-12-27T10:00:00+01:00",
+      "fin": "2026-12-27T10:00:00+01:00",
+      "sinHora": false,
+      "lugar": {
+        "nombre": "Centro Deportivo Municipal Faustina Valladolid",
+        "direccion": "Calle Ladera de los Almendros, 2, 28032 Madrid (Vicálvaro)",
+        "zona": "vicalvaro"
+      },
+      "organizador": {
+        "nombre": "Junta Municipal de Distrito de Vicálvaro",
+        "url": "https://x.com/jmdvicalvaro"
+      },
+      "gratis": true,
+      "precio": null,
+      "entradasUrl": null,
+      "categoria": "deporte",
+      "resumen": "Torneo de Ajedrez de Navidad de Vicálvaro, el domingo 27 de diciembre de 2026 a las 10:00, en el CDM Faustina Valladolid (calle Ladera de los Almendros, 2). La inscripción es gratuita. Lo anuncia la Junta Municipal de Distrito de Vicálvaro, con la colaboración del Club de Ajedrez Valdebernardo según el cartel. La publicación no indica la hora de fin, las categorías ni cómo inscribirse.",
+      "fichasRelacionadas": [],
+      "fiestaSlug": null,
+      "fuentes": [
+        {
+          "nombre": "Junta Municipal de Distrito de Vicálvaro (X, 17 dic 2026): Torneo de Ajedrez de Navidad",
+          "url": "https://x.com/jmdvicalvaro/status/2133472265769468176",
+          "tipo": "red-social"
+        }
+      ],
+      "verificadoEn": "2026-12-24"
+    },
+    {
+      "id": "exposicion-iguales-ante-la-camara-fuente-san-pedro-2026-2027",
+      "nombre": "Exposición «Iguales ante la cámara», del Museo Tiflológico de la ONCE",
+      "estado": "confirmado",
+      "inicio": "2026-12-15T00:00:00+01:00",
+      "fin": "2027-01-17T00:00:00+01:00",
+      "sinHora": true,
+      "lugar": {
+        "nombre": "Centro Cultural Fuente de San Pedro-Valderrivas",
+        "direccion": "Calle Titanio, 5, Vicálvaro, Madrid",
+        "zona": "vicalvaro"
+      },
+      "organizador": {
+        "nombre": "Ayuntamiento de Madrid (Centro Cultural Fuente de San Pedro-Valderrivas)",
+        "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Actualidad/Actividades-y-eventos/Exposicion-Iguales-ante-la-camara/?vgnextfmt=default&vgnextoid=c6706d40db3f1a10VgnVCM100000891ecb1aRCRD&vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD"
+      },
+      "gratis": true,
+      "precio": null,
+      "entradasUrl": null,
+      "categoria": "cultura",
+      "resumen": "Exposición con una selección de fotografías de la colección permanente del Museo Tiflológico de la ONCE, realizadas por personas con discapacidad visual grave afiliadas a la organización. Del martes 15 de diciembre de 2026 al domingo 17 de enero de 2027, en el Centro Cultural Fuente de San Pedro-Valderrivas (calle Titanio, 5). Entrada gratuita. Las fuentes no indican el horario de visita.",
+      "fichasRelacionadas": [],
+      "fiestaSlug": null,
+      "fuentes": [
+        {
+          "nombre": "Ayuntamiento de Madrid: Exposición «Iguales ante la cámara» (Centro Cultural Fuente de San Pedro-Valderrivas)",
+          "url": "https://www.madrid.es/portales/munimadrid/es/Inicio/Actualidad/Actividades-y-eventos/Exposicion-Iguales-ante-la-camara/?vgnextfmt=default&vgnextoid=c6706d40db3f1a10VgnVCM100000891ecb1aRCRD&vgnextchannel=ca9671ee4a9eb410VgnVCM100000171f5a0aRCRD",
+          "tipo": "institucional"
+        },
+        {
+          "nombre": "Diario de Vicálvaro, Ayuntamiento de Madrid (23 dic 2026): talleres creativos, teatro y música para la Navidad en Vicálvaro (25-27 de diciembre)",
+          "url": "https://diario.madrid.es/vicalvaro/2026/12/23/talleres-creativos-teatro-y-musica-para-disfrutar-de-la-navidad-en-vicalvaro-25-27-de-diciembre/",
+          "tipo": "web"
+        }
+      ],
+      "verificadoEn": "2026-12-24"
+    },
+    {
       "id": "cuentacuentos-navidad-ciudad-navidad-canaveral-19-dic-2026",
       "nombre": "Cuentacuentos en la Ciudad de la Navidad de El Cañaveral",
       "estado": "confirmado",
