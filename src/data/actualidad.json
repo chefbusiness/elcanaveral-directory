@@ -182,7 +182,7 @@
         "Inversión: 31,16 millones de euros. Será el séptimo intercambiador de la red regional.",
         "Edificio de tres plantas y más de 5.000 metros cuadrados, con 13 dársenas en superficie: 11 de subida (5 para autobuses urbanos de EMT en la zona norte y 6 para interurbanos en la zona sur) y 2 de bajada. Tendrá también parada de taxi y 326 plazas de aparcamiento para bicicletas.",
         "Estado de las obras a 21 de diciembre de 2026: la estructura metálica y los forjados están al 70 % de ejecución, con 14 de los 18 pórticos completados.",
-        "Línea de EMT El Cañaveral–Conde de Casal: anunciada en 2020 y vinculada a la puesta en marcha del intercambiador, sigue sin fecha anunciada."
+        "Línea de EMT El Cañaveral–Conde de Casal: se anunció por primera vez en noviembre de 2020 y en noviembre de 2025 el alcalde la vinculó al final de las obras del intercambiador. Sigue sin fecha."
       ],
       "secciones": [
         {
@@ -209,7 +209,7 @@
         {
           "h2": "Qué significa para El Cañaveral",
           "parrafos": [
-            "Conde de Casal es una pieza clave para los desplazamientos del sureste hacia el centro de Madrid, y para El Cañaveral tiene un interés añadido. En 2020 se anunció un servicio directo de EMT entre el barrio y Conde de Casal, vinculado a la puesta en marcha del intercambiador.",
+            "Conde de Casal es una pieza clave para los desplazamientos del sureste hacia el centro de Madrid, y para El Cañaveral tiene un interés añadido. En noviembre de 2020, la Comunidad de Madrid anunció una línea exprés de EMT entre el barrio y Conde de Casal, prevista entonces para comienzos de 2021. En noviembre de 2025, el alcalde, José Luis Martínez-Almeida, dijo que una nueva línea de EMT entre los dos puntos se pondrá en marcha cuando acaben las obras del intercambiador.",
             "El anuncio del 21 de diciembre no fija una fecha para esa línea, que sigue sin calendario anunciado. Tampoco se han comunicado su número, su recorrido ni su frecuencia definitiva."
           ]
         }
@@ -222,6 +222,14 @@
         {
           "name": "Comunidad de Madrid (21 dic 2026): recuperará a finales de marzo el servicio de autobuses interurbanos en Conde de Casal",
           "url": "https://www.comunidad.madrid/noticias/2026/12/21/comunidad-madrid-recuperara-finales-marzo-servicio-autobuses-interurbanos-conde-casal"
+        },
+        {
+          "name": "Madrid365 (21 nov 2025): una nueva línea de EMT conectará El Cañaveral con Conde de Casal",
+          "url": "https://madrid365.es/servicios/una-nueva-linea-de-emt-conectara-el-canaveral-con-conde-de-casal-20251121-0700/"
+        },
+        {
+          "name": "Qué! Madrid (17 nov 2020): El Cañaveral tendrá conexión directa con Conde de Casal a través de una línea exprés de autobús",
+          "url": "https://www.que.madrid/2020/11/17/canaveral-conde-casal-linea-expres-autobus-52369/"
         },
         {
           "name": "El Cañaveral Noticias (actualización del 22 dic 2026): la línea de EMT entre El Cañaveral y Conde de Casal",
