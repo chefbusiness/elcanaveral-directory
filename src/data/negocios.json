@@ -5220,7 +5220,6 @@
     "categoryName": "Automoción",
     "zona": "san-fernando-de-henares",
     "zonaName": "San Fernando de Henares",
-    "website": "https://www.inyeauto.es/",
     "tags": [
       "taller",
       "inyección",
@@ -5243,14 +5242,14 @@
       "Garantía en todas las reparaciones"
     ],
     "horario": "L-V 09:00-14:00,16:00-20:00, S-D Cerrado",
-    "address": "Calle de la Carpintería, 10, 28830 San Fernando de Henares, Madrid",
+    "address": "Calle de Federico García Lorca, 5, 28830 San Fernando de Henares, Madrid",
     "phone": "+34 916 71 78 33",
     "image": "/images/negocios/inyeauto-san-fernando.webp",
     "images": [
       "/images/negocios/inyeauto-san-fernando.webp"
     ],
     "rating": 4.3,
-    "numReviews": 49,
+    "numReviews": 51,
     "placeId": "ChIJZapkAAgxQg0RY4Q4fT6G_9Q",
     "googleCategory": "Taller de automóviles",
     "lat": 40.4208509,
@@ -5284,6 +5283,24 @@
       {
         "dia": "domingo",
         "horas": "Cerrado"
+      }
+    ],
+    "verificadoEn": "2026-12-25",
+    "fuentes": [
+      {
+        "nombre": "Perfil de Google Maps (dirección y reseñas a 25 de diciembre de 2026)",
+        "url": "https://www.google.com/maps/search/?api=1&query=Inyeauto&query_place_id=ChIJZapkAAgxQg0RY4Q4fT6G_9Q",
+        "tipo": "web"
+      },
+      {
+        "nombre": "Iberinform: Servicio Integral del Automóvil Inyeauto SL (domicilio en Calle Federico García Lorca, 5)",
+        "url": "https://www.iberinform.es/empresa/7197328/servicio-integral-del-automovil-inyeauto",
+        "tipo": "web"
+      },
+      {
+        "nombre": "Cylex: Servicio Integral del Automóvil Inyeauto, S.L. (dirección y teléfono)",
+        "url": "https://www.cylex.es/san-fernando-de-henares/servicio-integral-del-autom%C3%B3vil-inyeauto--s-l--13464766.html",
+        "tipo": "web"
       }
     ]
   },
