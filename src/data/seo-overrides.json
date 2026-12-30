@@ -450,6 +450,22 @@
     "redpiso-el-canaveral": {
       "title": "Redpiso El Cañaveral — Inmobiliaria en Madrid",
       "description": "Agencia inmobiliaria Redpiso en El Cañaveral: avenida de Miguel Delibes, 30, local 8 (28052 Madrid). Su teléfono de contacto es el 910 94 37 69."
+    },
+    "nutri-pets": {
+      "title": "Nutri-Pets, tienda de mascotas en San Fernando de Henares",
+      "description": "Nutri-Pets, tienda de alimentación y accesorios para mascotas en calle de la Presa, 57, San Fernando de Henares, con una nota de {{nota:nutri-pets}} en {{reseñas:nutri-pets}} reseñas."
+    },
+    "mascotiti-hospital-veterinario-canaveral-urgencias-24h": {
+      "title": "Mascotiti: hospital veterinario 24 h en El Cañaveral",
+      "description": "Mascotiti, hospital veterinario con urgencias 24 horas en avenida de Miguel Delibes, 25, El Cañaveral, con una nota media de {{nota:mascotiti-hospital-veterinario-canaveral-urgencias-24h}} en {{reseñas:mascotiti-hospital-veterinario-canaveral-urgencias-24h}} reseñas."
+    },
+    "canaveral-gala-autoescuela": {
+      "title": "GALA Autoescuela en El Cañaveral: 5 de 5 en Google",
+      "description": "GALA Autoescuela, escuela de conducción en avenida de Miguel Delibes, 74, El Cañaveral, con teléfono 663 97 51 60 y una nota media de {{nota:canaveral-gala-autoescuela}} en {{reseñas:canaveral-gala-autoescuela}} reseñas."
+    },
+    "r-d-estilistas": {
+      "title": "R&D Estilistas, peluquería en Coslada: 4,9 de 5",
+      "description": "R&D Estilistas, peluquería y salón de belleza en calle de Méjico, 19, Coslada, con teléfono 910 86 38 52 y una nota media de {{nota:r-d-estilistas}} en {{reseñas:r-d-estilistas}} reseñas."
     }
   }
 }
