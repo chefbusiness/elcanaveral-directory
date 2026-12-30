@@ -1,6 +1,78 @@
 {
   "posts": [
     {
+      "slug": "cabalgatas-reyes-2027-el-canaveral-vicalvaro-coslada",
+      "title": "Cabalgatas de Reyes 2027 en El Cañaveral, Vicálvaro y Coslada",
+      "date": "2026-12-30",
+      "updated": "2026-12-30",
+      "excerpt": "Fechas, horarios y recorridos de las cabalgatas de Reyes 2027 en El Cañaveral (4 de enero), el casco histórico de Vicálvaro y Coslada (5 de enero).",
+      "image": {
+        "src": "/images/actualidad/cabalgatas-reyes-2027-el-canaveral-vicalvaro-coslada.webp",
+        "alt": "Familias y niños abrigados miran al anochecer una carroza de la Cabalgata de Reyes con luces cálidas en una avenida residencial moderna de Madrid, mientras un Rey Mago saluda.",
+        "width": 864,
+        "height": 1080,
+        "credit": {
+          "note": "Ilustración generada con IA para elcanaveral.info. No es una fotografía del evento."
+        }
+      },
+      "tags": [
+        "Eventos",
+        "Ocio"
+      ],
+      "lead": "Recogemos tres cabalgatas de Reyes de 2027 anunciadas por la prensa local en El Cañaveral y alrededores.",
+      "datosClave": [
+        "El Cañaveral: lunes 4 de enero de 2027, a las 17:30 h.",
+        "Casco histórico de Vicálvaro: martes 5 de enero de 2027, a las 17:30 h.",
+        "Coslada: martes 5 de enero de 2027, desde las 17:30 h."
+      ],
+      "secciones": [
+        {
+          "h2": "El Cañaveral: lunes 4 de enero",
+          "parrafos": [
+            "El lunes 4 de enero, a las 17:30 h, El Cañaveral acoge la cabalgata organizada por la Junta Municipal de Vicálvaro. Según <a href=\"https://nuevosureste.es/cabalgata-reyes-el-canaveral-2027/\">Nuevo Sureste</a>, sale de la avenida Miguel Delibes con las calles Simpatía e Ilusión; sigue por la avenida Blas de Lezo y las calles Cerro del Tesoro, Suertes de la Villa, Alcalde Andrés Madrid Dávila, Luis Ocaña, Victoria Kent y José Escobar y Saliente, y termina de nuevo en Miguel Delibes.",
+            "Según la <a href=\"https://parroquiacanaveral.archimadrid.es/index.php/calendario-de-eventos/?mc_id=207\">parroquia San José María Rubio</a>, la salida y la llegada son en la avenida de Miguel Delibes, entre la calle de la Ilusión y la calle de la Simpatía. En su <a href=\"https://parroquiacanaveral.archimadrid.es/wp-content/uploads/2026/12/recorrido-cabalgata-04-01-2027-rotated.jpg\">plano del recorrido</a>, la parroquia indica que el recorrido mide aproximadamente 4.800 metros."
+          ]
+        },
+        {
+          "h2": "Vicálvaro: martes 5 de enero",
+          "parrafos": [
+            "El martes 5 de enero, a las 17:30 h, según <a href=\"https://nuevosureste.es/cabalgata-reyes-el-canaveral-2027/\">Nuevo Sureste</a>, habrá otra cabalgata en el casco histórico de Vicálvaro, desde el bulevar de Indalecio Prieto hasta el recinto ferial."
+          ]
+        },
+        {
+          "h2": "Coslada: martes 5 de enero",
+          "parrafos": [
+            "Ese día, según el <a href=\"https://www.diariodecoslada.es/la-cabalgata-de-reyes-de-coslada-estrenara-recorrido-el-5-de-enero-con-13-carrozas/\">Diario de Coslada</a>, la Cabalgata de Coslada estrena recorrido con 13 carrozas. La programación municipal empieza a las 17:30 h con la presencia de los Reyes Magos en la plaza de Madrid, en el barrio de la Estación. El desfile parte del entorno de las pistas de tenis de la avenida de la Cañada, donde está previsto hacia las 18:00 h, y continúa por esa avenida, la avenida de Vicálvaro, la calle Honduras y la avenida de la Constitución hasta la Plaza Mayor."
+          ]
+        },
+        {
+          "h2": "",
+          "parrafos": [
+            "Para otras actividades del barrio, consulta <a href=\"/agenda/\">nuestra agenda</a>.",
+            "¿Tienes un negocio en el barrio? Contrata el <a href=\"/planes/\">plan Destacado</a> por 79 €/mes + IVA: incluye etiqueta «Patrocinado», sección de patrocinados en la página de inicio y prioridad sobre las fichas de planes inferiores en los listados de categoría y zona."
+          ]
+        }
+      ],
+      "fuentes": [
+        {
+          "name": "Nuevo Sureste (29 dic 2026): El Cañaveral volverá a tener una Cabalgata de Reyes propia el próximo 4 de enero",
+          "url": "https://nuevosureste.es/cabalgata-reyes-el-canaveral-2027/"
+        },
+        {
+          "name": "Diario de Coslada (29 dic 2026): La Cabalgata de Reyes de Coslada estrenará recorrido el 5 de enero con 13 carrozas",
+          "url": "https://www.diariodecoslada.es/la-cabalgata-de-reyes-de-coslada-estrenara-recorrido-el-5-de-enero-con-13-carrozas/"
+        },
+        {
+          "name": "Parroquia San José María Rubio (24 dic 2026): calendario de eventos",
+          "url": "https://parroquiacanaveral.archimadrid.es/index.php/calendario-de-eventos/?mc_id=207"
+        },
+        {
+          "name": "Parroquia San José María Rubio: plano del recorrido de la cabalgata del 4 de enero de 2027",
+          "url": "https://parroquiacanaveral.archimadrid.es/wp-content/uploads/2026/12/recorrido-cabalgata-04-01-2027-rotated.jpg"
+        }
+      ]
+    },
+    {
       "slug": "residencia-mayores-suertes-de-la-villa-albertia-propuesta-2026",
       "title": "Albertia, propuesta para la residencia de mayores y el centro de día de Suertes de la Villa: la concesión sigue pendiente de adjudicación",
       "date": "2026-12-24",
