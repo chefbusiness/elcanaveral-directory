@@ -16,11 +16,11 @@
         "nombre": "Junta Municipal de Vicálvaro",
         "url": null
       },
-      "gratis": false,
+      "gratis": true,
       "precio": null,
       "entradasUrl": null,
       "categoria": "ocio",
-      "resumen": "La cabalgata, organizada por la Junta Municipal de Vicálvaro, empieza el lunes 4 de enero de 2027 a las 17:30 h. Sale de la avenida de Miguel Delibes, entre la calle de la Ilusión y la calle de la Simpatía; sigue por la avenida Blas de Lezo y las calles Cerro del Tesoro, Suertes de la Villa, Alcalde Andrés Madrid Dávila, Luis Ocaña, Victoria Kent y José Escobar y Saliente, y termina en el mismo punto de la avenida de Miguel Delibes. Según el plano publicado por la parroquia San José María Rubio, el recorrido mide aproximadamente 4.800 metros. Las fuentes no indican la hora de fin.",
+      "resumen": "La cabalgata, organizada por la Junta Municipal de Vicálvaro, empieza el lunes 4 de enero de 2027 a las 17:30 h. Sale de la avenida de Miguel Delibes, entre la calle de la Ilusión y la calle de la Simpatía; sigue por la avenida Blas de Lezo y las calles Cerro del Tesoro, Suertes de la Villa, Alcalde Andrés Madrid Dávila, Luis Ocaña, Victoria Kent y José Escobar y Saliente, y termina en el mismo punto de la avenida de Miguel Delibes. Según el plano publicado por la parroquia San José María Rubio, el recorrido mide aproximadamente 4.800 metros.",
       "fichasRelacionadas": [],
       "fiestaSlug": null,
       "fuentes": [
@@ -54,15 +54,12 @@
         "direccion": "Bulevar de Indalecio Prieto, Vicálvaro, Madrid",
         "zona": "vicalvaro"
       },
-      "organizador": {
-        "nombre": "No indicado en la fuente",
-        "url": null
-      },
-      "gratis": false,
+      "organizador": null,
+      "gratis": true,
       "precio": null,
       "entradasUrl": null,
       "categoria": "ocio",
-      "resumen": "La cabalgata del casco histórico de Vicálvaro empieza el martes 5 de enero de 2027 a las 17:30 h. Parte del bulevar de Indalecio Prieto y continúa por el Camino Viejo de Vicálvaro, la calle Calahorra, el paseo de los Artilleros, la calle San Cipriano, la avenida Gran Vía del Este, la avenida Aurora Boreal y las calles Minerva y Villablanca hasta el recinto ferial. La fuente no indica la hora de fin.",
+      "resumen": "La cabalgata del casco histórico de Vicálvaro empieza el martes 5 de enero de 2027 a las 17:30 h. Parte del bulevar de Indalecio Prieto y continúa por el Camino Viejo de Vicálvaro, la calle Calahorra, el paseo de los Artilleros, la calle San Cipriano, la avenida Gran Vía del Este, la avenida Aurora Boreal y las calles Minerva y Villablanca hasta el recinto ferial.",
       "fichasRelacionadas": [],
       "fiestaSlug": null,
       "fuentes": [
@@ -79,7 +76,7 @@
       "nombre": "Cabalgata de Reyes 2027 en Coslada",
       "estado": "confirmado",
       "inicio": "2027-01-05T17:30:00+01:00",
-      "fin": "2027-01-05T17:30:00+01:00",
+      "fin": "2027-01-05T19:30:00+01:00",
       "sinHora": false,
       "lugar": {
         "nombre": "Plaza de Madrid (primera cita); desfile desde la avenida de la Cañada",
@@ -90,7 +87,7 @@
         "nombre": "Ayuntamiento de Coslada",
         "url": null
       },
-      "gratis": false,
+      "gratis": true,
       "precio": null,
       "entradasUrl": null,
       "categoria": "ocio",
