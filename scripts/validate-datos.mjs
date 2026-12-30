@@ -119,10 +119,13 @@ export function erroresAgenda(datos, indice) {
     } else if (typeof item.lugar.direccion !== "string" || !indice.zonas.has(item.lugar.zona)) {
       errores.push(`${ruta}: lugar.direccion o lugar.zona no válidos`);
     }
-    if (!esObjeto(item.organizador) || typeof item.organizador.nombre !== "string" || !item.organizador.nombre.trim()) {
-      errores.push(`${ruta}: falta organizador.nombre`);
-    } else if (item.organizador.url !== null && !urlHttp(item.organizador.url)) {
-      errores.push(`${ruta}: organizador.url tiene que ser null o http(s)`);
+    // organizador: null si no se conoce; se omite en la página y en los datos estructurados.
+    if (item.organizador !== null) {
+      if (!esObjeto(item.organizador) || typeof item.organizador.nombre !== "string" || !item.organizador.nombre.trim()) {
+        errores.push(`${ruta}: falta organizador.nombre`);
+      } else if (item.organizador.url !== null && !urlHttp(item.organizador.url)) {
+        errores.push(`${ruta}: organizador.url tiene que ser null o http(s)`);
+      }
     }
     if (typeof item.gratis !== "boolean") errores.push(`${ruta}: gratis tiene que ser true o false`);
     if (item.precio !== null && (typeof item.precio !== "string" || !item.precio.trim())) {

@@ -67,11 +67,15 @@ const eventSchema = admiteSchemaEvento(evento)
       },
       description: evento.resumen,
       url: `${base}/agenda/${evento.id}/`,
-      organizer: {
-        "@type": "Organization",
-        name: evento.organizador.nombre,
-        ...(evento.organizador.url ? { url: evento.organizador.url } : {}),
-      },
+      ...(evento.organizador
+        ? {
+            organizer: {
+              "@type": "Organization",
+              name: evento.organizador.nombre,
+              ...(evento.organizador.url ? { url: evento.organizador.url } : {}),
+            },
+          }
+        : {}),
     }
   : null;
 
@@ -127,16 +131,18 @@ const breadcrumbSchema = {
           <dd class="text-gray-800 mt-1">{evento.lugar.nombre}</dd>
           <dd class="text-sm text-gray-500">{evento.lugar.direccion}</dd>
         </div>
-        <div class="p-4">
-          <dt class="text-xs font-semibold uppercase tracking-wide text-gray-400">Organizador</dt>
-          <dd class="text-gray-800 mt-1">
-            {evento.organizador.url ? (
-              <a href={evento.organizador.url} target="_blank" rel="noopener" class="text-brand-600 hover:text-brand-700">{evento.organizador.nombre}</a>
-            ) : (
-              evento.organizador.nombre
-            )}
-          </dd>
-        </div>
+        {evento.organizador && (
+          <div class="p-4">
+            <dt class="text-xs font-semibold uppercase tracking-wide text-gray-400">Organizador</dt>
+            <dd class="text-gray-800 mt-1">
+              {evento.organizador.url ? (
+                <a href={evento.organizador.url} target="_blank" rel="noopener" class="text-brand-600 hover:text-brand-700">{evento.organizador.nombre}</a>
+              ) : (
+                evento.organizador.nombre
+              )}
+            </dd>
+          </div>
+        )}
         <div class="p-4">
           <dt class="text-xs font-semibold uppercase tracking-wide text-gray-400">Precio</dt>
           <dd class="text-gray-800 mt-1">

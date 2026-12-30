@@ -36,7 +36,7 @@ export interface EventoAgenda {
   fin: string;
   sinHora: boolean;
   lugar: { nombre: string; direccion: string; zona: string };
-  organizador: { nombre: string; url: string | null };
+  organizador: { nombre: string; url: string | null } | null;
   gratis: boolean;
   precio: string | null;
   entradasUrl: string | null;
