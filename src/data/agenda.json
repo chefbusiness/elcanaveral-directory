@@ -1,6 +1,134 @@
 {
   "items": [
     {
+      "id": "taller-marionetas-reyes-fuente-san-pedro-2-ene-2027",
+      "nombre": "Taller de marionetas de los Reyes Magos en Fuente de San Pedro-Valderrivas",
+      "estado": "confirmado",
+      "inicio": "2027-01-02T10:30:00+01:00",
+      "fin": "2027-01-02T13:00:00+01:00",
+      "sinHora": false,
+      "lugar": {
+        "nombre": "Centro Cultural Fuente de San Pedro-Valderrivas",
+        "direccion": "Calle Titanio, 5, Vicálvaro, Madrid",
+        "zona": "vicalvaro"
+      },
+      "organizador": {
+        "nombre": "Junta Municipal de Distrito de Vicálvaro",
+        "url": "https://x.com/jmdvicalvaro"
+      },
+      "gratis": false,
+      "precio": null,
+      "entradasUrl": null,
+      "categoria": "cultura",
+      "resumen": "Taller infantil para elaborar marionetas de los Reyes Magos, el sábado 2 de enero de 2027, en dos turnos: de 10:30 a 12:00 y de 12:00 a 13:00. Edad recomendada de 5 a 12 años; inscripción presencial o telefónica en el centro cultural (917 753 200) hasta completar aforo. El precio no se indica en la fuente.",
+      "fichasRelacionadas": [],
+      "fiestaSlug": null,
+      "fuentes": [
+        {
+          "nombre": "Diario de Vicálvaro, Ayuntamiento de Madrid, 30-dic-2026",
+          "url": "https://diario.madrid.es/vicalvaro/2026/12/30/creatividad-diversion-y-la-magia-de-los-reyes-magos-para-comenzar-el-ano-en-vicalvaro-1-3-de-enero/",
+          "tipo": "web"
+        }
+      ],
+      "verificadoEn": "2026-12-31"
+    },
+    {
+      "id": "taller-esculturas-invierno-valdebernardo-2-ene-2027",
+      "nombre": "Taller de pequeñas esculturas de invierno en Valdebernardo",
+      "estado": "confirmado",
+      "inicio": "2027-01-02T10:30:00+01:00",
+      "fin": "2027-01-02T13:00:00+01:00",
+      "sinHora": false,
+      "lugar": {
+        "nombre": "Centro Cultural Valdebernardo",
+        "direccion": "Bulevar de Indalecio Prieto, 21, 28032 Madrid",
+        "zona": "vicalvaro"
+      },
+      "organizador": {
+        "nombre": "Junta Municipal de Distrito de Vicálvaro",
+        "url": "https://x.com/jmdvicalvaro"
+      },
+      "gratis": false,
+      "precio": null,
+      "entradasUrl": null,
+      "categoria": "cultura",
+      "resumen": "Taller infantil para crear una pequeña figura o un relieve con temática invernal, el sábado 2 de enero de 2027, en dos turnos: de 10:30 a 12:00 y de 12:00 a 13:00. Edad recomendada: de 5 a 12 años. La inscripción se hace en persona en el Centro Cultural Valdebernardo o llamando al 913 016 460, hasta completar aforo. La fuente no indica el precio.",
+      "fichasRelacionadas": [],
+      "fiestaSlug": null,
+      "fuentes": [
+        {
+          "nombre": "Diario de Vicálvaro, Ayuntamiento de Madrid, 30-dic-2026",
+          "url": "https://diario.madrid.es/vicalvaro/2026/12/30/creatividad-diversion-y-la-magia-de-los-reyes-magos-para-comenzar-el-ano-en-vicalvaro-1-3-de-enero/",
+          "tipo": "web"
+        }
+      ],
+      "verificadoEn": "2026-12-31"
+    },
+    {
+      "id": "taller-esculturas-invierno-fuente-san-pedro-3-ene-2027",
+      "nombre": "Taller de pequeñas esculturas de invierno en Fuente de San Pedro-Valderrivas",
+      "estado": "confirmado",
+      "inicio": "2027-01-03T10:30:00+01:00",
+      "fin": "2027-01-03T13:00:00+01:00",
+      "sinHora": false,
+      "lugar": {
+        "nombre": "Centro Cultural Fuente de San Pedro-Valderrivas",
+        "direccion": "Calle Titanio, 5, Vicálvaro, Madrid",
+        "zona": "vicalvaro"
+      },
+      "organizador": {
+        "nombre": "Junta Municipal de Distrito de Vicálvaro",
+        "url": "https://x.com/jmdvicalvaro"
+      },
+      "gratis": false,
+      "precio": null,
+      "entradasUrl": null,
+      "categoria": "cultura",
+      "resumen": "Taller infantil para crear una pequeña figura o un relieve con temática invernal, el domingo 3 de enero de 2027, en dos turnos: de 10:30 a 12:00 y de 12:00 a 13:00. Edad recomendada: de 5 a 12 años. La inscripción se hace en persona en el Centro Cultural Fuente de San Pedro-Valderrivas o llamando al 917 753 200, hasta completar aforo. La fuente no indica el precio.",
+      "fichasRelacionadas": [],
+      "fiestaSlug": null,
+      "fuentes": [
+        {
+          "nombre": "Diario de Vicálvaro, Ayuntamiento de Madrid, 30-dic-2026",
+          "url": "https://diario.madrid.es/vicalvaro/2026/12/30/creatividad-diversion-y-la-magia-de-los-reyes-magos-para-comenzar-el-ano-en-vicalvaro-1-3-de-enero/",
+          "tipo": "web"
+        }
+      ],
+      "verificadoEn": "2026-12-31"
+    },
+    {
+      "id": "cuentacuentos-ciudad-navidad-canaveral-7-ene-2027",
+      "nombre": "Cuentacuentos en la Ciudad de la Navidad de El Cañaveral",
+      "estado": "confirmado",
+      "inicio": "2027-01-07T18:00:00+01:00",
+      "fin": "2027-01-07T18:00:00+01:00",
+      "sinHora": false,
+      "lugar": {
+        "nombre": "Ciudad de la Navidad de El Cañaveral",
+        "direccion": "Avenida de Miguel Delibes, 95, El Cañaveral, Vicálvaro, Madrid",
+        "zona": "el-canaveral"
+      },
+      "organizador": {
+        "nombre": "Ciudad de la Navidad (Vicálvaro y El Cañaveral)",
+        "url": "https://www.instagram.com/p/Dhk3MD4CqS9/"
+      },
+      "gratis": false,
+      "precio": null,
+      "entradasUrl": null,
+      "categoria": "ocio",
+      "resumen": "Sesión de cuentos para niños y familias el jueves 7 de enero de 2027, a las 18:00, en la Ciudad de la Navidad de El Cañaveral. El anuncio no indica la hora de finalización ni el precio.",
+      "fichasRelacionadas": [],
+      "fiestaSlug": null,
+      "fuentes": [
+        {
+          "nombre": "Instagram de la Ciudad de la Navidad (@vivelaferia_jp), 30 dic 2026",
+          "url": "https://www.instagram.com/p/Dhk3MD4CqS9/",
+          "tipo": "red-social"
+        }
+      ],
+      "verificadoEn": "2026-12-31"
+    },
+    {
       "id": "cabalgata-reyes-el-canaveral-2027",
       "nombre": "Cabalgata de Reyes 2027 en El Cañaveral",
       "estado": "confirmado",

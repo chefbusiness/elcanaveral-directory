@@ -1,6 +1,162 @@
 {
   "posts": [
     {
+      "slug": "pleno-vicalvaro-presupuestos-2027-sala-estudios-oficina-juvenil",
+      "title": "El Cañaveral tendrá una sala de estudios y una oficina de información juvenil, según el Pleno de Vicálvaro",
+      "date": "2026-12-31",
+      "updated": "2026-12-31",
+      "excerpt": "Vicálvaro prevé adaptar locales de El Cañaveral para crear una sala de estudios y una oficina de información juvenil; aún no hay ubicaciones publicadas.",
+      "image": {
+        "src": "/images/actualidad/sala-estudios-oficina-juvenil-el-canaveral-2027.webp",
+        "alt": "Dos personas con abrigo miran desde la acera el interior de un local vacío en la planta baja de un barrio residencial de Madrid, en una mañana de invierno.",
+        "width": 864,
+        "height": 1080,
+        "credit": {
+          "note": "Ilustración generada con IA para elcanaveral.info. No es una fotografía del evento."
+        }
+      },
+      "tags": [
+        "Servicios",
+        "Urbanismo"
+      ],
+      "lead": "El concejal presidente del distrito de Vicálvaro, Ángel Ramos, explicó durante el debate de los presupuestos de 2027 que se adecuarán locales de El Cañaveral para abrir una sala de estudios y una oficina de información juvenil. La crónica de Nuevo Sureste sobre el Pleno extraordinario de diciembre no precisa qué locales serán ni cuándo empezarán a funcionar.",
+      "datosClave": [
+        "Sala de estudios y oficina de información juvenil: se crearán adecuando locales del barrio.",
+        "Centro cultural, biblioteca, auditorio y ludoteca: 4.703.000 euros, según la cifra dada por el PP.",
+        "Alumbrado público de El Cañaveral: 540.000 euros.",
+        "Bus Rapid entre El Cañaveral y Vicálvaro: 26.641 euros en 2027."
+      ],
+      "secciones": [
+        {
+          "h2": "Qué proyectos continúan y qué servicios se añaden",
+          "parrafos": [
+            "Entre las actuaciones previstas para el barrio figura también la continuación de las obras del conjunto que albergará el centro cultural, la biblioteca y el salón de actos. Inmaculada Concepción Moreno de Frutos, portavoz del Partido Popular, atribuyó 4.703.000 euros al centro cultural, la biblioteca, el auditorio y la ludoteca y 540.000 euros al alumbrado. El desglose de las cuentas ya publicado puede consultarse en <a href=\"/actualidad/presupuestos-2027-el-canaveral/\">Presupuestos 2027 en El Cañaveral</a>.",
+            "Para el conjunto de Vicálvaro, Ramos presentó 13,76 millones de euros de inversiones localizadas en el distrito y procedentes de distintas áreas del Ayuntamiento, además de 3,5 millones bajo gestión directa de la Junta Municipal."
+          ]
+        },
+        {
+          "h2": "Transporte, deporte y peticiones de otros grupos",
+          "parrafos": [
+            "Según lo expuesto en el Pleno, la futura conexión mediante Bus Rapid entre El Cañaveral y Vicálvaro tiene asignados 26.641 euros en 2027. La mayor parte de la previsión, 11,5 millones de euros, queda para el año siguiente.",
+            "Ramos relacionó la bajada del presupuesto de instalaciones deportivas con la conclusión de las obras de finalización del campo de fútbol del barrio.",
+            "Varios grupos de la oposición pidieron más servicios y equipamientos o criticaron la planificación. Más Madrid preguntó por la escuela infantil de El Cañaveral; el estado de ese proyecto se recoge en <a href=\"/actualidad/escuela-infantil-luis-ocana-sin-partida-proyecto-2027/\">esta noticia anterior</a>."
+          ]
+        }
+      ],
+      "fuentes": [
+        {
+          "name": "Nuevo Sureste (30 dic 2026) — Los presupuestos de El Cañaveral para 2027 a debate en el Pleno del distrito",
+          "url": "https://nuevosureste.es/presupuestos-el-canaveral-2027-partidos-politicos-pleno-vicalvaro/"
+        }
+      ]
+    },
+    {
+      "slug": "haro-pilates-reformer-el-canaveral-clases",
+      "title": "Haro Pilates de El Cañaveral: clases de reformer para un máximo de seis personas",
+      "date": "2026-12-31",
+      "updated": "2026-12-31",
+      "excerpt": "El estudio de la calle Cerro del Tesoro ofrece Pilates reformer clásico, contemporáneo y para embarazadas. La clase de prueba cuesta 25 euros.",
+      "image": {
+        "src": "/images/actualidad/haro-pilates-reformer-el-canaveral.webp",
+        "alt": "Una instructora ajusta una correa mientras dos personas hacen ejercicio en máquinas de Pilates reformer en un estudio con pared de ladrillo.",
+        "width": 864,
+        "height": 1080,
+        "credit": {
+          "note": "Ilustración generada con IA para elcanaveral.info. No es una fotografía del evento."
+        }
+      },
+      "tags": [
+        "Deporte",
+        "Comercio"
+      ],
+      "lead": "Haro Pilates, en la calle Cerro del Tesoro, 5, local 1, dedica su actividad al Pilates con máquinas reformer y admite hasta seis personas en cada clase. El estudio, abierto por Jose Romera y Olga Martín, vecinos de El Cañaveral, es el protagonista de un reportaje publicado por El Mundo el 24 de diciembre de 2026.",
+      "datosClave": [
+        "Dirección: calle Cerro del Tesoro, 5, local 1, El Cañaveral.",
+        "Seis máquinas reformer y un máximo de seis participantes.",
+        "Clases de 50 minutos.",
+        "Clase de prueba suelta: 25 euros."
+      ],
+      "secciones": [
+        {
+          "h2": "Modalidades y duración",
+          "parrafos": [
+            "Según la <a href=\"https://haropilates.com/\">web oficial del estudio</a>, el centro cuenta con seis máquinas. Sus clases duran 50 minutos; entre unas y otras se reservan diez minutos para limpiar el equipo y preparar la siguiente sesión.",
+            "El Pilates clásico se imparte las mañanas de lunes, miércoles y sábado, mientras que el contemporáneo ocupa las tardes de lunes a viernes. Para embarazadas hay sesiones los lunes a las 10:30 y los viernes a las 19:30. La <a href=\"/deporte/haro-pilates-reformer/\">ficha de Haro Pilates Reformer</a> recoge la dirección y el contacto del centro."
+          ]
+        },
+        {
+          "h2": "Precio de la primera clase",
+          "parrafos": [
+            "Probar una clase suelta cuesta 25 euros. La web del estudio señala que su oferta no exige matrícula ni permanencia."
+          ]
+        },
+        {
+          "h2": "Un proyecto de dos vecinos",
+          "parrafos": [
+            "El Mundo cuenta que Romera y Martín, ambos con certificación profesional, trabajan con su propio equipo en una sala pequeña, de iluminación tenue y paredes de ladrillo visto. El estudio tenía 80 personas inscritas antes de abrir, y sus fundadores consideran abrir otros centros similares en distintas zonas."
+          ]
+        }
+      ],
+      "fuentes": [
+        {
+          "name": "El Mundo, Yo Dona (24 dic 2026) — reportaje sobre Haro Pilates",
+          "url": "https://www.elmundo.es/yodona/vida-saludable/2026/12/24/6b17bd2ae9cf4a280f8b4577.html"
+        },
+        {
+          "name": "Web oficial de Haro Pilates",
+          "url": "https://haropilates.com/"
+        }
+      ]
+    },
+    {
+      "slug": "coslada-devolucion-clases-deportivas-suspendidas-huelga-2026",
+      "title": "Coslada devolverá las cuotas de clases deportivas suspendidas por la huelga",
+      "date": "2026-12-31",
+      "updated": "2026-12-31",
+      "excerpt": "Coslada devolverá las cuotas de las clases no impartidas por la huelga en El Cerro, Valleaguado y el programa Actívate.",
+      "image": {
+        "src": "/images/actualidad/coslada-piscina-clases-deportivas-suspendidas.webp",
+        "alt": "Piscina municipal cubierta y vacía por la mañana, con corcheras sobre el agua y un trabajador junto al borde.",
+        "width": 864,
+        "height": 1080,
+        "credit": {
+          "note": "Ilustración generada con IA para elcanaveral.info. No es una fotografía del evento."
+        }
+      },
+      "tags": [
+        "Deporte",
+        "Servicios"
+      ],
+      "lead": "El Ayuntamiento de Coslada anunció el 30 de diciembre de 2026 que devolverá el importe de las cuotas por las clases deportivas que no se hayan podido impartir debido a la huelga del personal de la empresa concesionaria. Según el comunicado municipal, publicado en Facebook, la huelga afecta a cursos de natación y otras actividades de El Cerro, Valleaguado y el programa Actívate.",
+      "datosClave": [
+        "Devolución anunciada: cuotas de las clases que no se hayan podido impartir.",
+        "Servicios afectados: cursos de natación y otras actividades en El Cerro, Valleaguado y Actívate.",
+        "Consultas: 91 627 82 00, extensión 1500.",
+        "El Ayuntamiento no ha indicado cuándo se harán las devoluciones ni cuándo se reanudarán las clases."
+      ],
+      "secciones": [
+        {
+          "h2": "Qué se sabe de la devolución",
+          "parrafos": [
+            "El mensaje del Ayuntamiento no detalla el calendario ni la forma en que se devolverá el dinero. Quienes necesiten consultar su caso pueden llamar al 91 627 82 00 y pedir la extensión 1500."
+          ]
+        },
+        {
+          "h2": "Un nuevo contrato en tramitación",
+          "parrafos": [
+            "El Consistorio está tramitando un nuevo contrato con el objetivo de mantener la continuidad del servicio. También sostiene que la interrupción no se debe a una decisión municipal y asegura que la Concejalía de Deportes trabaja para restablecer la actividad cuanto antes.",
+            "Otras instalaciones y centros deportivos de la zona aparecen en <a href=\"/deporte/\">Deporte y Fitness</a>."
+          ]
+        }
+      ],
+      "fuentes": [
+        {
+          "name": "Ayuntamiento de Coslada en Facebook (30 dic 2026)",
+          "url": "https://www.facebook.com/aytocoslada/posts/pfbid02BZ33RnR2H6Szyjz74Mk46zXLo9Ki7N1h24dV3ix2f7iNL1mccL9LTZEbcyNMKGhdl"
+        }
+      ]
+    },
+    {
       "slug": "cabalgatas-reyes-2027-el-canaveral-vicalvaro-coslada",
       "title": "Cabalgatas de Reyes 2027 en El Cañaveral, Vicálvaro y Coslada",
       "date": "2026-12-30",
