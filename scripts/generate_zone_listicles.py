@@ -71,8 +71,8 @@ def build(cfg, zslug, zname, top):
         "noun": pl, "breadcrumb": f"Mejores {pl}",
         "ctaTitle": f"¿Tienes {cfg['un']} {sg} en {zname}?",
         "h1": f"{art} mejores {pl} de {zname}",
-        "metaTitle": f"{art} mejores {pl} de {zname} (2026)",
-        "metaDescription": f"{art} {pl} mejor valorad{suf}s de {zname}, ordenad{suf}s por valoración y número de reseñas reales de Google. Actualizado en 2026.",
+        "metaTitle": f"{art} mejores {pl} de {zname} (2027)",
+        "metaDescription": f"{art} {pl} mejor valorad{suf}s de {zname}, ordenad{suf}s por valoración y número de reseñas reales de Google.",
         "intro": (f"{dem} son {art_min} mejores {pl} de {zname}, ordenad{suf}s con una puntuación que combina la "
                   f"nota media de Google con el número de reseñas (no solo la nota ni solo el volumen de "
                   f"opiniones). {zname} es una de las zonas que cubre el directorio de El Cañaveral y "
