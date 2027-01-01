@@ -17954,7 +17954,7 @@
     "categoryName": "Salud y Bienestar",
     "zona": "el-canaveral",
     "zonaName": "El Cañaveral",
-    "address": "Calle de la Igualdad 3, Av. de Miguel Delibes, 25, 28052 Madrid, España",
+    "address": "Calle de la Igualdad, 3, 28052 Madrid, España",
     "tags": [],
     "featured": false,
     "servicios": [
@@ -17970,7 +17970,7 @@
       "Orientación y consejo profesional"
     ],
     "rating": 4.7,
-    "numReviews": 33,
+    "numReviews": 35,
     "placeId": "ChIJZ-5hF0gvQg0RvfPzzN441IM",
     "googleCategory": "Farmacia",
     "phone": "+34 914 04 45 67",
@@ -18013,7 +18013,20 @@
         "horas": "Cerrado"
       }
     ],
-    "horario": "L-S 09:30-21:30, D Cerrado"
+    "horario": "L-S 09:30-21:30, D Cerrado",
+    "verificadoEn": "2027-01-01",
+    "fuentes": [
+      {
+        "nombre": "Comunidad de Madrid: registro de oficinas de farmacia (dirección en Calle de la Igualdad, 3)",
+        "url": "https://datos.comunidad.madrid/dataset/oficinas_farmacia",
+        "tipo": "institucional"
+      },
+      {
+        "nombre": "Perfil de Google Maps (valoración y reseñas a 1 de enero de 2027)",
+        "url": "https://maps.google.com/?cid=9499280043603653565",
+        "tipo": "web"
+      }
+    ]
   },
   {
     "slug": "haro-pilates-reformer",
